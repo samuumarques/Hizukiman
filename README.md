@@ -46,4 +46,6 @@ Direção atual em `production/LUTA_MOM.md`. Seleção de seis imagens existente
 
 ## Continuação de Mom — dez segundos
 
-Novo filme aceito em `production/renders/mom_01/original.mp4`. A continuação proposta em `production/MOM_FINAL_10S_PROMPT_V03_START_FRAME.txt` parte de seu último quadro, preservado em `production/assets/CONT_MOM_ultimo_frame_aceito.png`. Ler `production/MOM_FINAL_10S.md` antes de executar: câmera contínua, Ki, Mom real, espada e raios ambientais. Reconstruir ZIP com `python tools/build_mom_final10.py`. Não houve geração deste trecho.
+Novo filme aceito em `production/renders/mom_01/original.mp4`. A continuação proposta em `production/MOM_FINAL_10S_PROMPT_V04_START_ONLY.txt` parte de seu último quadro, preservado em `production/assets/CONT_MOM_ultimo_frame_aceito.png`. Ler `production/MOM_FINAL_10S.md` antes de executar: câmera contínua, Ki, Mom real, espada e raios ambientais. Reconstruir ZIP com `python tools/build_mom_final10.py`. Não houve geração deste trecho.
+
+A continuação final usa **somente um Start Frame**; referências adicionais estão desabilitadas na configuração mostrada pelo usuário. Usar o prompt V04_START_ONLY e as instruções atuais em `production/MOM_FINAL_CONFIGURACAO.md`.

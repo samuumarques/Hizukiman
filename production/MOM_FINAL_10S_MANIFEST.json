@@ -13,20 +13,6 @@
       "source": "assets/CONT_MOM_ultimo_frame_aceito.png",
       "role": "QUADRO INICIAL: composicao exata do final aceito",
       "sha256": "bc0df6c85b30b32b50dc5111a8ab2b992be62a28c00ea5976f3d401be55b3179"
-    },
-    {
-      "slot": 2,
-      "file": "image2.png",
-      "source": "assets/CHAR_02_capa_aprovada.png",
-      "role": "Apoio de identidade do protagonista",
-      "sha256": "abf1a0c5ead3fa5b69e4f0f8219bb30ea6a5c5ff946e6d25ffea417f5152b0f8"
-    },
-    {
-      "slot": 3,
-      "file": "image3.png",
-      "source": "assets/MOM_duas_formas_aprovadas.png",
-      "role": "Apoio de identidade de Mom, forma revelada e seis bracos",
-      "sha256": "4ab97d957750be013d88e34ee4fe9698d01235fac412437bb4cc629ed59ec497"
     }
   ],
   "package_order_is_not_reference_token_numbering": true,
@@ -34,22 +20,15 @@
     {
       "file": "image1.png",
       "ui_option": "As Start Frame"
-    },
-    {
-      "file": "image2.png",
-      "ui_option": "As Reference"
-    },
-    {
-      "file": "image3.png",
-      "ui_option": "As Reference"
     }
   ],
+  "additional_references": "Indisponiveis junto de Start Frame nesta configuracao; confirmado pelo usuario e captura.",
   "end_frame": "Deixar vazio: nao ha arte de estado final prescrita.",
   "prompt": {
-    "file": "MOM_FINAL_10S_PROMPT_V03_START_FRAME.txt",
-    "characters": 4414,
-    "utf8_bytes": 4507,
-    "sha256": "ec3cf656e07d4f54c331d5e7c5f5fc5aea4a9f956962dda3c48d91fe6285413a"
+    "file": "MOM_FINAL_10S_PROMPT_V04_START_ONLY.txt",
+    "characters": 4357,
+    "utf8_bytes": 4450,
+    "sha256": "5e12a4c4ad113ee398c1ae214ea0ae0ef8770b822f9ab37f18ca39fca00b3afa"
   },
   "proposed_settings": {
     "duration_seconds": 10,
@@ -57,7 +36,7 @@
     "tempo": "One take; fast physical action described in prompt"
   },
   "budget": "10 creditos informados pelo usuario; custo atual precisa ser conferido antes de enviar",
-  "continuity": "Preferir Extend/Continue se existir, ou quadro inicial em Frames/Start frame. Apenas referencia livre nao garante emenda exata.",
+  "continuity": "Usar somente As Start Frame; quadro final aceito, sem referencias adicionais nem quadro final imposto.",
   "blocks": [
     {
       "start": 0,

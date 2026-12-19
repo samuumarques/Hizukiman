@@ -29,19 +29,15 @@ Samuel acrescentou que Mom percebe que foi encontrada antes de ele falar. Ela di
 - **Protagonista, aproximadamente 2,7–5,2 s:** “幻術はもう効かない。見つけた。” — *Genjutsu wa mō kikanai. Mitsuketa.* — “O genjutsu não funciona mais. Eu te encontrei.” A tradução e o tempo são a proposta de execução dessa adição.
 - A fala dele acompanha o avanço e termina antes do contato da espada. Não sobrepor as vozes. Efeitos ficam abaixo das palavras até o impacto.
 - O golpe usa rotação do quadril, arco fino de luz na lâmina, chuva cortada e cabeça separando em silhueta, com reação e recuperação de peso. Preservar a decapitação e a desintegração posterior por raios ambientais.
-- Prompt de uso: `MOM_FINAL_10S_PROMPT_V03_START_FRAME.txt`. V01 é histórica sem falas; V02 adicionou as falas; V03 mantém a ação e as vozes, adaptando a entrada ao campo As Start Frame confirmado no menu mostrado pelo usuário. O pacote inclui somente a versão atual.
+- Prompt de uso: `MOM_FINAL_10S_PROMPT_V04_START_ONLY.txt`. V01 é histórica sem falas; V02 adicionou as falas; V03 mantém a ação e as vozes, adaptando a entrada ao campo As Start Frame confirmado no menu mostrado pelo usuário. O pacote inclui somente a versão atual.
 
-## Referências e uso
+## Entrada atual: apenas um Start Frame
 
-Ordem própria da continuação:
+Samuel confirmou, com captura da interface, que Start Frame e referências adicionais são incompatíveis nessa configuração. **Usar somente o último quadro do vídeo aceito em As Start Frame.** O pacote atual contém apenas `image1.png` para essa entrada. As duas fichas propostas anteriormente continuam preservadas no projeto, mas não são carregadas neste fluxo.
 
-1. **Último quadro do vídeo**, prioridade para enquadramento, posições, escala, figurino e iluminação.
-2. Protagonista com capa, apoio para identidade e detalhe ao aproximar.
-3. Mom nas duas formas aprovadas, apoio para rosto e seis braços; usar a aparência revelada que já existe no final recebido.
+Prompt atual: `MOM_FINAL_10S_PROMPT_V04_START_ONLY.txt`. Não depende de @image1/2/3 ou fichas adicionais. Mantém as duas falas na ordem solicitada, a mesma ação e o mesmo início. Não preencher As End Frame. Seguir `MOM_FINAL_CONFIGURACAO.md`.
 
-Se houver **Extend/Continue** na plataforma, avaliar a continuação a partir do vídeo original. Se houver **Start frame/Frames**, usar o PNG como quadro inicial. O usuário confirmou por captura as opções As Start Frame, As End Frame e As Reference. Extend/Continue continua sem confirmação. Ver `MOM_FINAL_CONFIGURACAO.md`. Anexar apenas como referência livre não garante que o primeiro quadro reproduza a composição; não prometer emenda perfeita por instrução textual.
-
-Para respeitar o pedido atual de plano-sequência, a recomendação é **Tempo: One take**, opção vista anteriormente na tela do usuário. A velocidade dos golpes continua rápida no texto. O ritmo Fast, usado no filme anterior, incluía cortes rápidos; não presumir que mantenha câmera contínua. Confirmar as demais opções sem aumentar o custo além dos dez créditos informados.
+A configuração vista já tem 10 s, 480p, Japanese e preço de dez créditos. Tempo ainda aparece como Fast; a recomendação para o plano-sequência é One take, com ação rápida descrita no texto. A seleção final e o preço devem ser conferidos antes da submissão. A entrada correta não garante por si só execução perfeita da câmera e dos movimentos.
 
 ## Proposta de encenação
 
@@ -55,3 +51,7 @@ Para respeitar o pedido atual de plano-sequência, a recomendação é **Tempo: 
 Aura, cor e divisão de tempos são propostas desta versão. O estado de Ki intensificado não redesenha o guerreiro nem adiciona armadura, membros ou transformação monstruosa. O último quadro não mostra raios ativos; por isso o prompt introduz filamentos na carga de Ki, preservando a luz inicial, antes de atraí-los no desfecho.
 
 Dez segundos comportam uma sequência muito condensada. Não há validação da execução, continuidade exata, duração ou obediência do modelo. Não consumir geração automaticamente. O usuário executará ou autorizará o envio após conferir o texto e as configurações reais.
+
+## Correção de compatibilidade da entrada
+
+A V04 substitui a V03 para esta configuração: um único quadro inicial, sem fichas de referência. A alteração veio da captura e confirmação de Samuel; não foi uma mudança nas artes. O ZIP atualizado traz apenas esse quadro inicial e a versão atual do prompt.

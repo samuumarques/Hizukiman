@@ -1,15 +1,17 @@
-# Continuação final — configuração confirmada pela tela
+# Continuação final — três imagens em As Reference
 
-Samuel confirmou que **As Reference fica desabilitado ao selecionar As Start Frame** nesta configuração do Anime Studio. A orientação anterior de combinar o quadro inicial com fichas adicionais não se aplica aqui.
-
-Na captura já ajustada estavam visíveis **10 s**, **480p**, **Japanese** e botão de **10 créditos**. Tempo ainda aparecia como **Fast**. O usuário pediu dez segundos em plano-sequência.
+Samuel escolheu expressamente este fluxo depois de discutir a diferença entre referência visual e Start Frame. A interface mostrada desabilita As Reference quando um Start Frame está definido; por isso o quadro do filme também será uma referência.
 
 ## Passos atuais
 
-1. Manter somente **As Start Frame** e carregar `assets/CONT_MOM_ultimo_frame_aceito.png`, o `image1.png` do pacote atualizado.
-2. Não adicionar fichas em As Reference. Não usar As End Frame: não há arte do desfecho prescrita.
-3. Usar **10 s**, **480p**, **Japanese**, **16:9**. Escolher **One take** em Tempo, se disponível, para alinhar a configuração ao pedido de câmera contínua; o prompt preserva ação rápida.
-4. Colar **`MOM_FINAL_10S_PROMPT_V04_START_ONLY.txt`**. Ele usa um único quadro inicial e mantém carga de Ki, descoberta da Mom real, as duas falas em ordem, decapitação e destruição por raios ambientais.
-5. Conferir o texto completo e o custo final ainda em **10 créditos** antes de executar.
+1. Remover qualquer imagem atribuída a **As Start Frame**. Deixar **As Start Frame** e **As End Frame** vazios.
+2. Adicionar todas as imagens como **As Reference**, nesta ordem:
+   - `image1.png`: último quadro do filme aceito; composição, posições, luz e cenário desejados para o início.
+   - `image2.png`: protagonista com capa; identidade, máscara, armadura e equipamento.
+   - `image3.png`: Mom; usar apenas a forma revelada à direita da prancha, com seis braços e sem olho âmbar.
+3. Conferir se os rótulos da interface correspondem a `@image1`, `@image2` e `@image3` nessa ordem. Se diferirem, ajustar os rótulos no prompt antes de enviar.
+4. Usar **10 s**, **480p**, **Japanese**, **16:9**. Recomendação: **One take** em Tempo para a câmera contínua; a ação continua rápida no texto.
+5. Colar **`MOM_FINAL_10S_PROMPT_V05_REFERENCES.txt`**. Preserva Ki, identificação da Mom real, Mom falando primeiro, resposta durante a investida, decapitação e raios do ambiente.
+6. Conferir o texto completo e se o custo final continua em **10 créditos**, como na captura de 10 s/480p, antes de gerar.
 
-As fichas e as versões anteriores do prompt permanecem arquivadas no Git, mas não são entradas desta geração. Nenhuma imagem foi redesenhada. O quadro inicial ajuda a fixar o começo; não garante toda a continuidade, anatomia ou obediência do modelo. O agente não operou os controles nem consumiu créditos nesta etapa.
+A primeira referência orienta a abertura pelo prompt; ela não funciona como a restrição técnica de um Start Frame. A emenda exata ao filme e a execução do plano-sequência não estão garantidas. As fichas apoiam os detalhes quando a câmera se aproxima. Nenhuma arte foi modificada e nenhuma geração foi executada pelo agente.

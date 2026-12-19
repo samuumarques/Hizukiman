@@ -11,24 +11,52 @@
       "slot": 1,
       "file": "image1.png",
       "source": "assets/CONT_MOM_ultimo_frame_aceito.png",
-      "role": "QUADRO INICIAL: composicao exata do final aceito",
+      "role": "REFERENCIA 1: composicao desejada do inicio, ultimo quadro aceito",
       "sha256": "bc0df6c85b30b32b50dc5111a8ab2b992be62a28c00ea5976f3d401be55b3179"
+    },
+    {
+      "slot": 2,
+      "file": "image2.png",
+      "source": "assets/CHAR_02_capa_aprovada.png",
+      "role": "REFERENCIA 2: identidade e equipamento do protagonista com capa",
+      "sha256": "abf1a0c5ead3fa5b69e4f0f8219bb30ea6a5c5ff946e6d25ffea417f5152b0f8"
+    },
+    {
+      "slot": 3,
+      "file": "image3.png",
+      "source": "assets/MOM_duas_formas_aprovadas.png",
+      "role": "REFERENCIA 3: Mom revelada, lado direito da prancha, seis bracos",
+      "sha256": "4ab97d957750be013d88e34ee4fe9698d01235fac412437bb4cc629ed59ec497"
     }
   ],
-  "package_order_is_not_reference_token_numbering": true,
+  "reference_tokens": {
+    "@image1": "image1.png",
+    "@image2": "image2.png",
+    "@image3": "image3.png"
+  },
+  "reference_token_check": "Conferir na interface que os rotulos correspondem a esta ordem antes de gerar.",
   "upload_roles": [
     {
       "file": "image1.png",
-      "ui_option": "As Start Frame"
+      "ui_option": "As Reference"
+    },
+    {
+      "file": "image2.png",
+      "ui_option": "As Reference"
+    },
+    {
+      "file": "image3.png",
+      "ui_option": "As Reference"
     }
   ],
-  "additional_references": "Indisponiveis junto de Start Frame nesta configuracao; confirmado pelo usuario e captura.",
+  "start_frame": "Deixar vazio; usuario escolheu todas as imagens em As Reference.",
+  "input_choice": "Tres referencias; escolha expressa do usuario apos explicacao da diferenca para Start Frame.",
   "end_frame": "Deixar vazio: nao ha arte de estado final prescrita.",
   "prompt": {
-    "file": "MOM_FINAL_10S_PROMPT_V04_START_ONLY.txt",
-    "characters": 4357,
-    "utf8_bytes": 4450,
-    "sha256": "5e12a4c4ad113ee398c1ae214ea0ae0ef8770b822f9ab37f18ca39fca00b3afa"
+    "file": "MOM_FINAL_10S_PROMPT_V05_REFERENCES.txt",
+    "characters": 4299,
+    "utf8_bytes": 4392,
+    "sha256": "26e8128117bd202cdd798b38d2349c9d43996c797c9a33adcb1d526ca0fa9fc0"
   },
   "proposed_settings": {
     "duration_seconds": 10,
@@ -36,7 +64,7 @@
     "tempo": "One take; fast physical action described in prompt"
   },
   "budget": "10 creditos informados pelo usuario; custo atual precisa ser conferido antes de enviar",
-  "continuity": "Usar somente As Start Frame; quadro final aceito, sem referencias adicionais nem quadro final imposto.",
+  "continuity": "O prompt pede abertura conforme @image1 e plano-sequencia; referencias nao fixam tecnicamente o primeiro quadro nem garantem emenda exata.",
   "blocks": [
     {
       "start": 0,

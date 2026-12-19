@@ -21,6 +21,16 @@ Arquivo recebido: `hf_20261219_154000_a_b5137458-6e7d-4c42-b1d9-e0155e01f421.mp4
 - PNG extraído sem recorte ou redesenho: `renders/mom_01/ultimo_frame.png`.
 - Composição final observada: plano geral, guerreiro à esquerda, Mom à direita diante do pavilhão, cedro grande entre eles, chão molhado e luz verde/quente da floresta. Mom continua presente após o ataque dos dragões. Não descrever o final anterior como desaparecimento definitivo da entidade.
 
+## Adição de diálogo — versão atual V02
+
+Samuel acrescentou que Mom percebe que foi encontrada antes de ele falar. Ela diz “O quê!?” em japonês; durante a investida ele anuncia que os genjutsus não funcionam mais e que a encontrou. O corte deve ter força brutal e beleza de composição, sem interromper o plano-sequência.
+
+- **Mom, aproximadamente 2,1–2,5 s:** “なにっ!?” — *Nani!?* — “O quê!?”; surpresa na voz estabelecida, mãos tensas e pequeno recuo da cabeça.
+- **Protagonista, aproximadamente 2,7–5,2 s:** “幻術はもう効かない。見つけた。” — *Genjutsu wa mō kikanai. Mitsuketa.* — “O genjutsu não funciona mais. Eu te encontrei.” A tradução e o tempo são a proposta de execução dessa adição.
+- A fala dele acompanha o avanço e termina antes do contato da espada. Não sobrepor as vozes. Efeitos ficam abaixo das palavras até o impacto.
+- O golpe usa rotação do quadril, arco fino de luz na lâmina, chuva cortada e cabeça separando em silhueta, com reação e recuperação de peso. Preservar a decapitação e a desintegração posterior por raios ambientais.
+- Prompt de uso: `MOM_FINAL_10S_PROMPT_V02.txt`, com 4.438 caracteres e 4.531 bytes UTF-8. V01 permanece como histórico da versão sem falas. O pacote atual inclui somente V02.
+
 ## Referências e uso
 
 Ordem própria da continuação:
@@ -37,8 +47,8 @@ Para respeitar o pedido atual de plano-sequência, a recomendação é **Tempo: 
 
 | Tempo | Ação |
 | --- | --- |
-| 0–2,5 s | Pés firmes, inspiração, aura de Ki contida e postura fortalecida. Falsas presenças ficam transparentes; só Mom real conserva sombra e reflexo. Filamentos elétricos começam a surgir no cenário. |
-| 2,5–5,5 s | Saca a katana com a direita, carrega o fio e cobre a distância com corrida/investida visível. A câmera acompanha lateralmente com aproximação suave. |
+| 0–2,5 s | Carga de Ki e identificação da Mom real. No fim do bloco, Mom percebe primeiro e diz “なにっ!?”. |
+| 2,5–5,5 s | Saca e carrega a katana. Durante a investida diz “幻術はもう効かない。見つけた。” e termina antes de atingir Mom. A câmera acompanha sem corte. |
 | 5,5–6,8 s | Um corte à altura do pescoço separa a cabeça em silhueta; contato e perda de apoio legíveis. Sem detalhe gráfico de ferida. |
 | 6,8–10 s | Fecha a mão esquerda, atraindo descargas do ambiente para o corpo de Mom. O restante se desfaz em luz e cinza. Câmera assenta no mesmo movimento contínuo. |
 

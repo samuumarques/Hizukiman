@@ -30,10 +30,10 @@
     }
   ],
   "prompt": {
-    "file": "MOM_FINAL_10S_PROMPT_V01.txt",
-    "characters": 3385,
-    "utf8_bytes": 3385,
-    "sha256": "2b102e6b1ea971664e7e0e2049512b34df7a0ca839c65f69e516a1a4dbd4e8a6"
+    "file": "MOM_FINAL_10S_PROMPT_V02.txt",
+    "characters": 4438,
+    "utf8_bytes": 4531,
+    "sha256": "9d3d6468a0a624a34daf5c41f8e403465afceb4e3bfb31bf18300a06fea793d9"
   },
   "proposed_settings": {
     "duration_seconds": 10,
@@ -58,6 +58,24 @@
     {
       "start": 6.8,
       "end": 10
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mom",
+      "text": "なにっ!?",
+      "time_seconds": [
+        2.1,
+        2.5
+      ]
+    },
+    {
+      "speaker": "protagonista",
+      "text": "幻術はもう効かない。見つけた。",
+      "time_seconds": [
+        2.7,
+        5.2
+      ]
     }
   ],
   "new_generated_art": 0

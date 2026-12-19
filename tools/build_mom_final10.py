@@ -25,7 +25,7 @@ def main():
         images.append({'slot': slot, 'file': f'image{slot}.png', 'source': source, 'role': role, 'sha256': digest})
     original_frame = PROD / 'renders/mom_01/ultimo_frame.png'
     assert original_frame.read_bytes() == (PROD / SOURCES[0][0]).read_bytes()
-    prompt = PROD / 'MOM_FINAL_10S_PROMPT_V01.txt'
+    prompt = PROD / 'MOM_FINAL_10S_PROMPT_V02.txt'
     text = prompt.read_text()
     assert len(text) < 4500 and len(text.encode()) < 4800
     ranges = [(0, 2.5), (2.5, 5.5), (5.5, 6.8), (6.8, 10)]
@@ -40,6 +40,7 @@ def main():
         'budget': '10 creditos informados pelo usuario; custo atual precisa ser conferido antes de enviar',
         'continuity': 'Preferir Extend/Continue se existir, ou quadro inicial em Frames/Start frame. Apenas referencia livre nao garante emenda exata.',
         'blocks': [{'start': a, 'end': b} for a,b in ranges],
+        'dialogue': [{'speaker': 'Mom', 'text': 'なにっ!?', 'time_seconds': [2.1, 2.5]}, {'speaker': 'protagonista', 'text': '幻術はもう効かない。見つけた。', 'time_seconds': [2.7, 5.2]}],
         'new_generated_art': 0,
     }
     mpath = PROD / 'MOM_FINAL_10S_MANIFEST.json'
@@ -48,7 +49,7 @@ def main():
     with zipfile.ZipFile(output, 'w', zipfile.ZIP_DEFLATED) as z:
         for item in images:
             z.write(PROD / item['source'], 'mom_final_10s/' + item['file'])
-        for name in ['MOM_FINAL_10S_PROMPT_V01.txt', 'MOM_FINAL_10S.md', 'MOM_FINAL_10S_MANIFEST.json']:
+        for name in ['MOM_FINAL_10S_PROMPT_V02.txt', 'MOM_FINAL_10S.md', 'MOM_FINAL_10S_MANIFEST.json']:
             z.write(PROD / name, 'mom_final_10s/' + name)
     with zipfile.ZipFile(output) as z:
         assert z.testzip() is None

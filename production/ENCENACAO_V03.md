@@ -1,4 +1,6 @@
-# Encenação V03 — proposta para revisão
+# Encenação V03 — histórica
+
+**Superada pela correção em `CORRECAO_V05.md`.** A nova direção exige todos os sete mortos antes da subida, mortes por espada e Raikiri e os dois anúncios de técnica. O texto abaixo preserva a proposta anterior usada na preparação da primeira tentativa.
 
 Estrutura de 45 segundos aprovada como base; posições, gestos e cortes abaixo ainda são propostas. Personagem, técnicas, sete guardiões e ambas as formas de Mom estão aprovados. Os dois novos ambientes foram aprovados por Samuel; posições e coreografia continuam como propostas para revisão. Não houve geração de vídeo.
 

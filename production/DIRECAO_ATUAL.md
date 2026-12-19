@@ -2,7 +2,9 @@
 
 Este registro distingue as decisões expressas de Samuel das propostas ainda em discussão. Os documentos importados são histórico, não instruções para executar gerações.
 
-**Estado atual:** Samuel enviou o vídeo da primeira tentativa feita por ele no Higgsfield. Original preservado em `renders/tentativa_01/original.mp4`; análise em `renders/tentativa_01/ANALISE.md`. Resultado em revisão, não aprovado. Os registros de “nenhum vídeo gerado” nas etapas anteriores descrevem a preparação histórica. Não executar outra tentativa até revisar os problemas.
+**Direção atual:** seguir `CORRECAO_V05.md`. A V04 está superada para execução: a nova versão exige os sete mortos antes da subida, mortes de espada e Raikiri e os dois anúncios de técnica. A divisão exata de vítimas e os novos tempos ainda são propostas.
+
+**Estado do teste anterior:** Samuel enviou o vídeo da primeira tentativa feita por ele no Higgsfield. Original preservado em `renders/tentativa_01/original.mp4`; análise em `renders/tentativa_01/ANALISE.md`. Resultado em revisão, não aprovado. Os registros de “nenhum vídeo gerado” nas etapas anteriores descrevem a preparação histórica. Não executar outra tentativa até revisar os problemas.
 
 ## Decisões de Samuel
 
@@ -10,8 +12,8 @@ Este registro distingue as decisões expressas de Samuel das propostas ainda em 
 - Primeira história: 45 segundos. Planejar com o limite informado de dez imagens de referência por geração.
 - A versão alternativa do protagonista com capa longa escura, inspirada na capa de Guts de Berserk, foi recebida com “Perfeito” e passa a ser a direção visual escolhida. A prancha precisa de conferência técnica de continuidade antes de animar.
 - A entidade se chama **Mom**.
-- Os moradores/demônios defendem Mom a todo custo e atacam sempre em bando. A luta é difícil, com vários encurralamentos; o protagonista consegue passar e chegar até ela.
-- O protagonista domina estilo fogo e estilo raio, com Naruto como referência para esses poderes.
+- Os moradores/demônios defendem Mom a todo custo e atacam sempre em bando. A luta é difícil e tem vários encurralamentos. **Ele mata os sete na clareira antes de começar a subir até Mom**, alguns com espada e os demais com Raikiri. Não há sobreviventes perseguindo-o na escadaria. Esta correção substitui a fuga com cinco sobreviventes da V04.
+- O protagonista domina estilo fogo e estilo raio, com Naruto como referência. A bola de fogo afasta o bando; ele anuncia “Katon: Goukakyuu no Jutsu!”. O Raikiri é uma investida perfurante letal, com passagem pelo alvo, e ele grita “Raikiri!” ao executar.
 - Em ocasiões necessárias, consegue transformar-se em algo mais poderoso usando toda a força de seu Ki/chakra. Aparência, custo, regras e nome dessa transformação ainda não foram definidos.
 
 ## Referências registradas
@@ -21,7 +23,7 @@ Este registro distingue as decisões expressas de Samuel das propostas ainda em 
 - Método de produção por referências: ITOKIRI.
 - Identidade visual de base: máscara Oni escura, chifre direito anatômico quebrado, fratura dourada, cabelo preto com mecha branca, tecido vermelho gasto, tatuagem de dragão no braço direito e ombreira esquerda. Nova capa escura sobre o conjunto. Alterações continuam abertas à direção de Samuel.
 
-## Plano narrativo V03 — aprovado como base
+## Plano narrativo V03 — histórico, substituído pela correção V05
 
 Samuel respondeu “perfeito, gostei da sua ideia de plano”. A estrutura de 45 segundos passa a ser a base; detalhes de coreografia e execução ainda precisam de revisão visual.
 
@@ -39,7 +41,7 @@ Reduzir a investigação para dar 24 segundos ao combate. A progressão deve mos
 
 Recomendação: reservar a transformação completa para o confronto com Mom em uma continuação. Ela existe no universo, mas ainda não tem design definido. Caso Samuel queira a transformação neste capítulo, redesenhar o tempo e substituir uma referência, em vez de somar ações sem espaço.
 
-## Plano proposto das dez referências — ainda não aprovado
+## Distribuição V04 das dez referências — histórica, em revisão para V05
 
 O limite é de imagens de entrada, não de planos de câmera. Referências definem aparência; não garantem execução exata da coreografia. Evitar depender de uma grade com 21 quadros para controlar cada corte.
 
@@ -110,3 +112,7 @@ Para dar clareza à continuidade, V04 propõe matar dois: agricultor e carregado
 ## Avaliação da primeira tentativa recebida
 
 Original arquivado, verificado por hash e decodificado integralmente: 44,458333 s, 848×480, 24 fps, 1.067 quadros, áudio AAC estéreo. O preto final tem dez quadros. Samuel apontou golpes, movimentação, visual/estilo, continuidade e falas. Evidências: mão já demoníaca acima da poça aos 9,5 s; raio com palma e descargas em vez de estocadas claramente perfurantes entre 29–32 s; carregador perde a postura invertida; Mom ganha oito braços aos 39 s. Ver relatório para diferenças entre observações e hipóteses. Áudio preservado, mas não escutado nem transcrito nesta sessão; falas não validadas. Não houve nova geração pelo agente.
+
+## Correção expressa após o primeiro vídeo
+
+Samuel determinou que todos os sete aldeões/demônios morram antes de começar a subida até Mom, parte pela espada e parte por Raikiri. O fogo continua afastando, com o anúncio “Katon: Goukakyuu no Jutsu!”. O Raikiri exige grito e investida perfurante de passagem, não descarga de palma. Considerou a animação genérica e longe do esperado. Decisões e proposta de coreografia/estilo estão em `CORRECAO_V05.md`; a sugestão de quatro mortes de espada e três de raio ainda não foi aprovada. Não houve nova geração.

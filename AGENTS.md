@@ -2,7 +2,7 @@
 
 Samuel autorizou guardar todas as imagens e decisões deste projeto, incluindo no Git. O arquivamento faz parte da entrega de cada nova imagem.
 
-- Antes de qualquer trabalho, ler `production/DIRECAO_ATUAL.md` e `production/ACERVO_VERIFICADO.json`.
+- Antes de qualquer trabalho, ler `production/DIRECAO_ATUAL.md`, `production/CORRECAO_V05.md` e `production/ACERVO_VERIFICADO.json`. V04 é histórico: não enviar novamente sem aplicar as correções atuais. Todos os sete morrem antes da subida a Mom; espada e Raikiri são letais; os dois anúncios de técnica são obrigatórios.
 - Imediatamente após gerar ou receber uma imagem, localizar ou baixar o arquivo original e copiá-lo para `production/assets/`, com nome descritivo. Preservar os bytes e o arquivo de origem; não recriar, redimensionar ou substituir uma arte aprovada para arquivar.
 - Usar `python tools/archive_image.py CAMINHO NOME.png --status aprovado|proposta|historico` para verificar a imagem, arquivar e atualizar o inventário. Para inventariar os arquivos já salvos: `python tools/archive_image.py --refresh`.
 - Conferir dimensões, integridade e SHA-256 no inventário. Não chamar uma imagem de salva apenas porque foi exibida no chat ou porque uma ferramenta informou um caminho não verificado.

@@ -1,5 +1,7 @@
 # O Falso Santuário
 
+**Direção em vigor: `production/CORRECAO_V05.md`.** O pacote V04 é histórico e precisa de revisão antes de nova tentativa. A direção atual exige os sete guardiões mortos antes da subida a Mom, com espada e Raikiri, além dos anúncios “Katon: Goukakyuu no Jutsu!” e “Raikiri!”.
+
 Curta de terror folclórico japonês de 45 segundos, dirigido por Samuel Marques. Preparação visual para animação no Higgsfield com Kling como modelo pretendido.
 
 - `production/DIRECAO_ATUAL.md`: decisões, aprovações e plano narrativo.

@@ -38,13 +38,21 @@ def main():
         'bow_dragon_reference': 'Ainda nao ha arte especifica aprovada; efeito descrito apenas no prompt.',
         'credit_authorization': 'Nao autorizada nesta etapa; custo atual nao cotado.',
     }
+    compact = PROD / 'MOM_45S_PROMPT_COMPACTO_V02.txt'
+    text = compact.read_text()
+    assert len(text) < 4500 and len(text.encode()) < 4800
+    manifest['preferred_prompt'] = {
+        'file': compact.name, 'characters': len(text), 'utf8_bytes': len(text.encode()),
+        'sha256': hashlib.sha256(compact.read_bytes()).hexdigest(),
+        'reason': 'Original foi cortado por volta de 5000 caracteres; versao compacta preserva a finalizacao e as falas.',
+    }
     mpath = PROD / 'MOM_REFERENCIAS_MANIFEST.json'
     mpath.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
     output = ROOT / 'Luta_Mom_Referencias.zip'
     with zipfile.ZipFile(output, 'w', zipfile.ZIP_DEFLATED) as z:
         for entry in entries:
             z.write(PROD / entry['source'], 'luta_mom/' + entry['file'])
-        for name in ['LUTA_MOM.md', 'MOM_45S_PROMPT_RASCUNHO.txt', 'MOM_REFERENCIAS_MANIFEST.json']:
+        for name in ['LUTA_MOM.md', 'MOM_45S_PROMPT_COMPACTO_V02.txt', 'MOM_PROMPT_TAMANHO.json', 'MOM_REFERENCIAS_MANIFEST.json']:
             z.write(PROD / name, 'luta_mom/' + name)
     with zipfile.ZipFile(output) as z:
         assert z.testzip() is None

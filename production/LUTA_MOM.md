@@ -42,3 +42,7 @@ Essa é uma seleção própria para Mom, independente dos slots 1–10 da histó
 | 35–45 s | Flecha encaixada, arco na esquerda e corda puxada com a direita. Anuncia “Ryuga waga teki wo kurau!”; o disparo libera dragões espirituais que percorrem a linha dos fios e atravessam as projeções até Mom. Proposta de desfecho: o ataque alcança Mom real, rompe os fios, apaga as ilusões e a derrota; o protagonista termina exausto com o arco baixo. Esta resolução é proposta para revisão. |
 
 As ilusões são propostas de encenação para cumprir a intenção de Samuel. Não atribuir-lhe cada mecanismo acima como regra já definida. O ataque do arco encerra esta sequência; não acrescentar transformação completa ou novos poderes sem nova direção. Não há cotação atual nem autorização para executar vídeo.
+
+## Limite de texto observado
+
+Samuel informou que a interface interrompeu a colagem em “her six arms”. No rascunho original esse ponto termina no caractere 4.999; o arquivo inteiro tinha 5.835 caracteres. Isso indica um provável limite de 5.000, ainda sem leitura direta da propriedade do campo. A versão de uso atual é `MOM_45S_PROMPT_COMPACTO_V02.txt`, com 4.029 caracteres e 4.098 bytes UTF-8, preservando as seis referências, os tempos, as três falas e a derrota final de Mom. O rascunho longo permanece como histórico e saiu do ZIP atual. A versão compacta ainda precisa ser conferida inteira no campo antes de qualquer geração.

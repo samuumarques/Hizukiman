@@ -126,3 +126,7 @@ Samuel corrigiu a proposta de intervenção: não há nada de errado nas imagens
 ## Luta contra Mom — referências e rascunho
 
 Preparados `LUTA_MOM.md`, `MOM_45S_PROMPT_RASCUNHO.txt` e `MOM_REFERENCIAS_MANIFEST.json`. O pacote de seis referências usa somente imagens existentes e aprovadas: capa, Mom, altar, fogo, raio e detalhes. Sem aldeões nem antigos quadros de cerco. As referências são cópias exatas e os dragões do arco ainda não têm arte específica aprovada. Limite de referências deste modo, duração/configuração final e custo precisam ser conferidos na interface. Não houve nova imagem ou vídeo gerado.
+
+## Prompt de Mom compactado para o campo
+
+O texto longo foi truncado na interface no ponto correspondente ao caractere 4.999. Criado `MOM_45S_PROMPT_COMPACTO_V02.txt` (4.029 caracteres, 4.098 bytes UTF-8), preservando todos os marcos principais e a conclusão. O ZIP de Mom agora inclui apenas essa versão de uso; o rascunho original continua versionado como histórico. As mesmas seis imagens estão inalteradas. Não houve nova geração.

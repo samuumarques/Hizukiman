@@ -61,5 +61,12 @@
   "new_images_generated": 0,
   "image_edits": 0,
   "bow_dragon_reference": "Ainda nao ha arte especifica aprovada; efeito descrito apenas no prompt.",
-  "credit_authorization": "Nao autorizada nesta etapa; custo atual nao cotado."
+  "credit_authorization": "Nao autorizada nesta etapa; custo atual nao cotado.",
+  "preferred_prompt": {
+    "file": "MOM_45S_PROMPT_COMPACTO_V02.txt",
+    "characters": 4029,
+    "utf8_bytes": 4098,
+    "sha256": "c7e6343314e51c6ad13b71b36f109ad57e2ef4817f8fee3f8988b2cfa5190458",
+    "reason": "Original foi cortado por volta de 5000 caracteres; versao compacta preserva a finalizacao e as falas."
+  }
 }

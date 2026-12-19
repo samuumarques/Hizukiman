@@ -23,7 +23,7 @@ Este registro distingue as decisões expressas de Samuel das propostas ainda em 
 
 Samuel respondeu “perfeito, gostei da sua ideia de plano”. A estrutura de 45 segundos passa a ser a base; detalhes de coreografia e execução ainda precisam de revisão visual.
 
-Reduzir a investigação para dar 24 segundos ao combate. A progressão deve mostrar ataques coordenados, resistência e perda de terreno. Fogo e raio abrem passagens temporárias; não eliminam o bando inteiro. Funções e coreografia dos poderes abaixo são sugestões, não regras já estabelecidas.
+Reduzir a investigação para dar 24 segundos ao combate. A progressão deve mostrar ataques coordenados, resistência e perda de terreno. Samuel definiu funções distintas: a bola de fogo é usada principalmente para afastar o bando e ganhar espaço; o Raikiri é usado para matar alguns guardiões. O restante do grupo continua perigoso e coordenado. A coreografia detalhada ainda é proposta; essas funções passam a ser requisitos do prompt.
 
 | Tempo | Ação proposta |
 | --- | --- |
@@ -31,7 +31,7 @@ Reduzir a investigação para dar 24 segundos ao combate. A progressão deve mos
 | 7–12 s | Poça denuncia ausência da menina e forma demoníaca de um morador. Ele compreende; o cerco se fecha. |
 | 12–20 s | Primeiro encurralamento: dois atacam de frente enquanto outros fecham os lados. Ele defende, perde terreno e é prensado contra um torii. Ele embainha a katana, faz o selo e expele uma bola de fogo pela abertura da máscara; a técnica abre passagem apenas por um instante. |
 | 20–28 s | Segundo encurralamento: o grupo contorna o fogo; um prende seu braço direito e outro investe pelo flanco. Ele se liberta com dificuldade e recua até a base da escada. |
-| 28–36 s | Terceiro cerco: frente e retaguarda bloqueadas. Com a katana embainhada, concentra raio na mão direita e faz uma investida perfurante curta por uma abertura entre atacantes. Ele alcança a escadaria, com a capa danificada e respiração pesada; o bando permanece ativo atrás dele. |
+| 28–36 s | Terceiro cerco: frente e retaguarda bloqueadas. Com a katana embainhada, concentra raio na mão direita e executa investidas perfurantes letais contra alguns atacantes para romper o bloqueio. Ele alcança a escadaria, com a capa danificada e respiração pesada; os guardiões sobreviventes permanecem ativos atrás dele. |
 | 36–41 s | Ele chega ao altar. Os guardiões param no limite. Mom está sob o véu. A pausa muda a escala da ameaça. |
 | 41–45 s | O véu revela a forma aprovada de Mom: rosto alongado, feições deslocadas e concavidade central escura, sem olho âmbar. Ele firma a postura apesar do desgaste. Corte final antes do confronto direto. O movimento exato do véu será definido na encenação. |
 
@@ -93,4 +93,8 @@ Nove de nove imagens recebidas foram verificadas e preservadas byte a byte; os c
 
 ## Quadros de combate — produção atual
 
-Quadros 9 e 10 criados e arquivados como propostas v1: `assets/COMBATE_09_cerco_fogo_v1.png` e `assets/COMBATE_10_cerco_raio_v1.png`. Ambos preservados e verificados no inventário, ainda aguardando aprovação de Samuel. Usam diretamente as artes-base aprovadas. Ver notas de continuidade em QUADROS_COMBATE.md; não houve geração de vídeo.
+Quadros 9 e 10 criados e arquivados como propostas v1: `assets/COMBATE_09_cerco_fogo_v1.png` e `assets/COMBATE_10_cerco_raio_v1.png`. Ambos preservados e verificados no inventário e aprovados por Samuel como referências visuais. A aprovação exige que o prompt diferencie fogo para afastar de Raikiri para matar alguns guardiões; o quadro de preparação não representa o resultado final da técnica. Usam diretamente as artes-base aprovadas. Ver notas de continuidade em QUADROS_COMBATE.md; não houve geração de vídeo.
+
+## Função das técnicas — decisão expressa
+
+Samuel aprovou os quadros como referências: “para referenciar está bom”. Definiu bola de fogo principalmente para afastar e Raikiri para matar alguns. As imagens permanecem as mesmas; a progressão e os resultados devem estar explícitos no prompt. Trecho obrigatório registrado em `KLING_PROMPT_V03_RASCUNHO.md`. Quantidade exata e identidade dos mortos ainda não foram definidas, e não devem ser apresentadas como decisões já tomadas. Nenhuma geração de vídeo está autorizada por esta aprovação.

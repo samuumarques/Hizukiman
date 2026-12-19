@@ -17,7 +17,7 @@ Protagonista chega da esquerda, menina entre ele e os degraus. Ela aponta para a
 - Agricultor investe em diagonal; oleiro pressiona pelo centro; lenhador contorna pelo lado da floresta. Os outros fecham o terreno atrás, sem atacar um de cada vez.
 - Protagonista faz defesa breve de katana, perde espaço e recua para a lateral do poste do torii, voltando o corpo para a clareira. O poste limita sua esquiva.
 - Um contato entre defesa e ataque afasta os adversários por um instante. Ele embainha a katana uma única vez, libera as duas mãos e executa o selo. A bola de fogo sai da abertura da máscara em direção à clareira, longe da escadaria.
-- O oleiro precisa recuar/proteger-se; dois guardiões contornam o alcance da técnica. O fogo cria uma passagem lateral temporária e não derrota o grupo.
+- O oleiro precisa recuar/proteger-se; dois guardiões contornam o alcance da técnica. A bola de fogo é usada principalmente para afastar: faz os adversários recuarem e cria espaço temporário, sem encerrar o combate. Esta função foi definida por Samuel.
 
 ## Cerco 2 — 20–28 s: agarrão e perda de espaço
 
@@ -30,12 +30,12 @@ Protagonista chega da esquerda, menina entre ele e os degraus. Ela aponta para a
 
 - Oleiro bloqueia parte da base da escada; mulher e carregador fecham uma lateral; lenhador chega pela retaguarda. Existe uma abertura estreita entre o oleiro e o rochedo, estabelecida antes da investida.
 - Protagonista apoia a mão esquerda no pulso direito, reúne energia na mão direita tatuada e avança nessa abertura. Katana continua embainhada. Não criar lâmina de raio nem teletransporte.
-- A mão carregada rompe a guarda de quem intercepta sua trajetória; impacto breve, sem exigência de ferimento gráfico. Os demais reagem e perseguem. Mostrar partida e chegada no mesmo eixo, sem cortes que saltem o obstáculo inexplicavelmente.
-- Ele ganha os degraus, não a vitória sobre o bando. A energia desaparece após o avanço; respiração pesada, capa já rasgada.
+- O Raikiri é letal: a mão direita carregada atinge alguns guardiões em investidas perfurantes, que caem e permanecem mortos. Não mostrar apenas uma corrida entre inimigos ou um empurrão elétrico. Os sobreviventes reagem e perseguem. Mostrar preparação, deslocamento, contato e resultado no mesmo eixo. Quantidade e identidades dos mortos serão fechadas na decupagem; não ressuscitá-los em planos seguintes.
+- Ele ganha os degraus depois de matar alguns guardiões; os sobreviventes mantêm a ameaça. A energia desaparece após o avanço; respiração pesada, capa já rasgada.
 
 ## Chegada e Mom — 36–45 s
 
-O protagonista alcança o patamar. Guardiões seguem até a borda do espaço do altar e param juntos; o motivo dessa regra permanece uma proposta narrativa, sem explicação verbal. Mom velada ocupa o assento central. A câmera deixa o ritmo de combate e sustenta sua imobilidade.
+O protagonista alcança o patamar. Guardiões sobreviventes seguem até a borda do espaço do altar e param juntos; o motivo dessa regra permanece uma proposta narrativa, sem explicação verbal. Mom velada ocupa o assento central. A câmera deixa o ritmo de combate e sustenta sua imobilidade.
 
 Na revelação, duas mãos laterais podem afastar lentamente o tecido, deixando o rosto deformado já existente à mostra. Mãos centrais continuam em oração; aro de bronze e corpo ficam fixos. Não abrir novamente duas faces nem inserir olho âmbar. Esse movimento ainda precisa de quadro-chave próprio e validação. Protagonista firma a postura, sem transformação neste capítulo. Terminar antes do confronto direto; reservar o último meio segundo para preto se mantida essa escolha de montagem.
 
@@ -49,4 +49,4 @@ Na revelação, duas mãos laterais podem afastar lentamente o tecido, deixando 
 
 ## Referências e limitações
 
-Os dois ambientes novos ainda não são aprovação de coreografia. Faltam quadros compostos com protagonista e bando para os slots 9 e 10. A revisão de dez slots inclui a menina e divide os sete pares humano/demônio em grupos de quatro e três; testar legibilidade antes de reduzir tudo a uma única imagem minúscula. O limite de dez imagens é o limite informado pelo usuário, não evidência atual da interface do Higgsfield. Não há cotação nem vídeo produzido.
+Os dois ambientes novos ainda não são aprovação de coreografia. Os quadros compostos dos slots 9 e 10 foram criados, arquivados e aprovados como referências. As funções das técnicas são obrigatórias no prompt; os quadros não validam sozinhos a animação dos contatos e das mortes. A revisão de dez slots inclui a menina e divide os sete pares humano/demônio em grupos de quatro e três; testar legibilidade antes de reduzir tudo a uma única imagem minúscula. O limite de dez imagens é o limite informado pelo usuário, não evidência atual da interface do Higgsfield. Não há cotação nem vídeo produzido.

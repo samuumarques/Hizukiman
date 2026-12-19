@@ -28,7 +28,7 @@
       ],
       "bytes": 3137537,
       "sha256": "3ee9d103dd1da36cb59bfa92c81d008e3912ccc1c987e8b40113c7c438fa8f5d",
-      "status": "proposta"
+      "status": "aprovado"
     },
     {
       "arquivo": "assets/COMBATE_10_cerco_raio_v1.png",
@@ -38,7 +38,7 @@
       ],
       "bytes": 3089135,
       "sha256": "ae4536fd4df68573e595d3eadec11faf0f529c11aa5e5d51fc75bd3e8eaf0097",
-      "status": "proposta"
+      "status": "aprovado"
     },
     {
       "arquivo": "assets/ENV_01_clareira_proposta.png",

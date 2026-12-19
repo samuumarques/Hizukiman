@@ -93,4 +93,4 @@ Nove de nove imagens recebidas foram verificadas e preservadas byte a byte; os c
 
 ## Quadros de combate — produção atual
 
-Quadro 9, cerco e fogo, criado em `assets/COMBATE_09_cerco_fogo_v1.png` e arquivado com status proposta. Ainda não aprovado. Quadro 10 será criado em seguida, sem alteração das artes-base aprovadas.
+Quadros 9 e 10 criados e arquivados como propostas v1: `assets/COMBATE_09_cerco_fogo_v1.png` e `assets/COMBATE_10_cerco_raio_v1.png`. Ambos preservados e verificados no inventário, ainda aguardando aprovação de Samuel. Usam diretamente as artes-base aprovadas. Ver notas de continuidade em QUADROS_COMBATE.md; não houve geração de vídeo.

@@ -1,6 +1,6 @@
 # Quadros de combate — preparação
 
-Status: quadro 9 gerado como proposta v1; quadro 10 ainda em preparação. Nenhum quadro novo foi aprovado por Samuel. Não mudar designs aprovados. Estes são dois instantes de ação em tela cheia, não grades de storyboard. Não iniciar vídeo ou gastar créditos no Higgsfield nesta etapa.
+Status: quadros 9 e 10 gerados como propostas v1, arquivados e verificados. Ambos aguardam aprovação de Samuel. Não mudar designs aprovados. Estes são dois instantes de ação em tela cheia, não grades de storyboard. Não iniciar vídeo ou gastar créditos no Higgsfield nesta etapa.
 
 ## Quadro 9 — bola de fogo abrindo o cerco
 
@@ -16,8 +16,12 @@ Oleiro bloqueia parte dos primeiros degraus; abertura estreita entre ele e o roc
 
 ## Referências necessárias antes de gerar
 
-Todas as referências necessárias estão agora arquivadas em `assets/`: detalhes-base do protagonista, protagonista com capa, fogo, raio, as duas pranchas dos sete guardiões, Mom e os dois ambientes. As quatro pendências anteriores foram resolvidas pelo ZIP recebido. Consultar `ACERVO_VERIFICADO.json` para origem, integridade e nomes dos arquivos. O quadro 9 está em `assets/COMBATE_09_cerco_fogo_v1.png`; quadro 10 ainda não gerado.
+Todas as referências necessárias estão agora arquivadas em `assets/`: detalhes-base do protagonista, protagonista com capa, fogo, raio, as duas pranchas dos sete guardiões, Mom e os dois ambientes. As quatro pendências anteriores foram resolvidas pelo ZIP recebido. Consultar `ACERVO_VERIFICADO.json` para origem, integridade e nomes dos arquivos. Os quadros estão em `assets/COMBATE_09_cerco_fogo_v1.png` e `assets/COMBATE_10_cerco_raio_v1.png`, ambos com status proposta.
 
 ## Registro do quadro 9 — proposta v1
 
 Arquivo: `assets/COMBATE_09_cerco_fogo_v1.png`. Referências utilizadas: capa, técnica de fogo, as duas pranchas de guardiões e clareira, todas aprovadas. Sete adversários presentes; protagonista junto ao torii, fogo projetado para a clareira, oleiro central e carregador baixo. Arquivo original preservado e verificado no inventário. A composição ainda requer revisão de Samuel; figuras distantes da camponesa e do lenhador apresentam menor deformação do que suas fichas, ponto a conferir antes de aprovar continuidade final.
+
+## Registro do quadro 10 — proposta v1
+
+Arquivo: `assets/COMBATE_10_cerco_raio_v1.png`. Referências utilizadas: capa, técnica de raio, duas pranchas dos guardiões e clareira aprovadas. Protagonista no terço esquerdo, mão direita carregada com apoio da esquerda, oleiro e carregador invertido bloqueando a subida, demais guardiões fechando retaguarda e laterais. Arquivo preservado e verificado. Sete adversários presentes. Conferir antes da aprovação: legibilidade da brecha de passagem, direção do olhar e diferenciação do rasgo novo da capa. O modelo concentra adversários na frente dos degraus, de modo que a rota ainda precisa ser avaliada para animação. Não tratar uma imagem estática de preparação como validação do movimento de travessia.

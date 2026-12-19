@@ -2,7 +2,7 @@
 
 Todas as nove imagens de `recebidos/projetohizuman.zip` foram extraídas, abertas, verificadas e arquivadas sem modificação em `assets/`. O ZIP original também foi preservado. Não há pendências de arquivamento desse envio.
 
-`ACERVO_VERIFICADO.json` relaciona os nomes originais no ZIP aos destinos, dimensões, tamanhos e hashes SHA-256. Há dez PNGs em `assets/`: nove aprovados e uma versão anterior de Mom em `assets/historico/`.
+`ACERVO_VERIFICADO.json` relaciona os nomes originais no ZIP aos destinos, dimensões, tamanhos e hashes SHA-256. Há doze PNGs em `assets/`: nove aprovados, dois quadros de combate com status proposta e uma versão anterior de Mom em `assets/historico/`. Os dois quadros novos também foram arquivados e verificados; aguardam aprovação visual.
 
 `originais_transferidos/` preserva o pacote inicial com suas dez imagens e documentos. São históricos e não substituem os novos desenhos aprovados.
 

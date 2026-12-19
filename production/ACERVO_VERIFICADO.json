@@ -31,6 +31,16 @@
       "status": "proposta"
     },
     {
+      "arquivo": "assets/COMBATE_10_cerco_raio_v1.png",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "bytes": 3089135,
+      "sha256": "ae4536fd4df68573e595d3eadec11faf0f529c11aa5e5d51fc75bd3e8eaf0097",
+      "status": "proposta"
+    },
+    {
       "arquivo": "assets/ENV_01_clareira_proposta.png",
       "dimensoes": [
         1672,

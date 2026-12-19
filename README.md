@@ -12,7 +12,7 @@ Curta de terror folclórico japonês de 45 segundos, dirigido por Samuel Marques
 
 As nove imagens de `projetohizuman.zip` estão arquivadas integralmente em `production/assets/`, com nomes descritivos. O ZIP original está em `production/recebidos/projetohizuman.zip`. A correspondência de cada nome original para seu destino e SHA-256 consta no inventário. As quatro pendências anteriores foram resolvidas.
 
-O acervo atual contém nove imagens aprovadas, uma proposta anterior de Mom preservada como histórico e dez imagens do pacote inicial. Nenhuma imagem recebida no ZIP ficou pendente.
+O acervo atual contém nove imagens aprovadas, dois quadros de combate v1 com status proposta, uma versão anterior de Mom preservada como histórico e dez imagens do pacote inicial. Nenhuma imagem recebida no ZIP ficou pendente.
 
 Para verificar o acervo: `python tools/archive_image.py --refresh` (requer Pillow, disponível no ambiente atual).
 

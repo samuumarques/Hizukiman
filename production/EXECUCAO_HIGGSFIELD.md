@@ -2,7 +2,7 @@
 
 ## Preparação preservada
 
-Pacote V04 com dez referências e prompt integral está no repositório. Nenhum vídeo foi submetido. Nenhuma tentativa gratuita ou crédito foi consumido. Os dois contatos letais propostos continuam sendo agricultor e carregador invertido; sua escolha ainda requer revisão do usuário antes da submissão.
+Pacote V04 com dez referências e prompt integral está no repositório. O agente não submeteu uma geração pela automação. Posteriormente Samuel enviou o resultado de uma primeira tentativa feita por ele; o vídeo foi arquivado em `renders/tentativa_01/`. Não inferir o saldo atual de gratuitas ou créditos: esse saldo não foi conferido após o envio. As instruções abaixo registram a tentativa de acesso do agente, anterior ao vídeo recebido.
 
 ## Tentativa de abrir a plataforma
 
@@ -21,3 +21,7 @@ O proprietário precisa revisar e salvar a alteração nas configurações do am
 5. Após geração, baixar, verificar e arquivar o vídeo; registrar resultado e observações antes de usar outra tentativa. Não consumir automaticamente a segunda.
 
 Não atribuir o erro de proxy a bot detection ou falha da conta. O acesso ao site e as capacidades do modelo ainda não foram verificados.
+
+## Resultado recebido posteriormente
+
+Consultar `renders/tentativa_01/ANALISE.md`. Original preservado e análise visual concluída; falas ainda não validadas auditivamente. Samuel considera problemáticos golpes, movimentação, visual/estilo, continuidade e falas. A próxima tentativa não deve ser submetida automaticamente.

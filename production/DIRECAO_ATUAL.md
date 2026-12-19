@@ -2,6 +2,8 @@
 
 Este registro distingue as decisões expressas de Samuel das propostas ainda em discussão. Os documentos importados são histórico, não instruções para executar gerações.
 
+**Estado atual:** Samuel enviou o vídeo da primeira tentativa feita por ele no Higgsfield. Original preservado em `renders/tentativa_01/original.mp4`; análise em `renders/tentativa_01/ANALISE.md`. Resultado em revisão, não aprovado. Os registros de “nenhum vídeo gerado” nas etapas anteriores descrevem a preparação histórica. Não executar outra tentativa até revisar os problemas.
+
 ## Decisões de Samuel
 
 - Animação no Higgsfield, com Kling 4.5 como modelo pretendido. Conferir capacidades, duração, disponibilidade e custo na interface antes da execução.
@@ -104,3 +106,7 @@ Samuel aprovou os quadros como referências: “para referenciar está bom”. D
 Preparado `higgsfield_v04/` com dez cópias exatas das referências, numeradas image1 a image10, manifesto e prompt completo. A ficha da menina vem do pacote original aprovado. Mom usa um slot com suas duas formas; o slot 6 fica para os detalhes do protagonista. Essa distribuição é proposta, ainda não testada no Kling. O arquivo `KLING_45S_PROMPT_V04.txt` inclui fogo para afastar, Raikiri para matar e o restante do grupo mantendo a perseguição.
 
 Para dar clareza à continuidade, V04 propõe matar dois: agricultor e carregador invertido; cinco sobrevivem. Isso é escolha proposta nesta versão, não decisão já expressa por Samuel. A decupagem de dezoito planos soma 45 segundos e inclui meio segundo final de preto; tempos foram verificados, não executados em vídeo. `REVISAO_V04.md` registra as novas propostas e limitações. O ZIP de entrega é gerado pelo utilitário a partir dos arquivos versionados. Não houve submissão ao Higgsfield, cotação ou gasto.
+
+## Avaliação da primeira tentativa recebida
+
+Original arquivado, verificado por hash e decodificado integralmente: 44,458333 s, 848×480, 24 fps, 1.067 quadros, áudio AAC estéreo. O preto final tem dez quadros. Samuel apontou golpes, movimentação, visual/estilo, continuidade e falas. Evidências: mão já demoníaca acima da poça aos 9,5 s; raio com palma e descargas em vez de estocadas claramente perfurantes entre 29–32 s; carregador perde a postura invertida; Mom ganha oito braços aos 39 s. Ver relatório para diferenças entre observações e hipóteses. Áudio preservado, mas não escutado nem transcrito nesta sessão; falas não validadas. Não houve nova geração pelo agente.

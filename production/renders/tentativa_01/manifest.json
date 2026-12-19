@@ -1,10 +1,65 @@
 {
-  "status": "resultado_recebido_para_analise",
+  "status": "arquivado_e_analisado_visualmente",
   "source_filename": "hf_20261219_022636_189fca0a-bc9f-438e-bcce-cab6bd0586ff.mp4",
   "file": "original.mp4",
   "bytes": 16946274,
   "sha256": "f9969bcf8cc4c48ba9abeb0b16b6106ba4eacd02372d6aa52860a456a8fa90a6",
   "original_preserved": true,
   "platform_submission_parameters": "nao_confirmados; video enviado manualmente pelo usuario",
-  "audio_review": "pendente"
+  "audio_review": "pendente",
+  "analysis_scope": {
+    "visual": "45 amostras a 1 s; abertura a 0,5 s; trecho de raio a 0,25 s; quadros de detalhe",
+    "audio": "faixa preservada, não escutada nem transcrita; falas não validadas",
+    "actual_submission": "prompt e associação dos slots usados no site não confirmados"
+  },
+  "review_files": [
+    {
+      "file": "analise/abertura_detalhe.jpg",
+      "bytes": 298163,
+      "sha256": "c89c431b06c4a4a6a49f92a0d4dd04bf78824ef8190727e108954e2774757d9a"
+    },
+    {
+      "file": "analise/amostras_01.jpg",
+      "bytes": 265219,
+      "sha256": "fd6b02d29045fae233497ba15237c4bafba7bd3f5c89efb583b87f75984abd55"
+    },
+    {
+      "file": "analise/amostras_02.jpg",
+      "bytes": 238975,
+      "sha256": "1726b0156203256aa65cbe36670761c85e3b777134ac0933d03729d5f85d3142"
+    },
+    {
+      "file": "analise/amostras_03.jpg",
+      "bytes": 268382,
+      "sha256": "d6788c03b1b6c386c43c424f2804a803d72abb043e79b846333a17d3718a21c9"
+    },
+    {
+      "file": "analise/mom_39.png",
+      "bytes": 510554,
+      "sha256": "aa345b42f0e28454906d1c5fb72e744ed8174db8947ebe4bac342d6df965626b"
+    },
+    {
+      "file": "analise/raio_31_5.png",
+      "bytes": 413008,
+      "sha256": "0aacdfdaace41bd0d9cfe3e950a8d2cd8edfc9823e8a2f414fa493993cee2003"
+    },
+    {
+      "file": "analise/raio_detalhe.jpg",
+      "bytes": 429335,
+      "sha256": "7f6357b70532f9a6fca437548db74ea63d1e6ec936e3c08da728b56b41561147"
+    },
+    {
+      "file": "analise/reflexo_09_5.png",
+      "bytes": 463959,
+      "sha256": "f78b26ca2616478cf9f60b64bffa8019561ea5f756a485026ca516b16e1297a8"
+    },
+    {
+      "file": "analise/verificacoes.json",
+      "bytes": 605,
+      "sha256": "3cbdbc7dd9a8a935a5cf72df2f846752b3ebef7a69234a047da07847cbf4be74"
+    }
+  ],
+  "analysis_report": "ANALISE.md",
+  "analysis_report_sha256": "f20720009bef1dcaaf46ac92ddb8d6fe737577e280fc0eb8d37d04de7a4b520c",
+  "user_feedback": "Golpes, movimentação, visual e estilo da animação, continuidade e falas."
 }

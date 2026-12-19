@@ -1,0 +1,19 @@
+{
+  "duration_seconds": 44.458333,
+  "frames": "1067",
+  "expected_frames_at_24fps": 1080,
+  "blackdetect_thresholds": {
+    "duration": 0.08,
+    "pixel_luma": 0.1,
+    "black_pixel_ratio": 0.98
+  },
+  "black_intervals": [
+    "[blackdetect @ 0x7fb400002780] black_start:44.041667 black_end:44.416667 black_duration:0.375"
+  ],
+  "audio_transcription": "nao_realizada",
+  "submitted_prompt_and_reference_order": "nao_confirmados",
+  "decoded_video_frames": 1067,
+  "trailing_black_frames": 10,
+  "trailing_black_duration_seconds": 0.4166666666666667,
+  "actual_black_start_seconds": 44.041666666666664
+}

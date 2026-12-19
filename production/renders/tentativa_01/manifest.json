@@ -1,0 +1,10 @@
+{
+  "status": "resultado_recebido_para_analise",
+  "source_filename": "hf_20261219_022636_189fca0a-bc9f-438e-bcce-cab6bd0586ff.mp4",
+  "file": "original.mp4",
+  "bytes": 16946274,
+  "sha256": "f9969bcf8cc4c48ba9abeb0b16b6106ba4eacd02372d6aa52860a456a8fa90a6",
+  "original_preserved": true,
+  "platform_submission_parameters": "nao_confirmados; video enviado manualmente pelo usuario",
+  "audio_review": "pendente"
+}

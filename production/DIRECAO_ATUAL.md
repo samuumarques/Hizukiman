@@ -90,3 +90,7 @@ Samuel determinou guardar todas as imagens recebidas e futuras, autorizando o Gi
 ## Arquivamento concluído — projetohizuman.zip
 
 Nove de nove imagens recebidas foram verificadas e preservadas byte a byte; os cinco arquivos já existentes foram confirmados e os quatro ausentes foram adicionados. O ZIP original também está preservado em `recebidos/projetohizuman.zip`. Todas as pendências anteriores de capa, fogo e guardiões estão resolvidas. O inventário registra origem e hash para cada arquivo. Essa conclusão diz respeito ao arquivamento; os quadros de combate e a animação ainda não foram produzidos.
+
+## Quadros de combate — produção atual
+
+Quadro 9, cerco e fogo, criado em `assets/COMBATE_09_cerco_fogo_v1.png` e arquivado com status proposta. Ainda não aprovado. Quadro 10 será criado em seguida, sem alteração das artes-base aprovadas.

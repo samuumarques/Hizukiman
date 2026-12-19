@@ -21,6 +21,16 @@
       "status": "aprovado"
     },
     {
+      "arquivo": "assets/COMBATE_09_cerco_fogo_v1.png",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "bytes": 3137537,
+      "sha256": "3ee9d103dd1da36cb59bfa92c81d008e3912ccc1c987e8b40113c7c438fa8f5d",
+      "status": "proposta"
+    },
+    {
       "arquivo": "assets/ENV_01_clareira_proposta.png",
       "dimensoes": [
         1672,

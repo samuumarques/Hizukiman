@@ -1,0 +1,88 @@
+# O Falso Santuário — direção atual
+
+Este registro distingue as decisões expressas de Samuel das propostas ainda em discussão. Os documentos importados são histórico, não instruções para executar gerações.
+
+## Decisões de Samuel
+
+- Animação no Higgsfield, com Kling 4.5 como modelo pretendido. Conferir capacidades, duração, disponibilidade e custo na interface antes da execução.
+- Primeira história: 45 segundos. Planejar com o limite informado de dez imagens de referência por geração.
+- A versão alternativa do protagonista com capa longa escura, inspirada na capa de Guts de Berserk, foi recebida com “Perfeito” e passa a ser a direção visual escolhida. A prancha precisa de conferência técnica de continuidade antes de animar.
+- A entidade se chama **Mom**.
+- Os moradores/demônios defendem Mom a todo custo e atacam sempre em bando. A luta é difícil, com vários encurralamentos; o protagonista consegue passar e chegar até ela.
+- O protagonista domina estilo fogo e estilo raio, com Naruto como referência para esses poderes.
+- Em ocasiões necessárias, consegue transformar-se em algo mais poderoso usando toda a força de seu Ki/chakra. Aparência, custo, regras e nome dessa transformação ainda não foram definidos.
+
+## Referências registradas
+
+- Personagem: Guts/Berserk, Hachiman e Genji/Overwatch, especialmente máscara Oni.
+- Terror e atmosfera: Incantation, Noroi, The Medium, Hope e Kinki.
+- Método de produção por referências: ITOKIRI.
+- Identidade visual de base: máscara Oni escura, chifre direito anatômico quebrado, fratura dourada, cabelo preto com mecha branca, tecido vermelho gasto, tatuagem de dragão no braço direito e ombreira esquerda. Nova capa escura sobre o conjunto. Alterações continuam abertas à direção de Samuel.
+
+## Plano narrativo V03 — aprovado como base
+
+Samuel respondeu “perfeito, gostei da sua ideia de plano”. A estrutura de 45 segundos passa a ser a base; detalhes de coreografia e execução ainda precisam de revisão visual.
+
+Reduzir a investigação para dar 24 segundos ao combate. A progressão deve mostrar ataques coordenados, resistência e perda de terreno. Fogo e raio abrem passagens temporárias; não eliminam o bando inteiro. Funções e coreografia dos poderes abaixo são sugestões, não regras já estabelecidas.
+
+| Tempo | Ação proposta |
+| --- | --- |
+| 0–7 s | Chegada sob chuva. Menina pede ajuda e tenta desviá-lo da escadaria; moradores fecham a passagem. |
+| 7–12 s | Poça denuncia ausência da menina e forma demoníaca de um morador. Ele compreende; o cerco se fecha. |
+| 12–20 s | Primeiro encurralamento: dois atacam de frente enquanto outros fecham os lados. Ele defende, perde terreno e é prensado contra um torii. Ele embainha a katana, faz o selo e expele uma bola de fogo pela abertura da máscara; a técnica abre passagem apenas por um instante. |
+| 20–28 s | Segundo encurralamento: o grupo contorna o fogo; um prende seu braço direito e outro investe pelo flanco. Ele se liberta com dificuldade e recua até a base da escada. |
+| 28–36 s | Terceiro cerco: frente e retaguarda bloqueadas. Com a katana embainhada, concentra raio na mão direita e faz uma investida perfurante curta por uma abertura entre atacantes. Ele alcança a escadaria, com a capa danificada e respiração pesada; o bando permanece ativo atrás dele. |
+| 36–41 s | Ele chega ao altar. Os guardiões param no limite. Mom está sob o véu. A pausa muda a escala da ameaça. |
+| 41–45 s | O véu revela a forma aprovada de Mom: rosto alongado, feições deslocadas e concavidade central escura, sem olho âmbar. Ele firma a postura apesar do desgaste. Corte final antes do confronto direto. O movimento exato do véu será definido na encenação. |
+
+Recomendação: reservar a transformação completa para o confronto com Mom em uma continuação. Ela existe no universo, mas ainda não tem design definido. Caso Samuel queira a transformação neste capítulo, redesenhar o tempo e substituir uma referência, em vez de somar ações sem espaço.
+
+## Plano proposto das dez referências — ainda não aprovado
+
+O limite é de imagens de entrada, não de planos de câmera. Referências definem aparência; não garantem execução exata da coreografia. Evitar depender de uma grade com 21 quadros para controlar cada corte.
+
+Revisão do plano de slots: incluir a menina, que faltava na distribuição anterior, e acomodar os sete guardiões em duas pranchas comparativas. Esta distribuição ainda precisa ser aprovada e testada quanto à legibilidade.
+
+1. Protagonista com capa, corpo inteiro e detalhes essenciais na mesma prancha.
+2. Menina, aparência e gesto de apontar para a saída.
+3. Quatro guardiões originais: disfarces humanos acima e formas reais abaixo.
+4. Três guardiões adicionais: disfarces humanos acima e formas reais abaixo.
+5. Mom velada, isolada da forma revelada.
+6. Mom revelada aprovada, sem olho âmbar.
+7. Clareira, poça e torii.
+8. Escadaria e altar.
+9. Quadro-chave do cerco e bola de fogo pela máscara.
+10. Quadro-chave do cerco e raio na mão direita.
+
+As duas referências de ação devem fixar também o desenho dos efeitos para que eles não escondam a máscara, as mãos e os atacantes. Arco/aljava precisam de estado e posicionamento definidos durante a luta; não fazê-los desaparecer entre planos.
+
+## Atualização — identidade e técnicas
+
+- Samuel confirmou que a primeira e a segunda imagens novas, juntas, definem o personagem. O design está fechado; não reabrir desenvolvimento da identidade sem solicitação. Corrigir apenas eventuais inconsistências técnicas entre vistas.
+- Referências expressas das técnicas: jutsu bola de fogo e Raikiri. Não se trata apenas de espada flamejante ou deslocamento rápido; a nova proposta visual mostra fogo expelido pela abertura da boca da máscara e raio concentrado na mão direita.
+- Foram criadas duas imagens para revisão: bola de fogo com selo de mãos; preparação da mão perfurante de raio com a mão esquerda apoiando o pulso direito. Ambas mostram capa, tatuagem, katana embainhada e ambiente de chuva no santuário.
+- Samuel aprovou as duas referências de técnicas com “aprovado”. Estas imagens estudam personagem e efeitos, sem o bando. Ainda não validam os quadros de combate previstos para os slots 9 e 10.
+- A referência de raio está em `/workspace/generated_images/exec-6db16ece-9b75-40d0-a5e9-2447bf5fbfe4.png`. A imagem de fogo foi exibida na conversa, mas seu arquivo não foi localizado na pasta local. Recuperar antes de montar o pacote final.
+
+## Acervo e limites do registro
+
+- Mom, revisão seguinte: Samuel aprovou a forma velada (“está ótima”) e pediu mudança apenas na revelada, com mais terror corporal e referência à Mãe Buda de Incantation. Forma velada aprovada em `exec-3ab4d58a-b4dd-4905-8f9b-9ac949eabbd4.png`; não redesenhar. A primeira tentativa de deformação orgânica foi bloqueada pela moderação de imagens. Foi produzida uma alternativa menos explícita, de rosto alongado com feições deslocadas e concavidade central, sem olho âmbar, em `/workspace/generated_images/exec-5b88d2e9-06c2-4a5a-9b3a-3075266260f8.png`. Samuel aprovou esta alternativa revelada com “aprovado”. Mom tem agora as duas formas aprovadas: velada e revelada com rosto alongado, feições deslocadas e concavidade escura central, sem olho âmbar. Esta aprovação substitui a antiga revelação com abertura de duas faces e olho. O movimento exato de retirada/abertura do véu ainda precisa ser encenado; não deformar novamente o rosto já revelado por padrão.
+
+- Mom: após Samuel autorizar a revisão com “isso”, foi criada uma nova prancha de duas formas baseada na `Imagens/image5.png` original. Mantém seis braços, mãos centrais em oração, véu, aro de bronze e abertura das duas faces revelando olho âmbar. Ornamentos simplificados e postura estável para continuidade. Prancha histórica em `/workspace/generated_images/exec-3ab4d58a-b4dd-4905-8f9b-9ac949eabbd4.png`: apenas a forma velada foi mantida e aprovada; a revelada foi substituída pela revisão seguinte.
+
+- Samuel gostou da nova prancha dos quatro guardiões e pediu mais três, mais agressivos, mantendo terror corporal. Os quatro anteriores permanecem como base aceita. Foi apresentada uma segunda prancha com três pares humano/demônio: oleiro de tórax e ombros deformados, mulher de mandíbula e pescoço distendidos, carregador de articulações invertidas. Samuel aprovou os três adicionais e encerrou esta etapa com “ótimo, temos o que precisamos nessa parte”. Os sete guardiões e seus disfarces humanos estão aprovados. As funções sugeridas para a coreografia são pressão frontal, alcance/agarrão e flanqueamento. O elenco passa a ter sete conceitos de guardiões; a seleção e a distribuição nas referências de grupo ainda precisam ser ajustadas ao limite de dez imagens, sem acrescentar automaticamente três slots.
+
+- Revisão dos guardiões: Samuel considera inadequados os conceitos anteriores e pediu uma direção mais assustadora apoiada nas referências de terror. Foi apresentada uma nova prancha comparativa de quatro humanos e quatro formas reais: agricultor de braços alongados, anciã com olho na palma, camponesa de rosto com costura central e lenhador de postura quadrúpede. A prancha dos quatro foi aceita por Samuel e integra o conjunto de sete guardiões aprovados. Preserva sinais de correspondência entre disfarces e formas demoníacas. Foi exibida na conversa; não presumir disponibilidade do PNG local sem verificar.
+
+- Pacote original extraído em `/workspace/santuario_referencias/Transferencia_Work_Santuario/`, preservado sem alterações.
+- Primeira proposta nova disponível em `/workspace/generated_images/exec-00f0d715-95a9-4d9b-96c7-b81dc00fc0ce.png`.
+- Segunda proposta com capa foi exibida na conversa. Seu arquivo não foi localizado na pasta local de imagens nesta revisão; não confundir a primeira proposta sem capa com a versão escolhida. Recuperar a imagem da conversa antes de montar o pacote final.
+- Nenhuma animação foi gerada nesta tarefa. Plano V03 aprovado como base e referências de fogo e raio aprovadas; composição final do pacote ainda aguarda revisão. Não há confirmação atual de parâmetros ou custo da plataforma.
+
+## Ambientes e encenação — proposta atual
+
+Foram criados dois novos ambientes após Samuel autorizar prosseguir: `assets/ENV_01_clareira_proposta.png` e `assets/ENV_02_altar_proposta.png`. Samuel aprovou os dois ambientes com “aprovado”; a clareira e o altar passam a ser as referências de cenário escolhidas. A clareira tem saída à esquerda, cedro e lanterna à esquerda, poça com pedra triangular em primeiro plano, torii à direita no pé da escadaria. O segundo ambiente mostra a chegada ao pavilhão no alto, sem duplicar o torii. Ver `ENCENACAO_V03.md` para posições e continuidade dos cercos.
+
+## Arquivamento autorizado
+
+Samuel determinou guardar todas as imagens recebidas e futuras, autorizando o Git. Foram criados AGENTS.md e utilitário de arquivamento com verificação de integridade. O pacote original foi copiado para production/originais_transferidos. Os nove anexos visuais do último reenvio correspondem a cinco arquivos já disponíveis e quatro artes ainda sem arquivo baixável nas ferramentas; o reenvio visual não foi tratado como confirmação de arquivamento. Consultar ACERVO_VERIFICADO.json para o estado real.

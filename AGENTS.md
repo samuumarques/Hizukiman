@@ -1,0 +1,15 @@
+# Continuidade e arquivamento obrigatório
+
+Samuel autorizou guardar todas as imagens e decisões deste projeto, incluindo no Git. O arquivamento faz parte da entrega de cada nova imagem.
+
+- Antes de qualquer trabalho, ler `production/DIRECAO_ATUAL.md` e `production/ACERVO_VERIFICADO.json`.
+- Imediatamente após gerar ou receber uma imagem, localizar ou baixar o arquivo original e copiá-lo para `production/assets/`, com nome descritivo. Preservar os bytes e o arquivo de origem; não recriar, redimensionar ou substituir uma arte aprovada para arquivar.
+- Usar `python tools/archive_image.py CAMINHO NOME.png --status aprovado|proposta|historico` para verificar a imagem, arquivar e atualizar o inventário. Para inventariar os arquivos já salvos: `python tools/archive_image.py --refresh`.
+- Conferir dimensões, integridade e SHA-256 no inventário. Não chamar uma imagem de salva apenas porque foi exibida no chat ou porque uma ferramenta informou um caminho não verificado.
+- Se o retorno da geração incluir dados de imagem, persistir os dados enquanto estiverem disponíveis. Se a ferramenta expuser só a imagem na conversa, sem arquivo ou identificador baixável, informar a limitação imediatamente, antes de criar outras imagens. Nunca deixar a pendência escondida por vários turnos.
+- Atualizar decisões e aprovações sem confundir proposta com aprovação. Registrar em commit os novos arquivos de imagem e documentos a cada entrega; enviar ao remoto autorizado quando disponível, preservando erros de acesso e sem force push.
+- Se uma imagem recebida não tiver arquivo acessível, registrar explicitamente no inventário e interromper apenas trabalhos que dependam dela. Não afirmar que o Git ou o histórico do chat a arquivaram automaticamente.
+- Não gerar novas versões para substituir silenciosamente os arquivos ausentes. Não usar os conceitos antigos rejeitados como substitutos dos aprovados.
+- O usuário autorizou arquivamento e continuidade da preparação visual. Execução de vídeo e gastos no Higgsfield precisam de parâmetros, custo e autorização específica.
+
+Este workspace já é isolado. Usar o checkout existente; não criar worktrees sem solicitação.

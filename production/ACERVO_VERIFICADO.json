@@ -1,0 +1,164 @@
+{
+  "imagens_locais_verificadas": [
+    {
+      "arquivo": "assets/CHAR_01_detalhes_base.png",
+      "dimensoes": [
+        1536,
+        1024
+      ],
+      "bytes": 2714899,
+      "sha256": "b397f87dcbfa98cd36fd7b6e7639c4441f0719c5c7cd42c2b94c2510f4b534c5",
+      "status": "aprovado"
+    },
+    {
+      "arquivo": "assets/ENV_01_clareira_proposta.png",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "bytes": 2909578,
+      "sha256": "37dd4cff051b68cd7bfb5d03d4f031b1c57791f0fd1999ef06ad71d3122b3c33",
+      "status": "aprovado"
+    },
+    {
+      "arquivo": "assets/ENV_02_altar_proposta.png",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "bytes": 2785092,
+      "sha256": "c2b517ca7d35c4a36ed1835bc5341f2b355dcdcceeec46f5e587579a3781c593",
+      "status": "aprovado"
+    },
+    {
+      "arquivo": "assets/FX_02_raio_aprovado.png",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "bytes": 2693582,
+      "sha256": "78edfe546f2fd292aff14d9f9498104c1413a5e7790659e04730d5bb7e02d285",
+      "status": "aprovado"
+    },
+    {
+      "arquivo": "assets/MOM_duas_formas_aprovadas.png",
+      "dimensoes": [
+        1701,
+        925
+      ],
+      "bytes": 2337614,
+      "sha256": "4ab97d957750be013d88e34ee4fe9698d01235fac412437bb4cc629ed59ec497",
+      "status": "aprovado"
+    },
+    {
+      "arquivo": "assets/historico/MOM_proposta_anterior_olho_ambar.png",
+      "dimensoes": [
+        1701,
+        925
+      ],
+      "bytes": 2580725,
+      "sha256": "7ce92e5626cd60160f455d3c583ca5b2780aed8ee3c55317329edd88d16c7cfe",
+      "status": "historico"
+    }
+  ],
+  "artes_exibidas_na_conversa_sem_arquivo_local": [
+    "Protagonista com capa — prancha aprovada",
+    "Bola de fogo — referência aprovada",
+    "Quatro guardiões — prancha aprovada",
+    "Três guardiões adicionais — prancha aprovada"
+  ],
+  "observacao": "Acervo parcial. As quatro artes ausentes não foram recuperadas nem recriadas. Os originais transferidos são histórico e não substituem os novos designs aprovados.",
+  "originais_transferidos_verificados": [
+    {
+      "arquivo": "originais_transferidos/Imagens/image1.png",
+      "dimensoes": [
+        1536,
+        1024
+      ],
+      "bytes": 3035120,
+      "sha256": "8055c9c1c20e6e5dcbd4c82abd0d149d308b39c05c5f128f68a264f854f308ed"
+    },
+    {
+      "arquivo": "originais_transferidos/Imagens/image10.png",
+      "dimensoes": [
+        1106,
+        1422
+      ],
+      "bytes": 3533915,
+      "sha256": "330f051c114dcd787af8c36be5de1749da063f069ae8f4a06141ff3c15326e47"
+    },
+    {
+      "arquivo": "originais_transferidos/Imagens/image2.png",
+      "dimensoes": [
+        1536,
+        1024
+      ],
+      "bytes": 2073100,
+      "sha256": "3bdf422ab0517c4a62bc3382d15a8a0acb9b20a3147e5e4826edab5cc0194161"
+    },
+    {
+      "arquivo": "originais_transferidos/Imagens/image3.png",
+      "dimensoes": [
+        1706,
+        922
+      ],
+      "bytes": 3204469,
+      "sha256": "7e79d0416a02caaa35250964ebc5e4c3b656febf5d4b4110d4184862c3476b9d"
+    },
+    {
+      "arquivo": "originais_transferidos/Imagens/image4.png",
+      "dimensoes": [
+        1536,
+        1024
+      ],
+      "bytes": 2996864,
+      "sha256": "8c1171e40bfabf94d0eddc603f1dc441e6a2aa92127c0b5fb6d6dfde1d2e890c"
+    },
+    {
+      "arquivo": "originais_transferidos/Imagens/image5.png",
+      "dimensoes": [
+        1701,
+        924
+      ],
+      "bytes": 3678997,
+      "sha256": "c2776116a131cd4793ddd0dd570f7c4ee3b9f6c2e8aa1fa5ce0ac93da373e179"
+    },
+    {
+      "arquivo": "originais_transferidos/Imagens/image6.png",
+      "dimensoes": [
+        1817,
+        866
+      ],
+      "bytes": 2663047,
+      "sha256": "b6a1b8b823af9ea5c238290a7cd1a4b2c88b45830edf190ce1241bb731ab87a4"
+    },
+    {
+      "arquivo": "originais_transferidos/Imagens/image7.png",
+      "dimensoes": [
+        1921,
+        819
+      ],
+      "bytes": 2413620,
+      "sha256": "fd88deb3e4638c3ae140a17c06162a345e749d4b9d59a6829d707f3c0a127198"
+    },
+    {
+      "arquivo": "originais_transferidos/Imagens/image8.png",
+      "dimensoes": [
+        1920,
+        819
+      ],
+      "bytes": 2387501,
+      "sha256": "8ad12119ac2e4dfb1f32269c718a636d35cc07315eb9444c95f14063fc3416b7"
+    },
+    {
+      "arquivo": "originais_transferidos/Imagens/image9.png",
+      "dimensoes": [
+        1562,
+        1007
+      ],
+      "bytes": 3081551,
+      "sha256": "4f02efb7a5b5b7fed9d085050a38f440ca56cfe5b140dd6cbba3c11d3c864fb2"
+    }
+  ],
+  "estado_do_acervo": "parcial"
+}

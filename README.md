@@ -43,3 +43,7 @@ Usar `production/KLING_45S_PROMPT_V05.txt` e revisar `production/REVISAO_V05_PRO
 ## Luta contra Mom — Anime Studio
 
 Direção atual em `production/LUTA_MOM.md`. Seleção de seis imagens existentes em `production/MOM_REFERENCIAS_MANIFEST.json`; prompt compacto de 45 s proposto em `production/MOM_45S_PROMPT_COMPACTO_V02.txt` (4.029 caracteres). O rascunho longo anterior fica como histórico após truncamento relatado no campo. Fast é escolha do usuário. Para reconstruir o ZIP de referências: `python tools/build_mom_package.py`. Não confundir essa ordem própria com os dez slots da história dos guardiões. Não houve execução ou autorização de gasto.
+
+## Continuação de Mom — dez segundos
+
+Novo filme aceito em `production/renders/mom_01/original.mp4`. A continuação proposta em `production/MOM_FINAL_10S_PROMPT_V01.txt` parte de seu último quadro, preservado em `production/assets/CONT_MOM_ultimo_frame_aceito.png`. Ler `production/MOM_FINAL_10S.md` antes de executar: câmera contínua, Ki, Mom real, espada e raios ambientais. Reconstruir ZIP com `python tools/build_mom_final10.py`. Não houve geração deste trecho.

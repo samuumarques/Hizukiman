@@ -2,6 +2,8 @@
 
 Este registro distingue as decisões expressas de Samuel das propostas ainda em discussão. Os documentos importados são histórico, não instruções para executar gerações.
 
+**Entrega atual: continuação de Mom em dez segundos, plano-sequência.** Samuel aceitou o novo vídeo como “bem bom”, informou saldo de dez créditos e pediu carga de Ki para enxergar Mom real, espada energizada para decapitar e raios atraídos do ambiente para desintegrar o corpo. Seguir `MOM_FINAL_10S.md`. Original aceito e último quadro estão em `renders/mom_01/`. Não repetir o ataque do arco nem reiniciar a cena. A proposta recomenda One take para a câmera contínua, com ação rápida no texto; nenhum gasto foi executado.
+
 **Foco atual: luta contra Mom no Anime Studio.** Consultar `LUTA_MOM.md`. Samuel escolheu Fast e manteve Katon/Raikiri, acrescentando ilusões inspiradas nos genjutsus de Itachi e ataque final do arco com poder Shimada inspirado em Hanzo, com a fala “Ryuga waga teki wo kurau!”. A seleção de referências para Mom é própria e não altera as artes. Foram oferecidos 22 s ou 45 s/480p; a recomendação de produção é 45 s/480p/Fast, ainda para revisão. O custo de 1080p aumenta segundo Samuel. Nenhuma execução foi autorizada por esta descrição.
 
 **Direção atual:** seguir `CORRECAO_V05.md`. A V04 está superada para execução: a nova versão exige os sete mortos antes da subida, mortes de espada e Raikiri e os dois anúncios de técnica. A divisão exata de vítimas e os novos tempos ainda são propostas. Samuel confirmou que as imagens estão corretas: manter as dez referências e corrigir o prompt. O estilo é anime 2D dos anos 90 com traço e acabamento modernos, melhorando animação, atuação e câmera.
@@ -130,3 +132,9 @@ Preparados `LUTA_MOM.md`, `MOM_45S_PROMPT_RASCUNHO.txt` e `MOM_REFERENCIAS_MANIF
 ## Prompt de Mom compactado para o campo
 
 O texto longo foi truncado na interface no ponto correspondente ao caractere 4.999. Criado `MOM_45S_PROMPT_COMPACTO_V02.txt` (4.029 caracteres, 4.098 bytes UTF-8), preservando todos os marcos principais e a conclusão. O ZIP de Mom agora inclui apenas essa versão de uso; o rascunho original continua versionado como histórico. As mesmas seis imagens estão inalteradas. Não houve nova geração.
+
+## Resultado de Mom aceito e continuação
+
+Vídeo aceito preservado em `renders/mom_01/original.mp4`: 43,458333 s, 848×480, 24 fps. O último quadro (índice 1.042, 43,416667 s) foi extraído sem recorte/redesenho e arquivado como `assets/CONT_MOM_ultimo_frame_aceito.png`. A composição inicial da continuação deve manter o guerreiro à esquerda e Mom à direita, diante do pavilhão.
+
+Prompt proposto de 3.385 caracteres em `MOM_FINAL_10S_PROMPT_V01.txt`, com novo estado de Ki contido, identificação da Mom real, corte de espada e destruição por descargas vindas do cenário, tudo em dez segundos sem cortes. O corpo é destruído após separação da cabeça em silhueta, sem detalhe gráfico de ferida. `MOM_FINAL_10S_MANIFEST.json` registra origens, tamanhos e hashes. A função real de continuação/start frame na plataforma e o custo ainda precisam ser conferidos; apenas anexar uma referência não garante emenda exata.

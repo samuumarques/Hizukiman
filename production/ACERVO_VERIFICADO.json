@@ -41,6 +41,16 @@
       "status": "aprovado"
     },
     {
+      "arquivo": "assets/CONT_MOM_ultimo_frame_aceito.png",
+      "dimensoes": [
+        848,
+        480
+      ],
+      "bytes": 840156,
+      "sha256": "bc0df6c85b30b32b50dc5111a8ab2b992be62a28c00ea5976f3d401be55b3179",
+      "status": "aprovado"
+    },
+    {
       "arquivo": "assets/ENV_01_clareira_proposta.png",
       "dimensoes": [
         1672,

@@ -6,5 +6,21 @@
   "user_feedback": "ficou bem bom o resultado",
   "status": "resultado_aceito_como_base_para_continuacao",
   "remaining_budget_user_report": "10 creditos equivalentes a 10 segundos; nao conferido na plataforma",
-  "original_preserved": true
+  "original_preserved": true,
+  "continuation_frame": {
+    "file": "ultimo_frame.png",
+    "source_frame_index_zero_based": 1042,
+    "source_timestamp_seconds": 43.416666666666664,
+    "source_dimensions": [
+      848,
+      480
+    ],
+    "sha256": "bc0df6c85b30b32b50dc5111a8ab2b992be62a28c00ea5976f3d401be55b3179",
+    "process": "Frame final extraido em PNG, sem recorte ou redesenho."
+  },
+  "final_review_sheet": {
+    "file": "final_amostras.jpg",
+    "sha256": "ac107dcc82565b3aeab7fa371fa961f6dbaedf960575fcc65e16ef221adb75d1",
+    "purpose": "Amostragem do final para conferir a continuidade, nao e referencia a carregar."
+  }
 }

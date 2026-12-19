@@ -2,6 +2,8 @@
 
 Este registro distingue as decisões expressas de Samuel das propostas ainda em discussão. Os documentos importados são histórico, não instruções para executar gerações.
 
+**Foco atual: luta contra Mom no Anime Studio.** Consultar `LUTA_MOM.md`. Samuel escolheu Fast e manteve Katon/Raikiri, acrescentando ilusões inspiradas nos genjutsus de Itachi e ataque final do arco com poder Shimada inspirado em Hanzo, com a fala “Ryuga waga teki wo kurau!”. A seleção de referências para Mom é própria e não altera as artes. Foram oferecidos 22 s ou 45 s/480p; a recomendação de produção é 45 s/480p/Fast, ainda para revisão. O custo de 1080p aumenta segundo Samuel. Nenhuma execução foi autorizada por esta descrição.
+
 **Direção atual:** seguir `CORRECAO_V05.md`. A V04 está superada para execução: a nova versão exige os sete mortos antes da subida, mortes de espada e Raikiri e os dois anúncios de técnica. A divisão exata de vítimas e os novos tempos ainda são propostas. Samuel confirmou que as imagens estão corretas: manter as dez referências e corrigir o prompt. O estilo é anime 2D dos anos 90 com traço e acabamento modernos, melhorando animação, atuação e câmera.
 
 **Estado do teste anterior:** Samuel enviou o vídeo da primeira tentativa feita por ele no Higgsfield. Original preservado em `renders/tentativa_01/original.mp4`; análise em `renders/tentativa_01/ANALISE.md`. Resultado em revisão, não aprovado. Os registros de “nenhum vídeo gerado” nas etapas anteriores descrevem a preparação histórica. Não executar outra tentativa até revisar os problemas.
@@ -120,3 +122,7 @@ Samuel determinou que todos os sete aldeões/demônios morram antes de começar 
 ## Confirmação do estilo e preservação das artes
 
 Samuel corrigiu a proposta de intervenção: não há nada de errado nas imagens; o erro a corrigir está no prompt e no estilo da animação. Confirmou manter 2D e pediu anime dos anos 90 com traços e resolução atuais. Não gerar novas referências nem reorganizar os slots nesta revisão. O prompt integral revisto está em `KLING_45S_PROMPT_V05.txt`, mantendo as dez imagens e sua ordem. `REVISAO_V05_PROMPT.md` separa requisitos confirmados das escolhas editoriais ainda propostas. O texto descreve atuação, apoios, rotação, contatos, recuperação e câmera, além das falas e mortes. Não houve nova geração.
+
+## Luta contra Mom — referências e rascunho
+
+Preparados `LUTA_MOM.md`, `MOM_45S_PROMPT_RASCUNHO.txt` e `MOM_REFERENCIAS_MANIFEST.json`. O pacote de seis referências usa somente imagens existentes e aprovadas: capa, Mom, altar, fogo, raio e detalhes. Sem aldeões nem antigos quadros de cerco. As referências são cópias exatas e os dragões do arco ainda não têm arte específica aprovada. Limite de referências deste modo, duração/configuração final e custo precisam ser conferidos na interface. Não houve nova imagem ou vídeo gerado.

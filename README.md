@@ -39,3 +39,7 @@ O vídeo original da primeira tentativa enviada por Samuel está em `production/
 ## Prompt V05 — mesmas dez imagens
 
 Usar `production/KLING_45S_PROMPT_V05.txt` e revisar `production/REVISAO_V05_PROMPT.md`. Nenhuma imagem foi alterada. As dez referências continuam em `production/higgsfield_v04/image1.png` a `image10.png`; conservar essa ordem. O arquivo de prompt antigo V04 permanece como histórico.
+
+## Luta contra Mom — Anime Studio
+
+Direção atual em `production/LUTA_MOM.md`. Seleção de seis imagens existentes em `production/MOM_REFERENCIAS_MANIFEST.json`; prompt de 45 s proposto em `production/MOM_45S_PROMPT_RASCUNHO.txt`. Fast é escolha do usuário. Para reconstruir o ZIP de referências: `python tools/build_mom_package.py`. Não confundir essa ordem própria com os dez slots da história dos guardiões. Não houve execução ou autorização de gasto.

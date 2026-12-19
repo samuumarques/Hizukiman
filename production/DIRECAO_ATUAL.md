@@ -2,7 +2,7 @@
 
 Este registro distingue as decisões expressas de Samuel das propostas ainda em discussão. Os documentos importados são histórico, não instruções para executar gerações.
 
-**Direção atual:** seguir `CORRECAO_V05.md`. A V04 está superada para execução: a nova versão exige os sete mortos antes da subida, mortes de espada e Raikiri e os dois anúncios de técnica. A divisão exata de vítimas e os novos tempos ainda são propostas.
+**Direção atual:** seguir `CORRECAO_V05.md`. A V04 está superada para execução: a nova versão exige os sete mortos antes da subida, mortes de espada e Raikiri e os dois anúncios de técnica. A divisão exata de vítimas e os novos tempos ainda são propostas. Samuel confirmou que as imagens estão corretas: manter as dez referências e corrigir o prompt. O estilo é anime 2D dos anos 90 com traço e acabamento modernos, melhorando animação, atuação e câmera.
 
 **Estado do teste anterior:** Samuel enviou o vídeo da primeira tentativa feita por ele no Higgsfield. Original preservado em `renders/tentativa_01/original.mp4`; análise em `renders/tentativa_01/ANALISE.md`. Resultado em revisão, não aprovado. Os registros de “nenhum vídeo gerado” nas etapas anteriores descrevem a preparação histórica. Não executar outra tentativa até revisar os problemas.
 
@@ -116,3 +116,7 @@ Original arquivado, verificado por hash e decodificado integralmente: 44,458333 
 ## Correção expressa após o primeiro vídeo
 
 Samuel determinou que todos os sete aldeões/demônios morram antes de começar a subida até Mom, parte pela espada e parte por Raikiri. O fogo continua afastando, com o anúncio “Katon: Goukakyuu no Jutsu!”. O Raikiri exige grito e investida perfurante de passagem, não descarga de palma. Considerou a animação genérica e longe do esperado. Decisões e proposta de coreografia/estilo estão em `CORRECAO_V05.md`; a sugestão de quatro mortes de espada e três de raio ainda não foi aprovada. Não houve nova geração.
+
+## Confirmação do estilo e preservação das artes
+
+Samuel corrigiu a proposta de intervenção: não há nada de errado nas imagens; o erro a corrigir está no prompt e no estilo da animação. Confirmou manter 2D e pediu anime dos anos 90 com traços e resolução atuais. Não gerar novas referências nem reorganizar os slots nesta revisão. O prompt integral revisto está em `KLING_45S_PROMPT_V05.txt`, mantendo as dez imagens e sua ordem. `REVISAO_V05_PROMPT.md` separa requisitos confirmados das escolhas editoriais ainda propostas. O texto descreve atuação, apoios, rotação, contatos, recuperação e câmera, além das falas e mortes. Não houve nova geração.

@@ -1,6 +1,6 @@
 # O Falso Santuário
 
-**Direção em vigor: `production/CORRECAO_V05.md`.** O pacote V04 é histórico e precisa de revisão antes de nova tentativa. A direção atual exige os sete guardiões mortos antes da subida a Mom, com espada e Raikiri, além dos anúncios “Katon: Goukakyuu no Jutsu!” e “Raikiri!”.
+**Direção em vigor: `production/CORRECAO_V05.md`.** O pacote V04 é histórico e precisa de revisão antes de nova tentativa. A direção atual exige os sete guardiões mortos antes da subida a Mom, com espada e Raikiri, além dos anúncios “Katon: Goukakyuu no Jutsu!” e “Raikiri!”. **As dez imagens permanecem as mesmas.** O prompt V05 mantém o desenho 2D com estética de anime dos anos 90, traço e acabamento modernos, melhorando atuação, movimento e câmera.
 
 Curta de terror folclórico japonês de 45 segundos, dirigido por Samuel Marques. Preparação visual para animação no Higgsfield com Kling como modelo pretendido.
 
@@ -35,3 +35,7 @@ Para reconstruir e verificar o ZIP de entrega: `python tools/build_higgsfield_pa
 ## Primeiro resultado recebido
 
 O vídeo original da primeira tentativa enviada por Samuel está em `production/renders/tentativa_01/original.mp4`, com metadados, SHA-256, amostras visuais e relatório `ANALISE.md`. Resultado ainda não aprovado: requer revisão de combate, anatomia/continuidade, estilo e falas. Duração real 44,458333 s, 848×480, 24 fps. A análise auditiva das falas permanece não realizada; não há validação de idioma ou interpretação vocal.
+
+## Prompt V05 — mesmas dez imagens
+
+Usar `production/KLING_45S_PROMPT_V05.txt` e revisar `production/REVISAO_V05_PROMPT.md`. Nenhuma imagem foi alterada. As dez referências continuam em `production/higgsfield_v04/image1.png` a `image10.png`; conservar essa ordem. O arquivo de prompt antigo V04 permanece como histórico.

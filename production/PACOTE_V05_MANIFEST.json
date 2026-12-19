@@ -1,0 +1,125 @@
+{
+  "status": "prompt_revisado_para_avaliacao_nao_executado",
+  "image_policy": "Mesmas dez imagens e mesma ordem da V04; nenhuma edição ou geração de imagem.",
+  "style": "anime 2D anos 90 com traço e acabamento modernos",
+  "images": [
+    {
+      "slot": 1,
+      "file": "image1.png",
+      "source": "higgsfield_v04/image1.png",
+      "sha256": "abf1a0c5ead3fa5b69e4f0f8219bb30ea6a5c5ff946e6d25ffea417f5152b0f8",
+      "role": "Protagonista com capa; roupa e silhueta"
+    },
+    {
+      "slot": 2,
+      "file": "image2.png",
+      "source": "higgsfield_v04/image2.png",
+      "sha256": "3bdf422ab0517c4a62bc3382d15a8a0acb9b20a3147e5e4826edab5cc0194161",
+      "role": "Menina; ficha do pacote original"
+    },
+    {
+      "slot": 3,
+      "file": "image3.png",
+      "source": "higgsfield_v04/image3.png",
+      "sha256": "64dd09441962bcb62940d12df0438f4941c0951249409baef0b9bd510e9b2ede",
+      "role": "Quatro pares humano/demônio"
+    },
+    {
+      "slot": 4,
+      "file": "image4.png",
+      "source": "higgsfield_v04/image4.png",
+      "sha256": "8ba74a91b1c7192bb2ff957acf5a29c5a291951b33f41452b2bf5cbeabc3e588",
+      "role": "Três pares humano/demônio"
+    },
+    {
+      "slot": 5,
+      "file": "image5.png",
+      "source": "higgsfield_v04/image5.png",
+      "sha256": "4ab97d957750be013d88e34ee4fe9698d01235fac412437bb4cc629ed59ec497",
+      "role": "Mom: velada à esquerda e revelada à direita"
+    },
+    {
+      "slot": 6,
+      "file": "image6.png",
+      "source": "higgsfield_v04/image6.png",
+      "sha256": "b397f87dcbfa98cd36fd7b6e7639c4441f0719c5c7cd42c2b94c2510f4b534c5",
+      "role": "Detalhes de máscara e tatuagem; conservar capa do slot 1"
+    },
+    {
+      "slot": 7,
+      "file": "image7.png",
+      "source": "higgsfield_v04/image7.png",
+      "sha256": "37dd4cff051b68cd7bfb5d03d4f031b1c57791f0fd1999ef06ad71d3122b3c33",
+      "role": "Clareira, poça e torii na base da escadaria"
+    },
+    {
+      "slot": 8,
+      "file": "image8.png",
+      "source": "higgsfield_v04/image8.png",
+      "sha256": "c2b517ca7d35c4a36ed1835bc5341f2b355dcdcceeec46f5e587579a3781c593",
+      "role": "Patamar e altar no alto"
+    },
+    {
+      "slot": 9,
+      "file": "image9.png",
+      "source": "higgsfield_v04/image9.png",
+      "sha256": "3ee9d103dd1da36cb59bfa92c81d008e3912ccc1c987e8b40113c7c438fa8f5d",
+      "role": "Cerco e bola de fogo para afastar"
+    },
+    {
+      "slot": 10,
+      "file": "image10.png",
+      "source": "higgsfield_v04/image10.png",
+      "sha256": "ae4536fd4df68573e595d3eadec11faf0f529c11aa5e5d51fc75bd3e8eaf0097",
+      "role": "Preparação do Raikiri que matará alguns guardiões"
+    }
+  ],
+  "prompt": {
+    "file": "KLING_45S_PROMPT_V05.txt",
+    "sha256": "3ab7c867ae13a78968b46cb37dc15e8334b23e1f35ac124dc4af1e1125f5080d",
+    "characters": 9152
+  },
+  "proposed_blocks": [
+    {
+      "start": 0,
+      "end": 9,
+      "guardians_alive_at_end": 7
+    },
+    {
+      "start": 9,
+      "end": 16,
+      "guardians_alive_at_end": 5
+    },
+    {
+      "start": 16,
+      "end": 21,
+      "guardians_alive_at_end": 5
+    },
+    {
+      "start": 21,
+      "end": 29,
+      "guardians_alive_at_end": 3
+    },
+    {
+      "start": 29,
+      "end": 38,
+      "guardians_alive_at_end": 0
+    },
+    {
+      "start": 38,
+      "end": 40.5,
+      "guardians_alive_at_end": 0
+    },
+    {
+      "start": 40.5,
+      "end": 44.5,
+      "guardians_alive_at_end": 0
+    },
+    {
+      "start": 44.5,
+      "end": 45,
+      "guardians_alive_at_end": 0
+    }
+  ],
+  "casualty_split_status": "Proposta: quatro por espada e três por Raikiri; os sete mortos antes da subida é requisito confirmado."
+}

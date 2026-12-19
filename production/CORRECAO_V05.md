@@ -10,7 +10,8 @@
 4. Na preparação do fogo, anuncia **“Katon: Goukakyuu no Jutsu!”**.
 5. Ao executar a investida de raio, grita **“Raikiri!”**.
 6. O Raikiri é uma investida corporal perfurante. A mão carregada alcança e perfura o alvo enquanto o corpo avança através de sua linha. Contato, passagem e queda precisam ser legíveis. Não é uma descarga de palma à distância.
-7. O resultado anterior foi considerado genérico e distante do estilo e da qualidade esperados; a revisão abrange direção visual, movimentação, continuidade e falas.
+7. O resultado anterior foi considerado genérico e distante do esperado. Samuel confirmou: **as imagens estão corretas; corrigir o prompt e manter as mesmas dez artes**.
+8. Manter desenho 2D, com estética de anime dos anos 90, traços e acabamento modernos. Melhorar animação, atuação e câmera; não converter os personagens para outro meio ou realismo.
 
 Mantêm-se os desenhos aprovados do protagonista, dos sete guardiões e de Mom, o fogo e o raio, a ambientação e a duração final pretendida de 45 segundos. A transformação completa continua reservada, por proposta anterior, para outro confronto; não foi solicitada nesta correção.
 
@@ -48,22 +49,21 @@ Na espada, manter a empunhadura e a trajetória visíveis. O quadril inicia a ro
 
 No Raikiri, a mão direita tem os dedos alinhados, punho estável e antebraço na linha da estocada. A perna de trás impulsiona o corpo; a mão encontra o tronco do alvo, perfura no contato e o protagonista completa a passagem. A trajetória do braço e do corpo sustenta o golpe. A energia permanece compacta na mão; a queda confirma o resultado. As mudanças de direção entre alvos têm apoio ou pivô visível, sem teletransporte. A violência não precisa de detalhe explícito de ferimento para comunicar a perfuração e a morte.
 
-## Direção visual a reconstruir
+## Direção de animação, atuação e câmera no prompt
 
 - Usar as artes aprovadas como referência concreta de desenho: máscara, tatuagem, proporções, materiais e massas de preto da capa. Fixar uma vista dominante por ação e conferir mudanças de ângulo.
 - Fazer a câmera mostrar o apoio dos pés, a distância do alvo e o arco do movimento nos golpes principais. Planos próximos servem ao contato e à atuação, não para ocultar trajetórias inexistentes.
 - Conservar grupos de sombra definidos, luz fria da floresta e luz localizada dos elementos. O fogo e o raio iluminam os corpos e pedras próximos, sem substituir o desenho por brilho.
 - Construir cadência: compressão antes da saída, aceleração no ataque, reação no contato e recuperação com peso. Chuva, cabelo e capa acompanham a força e a direção do movimento.
-- Preservar o horror das formas demoníacas até nos planos de combate. Separar visualmente disfarces humanos e corpos reais para evitar as misturas vistas na primeira tentativa.
-- Preparar referências de **contato/resultado**, além das poses de preparação já aprovadas. A referência de raio atual pode permanecer como estudo de preparação; ela não demonstra sozinha uma estocada atravessando o alvo.
+- Preservar o horror das formas demoníacas até nos planos de combate. O prompt deve separar temporalmente disfarces humanos e corpos reais usando as pranchas existentes; não alterar as imagens.
+- Descrever **aproximação, contato e resultado** no prompt além das poses de preparação aprovadas. Manter a referência de raio existente; a animação deve continuar a pose em uma investida perfurante, reação e queda.
 - Para Mom, duas duplas laterais mais as mãos centrais em oração somam seis braços. Conferir a contagem antes e depois da retirada do véu.
 
-O primeiro resultado mostrou que uma descrição longa não assegura a qualidade de animação desejada. A próxima revisão deve alterar a direção dos planos e a informação das referências. A comparação exata com ITOKIRI ainda não foi realizada com um arquivo de referência lado a lado; não afirmar fidelidade ao filme apenas por mencioná-lo.
+O primeiro resultado mostrou que uma descrição longa não assegura a qualidade de animação desejada. A próxima revisão altera o texto de direção dos planos e da animação, mantendo as referências intactas. A comparação exata com ITOKIRI ainda não foi realizada com um arquivo de referência lado a lado; não afirmar fidelidade ao filme apenas por mencioná-lo.
 
 ## Próximos itens de produção
 
-1. Rever os quadros de ação para mostrar um contato de espada e um contato perfurante de Raikiri, preservando os desenhos aprovados.
-2. Reorganizar os dez slots para distinguir os estados humanos/demoníacos e evitar referência redundante. A distribuição V04 não está aprovada para a próxima execução.
-3. Fechar a divisão das mortes e as transições de arma, junto das duas falas obrigatórias, antes de escrever o próximo prompt integral pronto para envio.
-4. Tratar vozes e mixagem separadamente como alternativa de produção a avaliar, caso o áudio gerado continue inadequado. Não remover as falas solicitadas sem decisão de Samuel.
-5. Apresentar pacote, prompt, parâmetros e uso de tentativa antes de qualquer nova submissão. Não gastar automaticamente a próxima geração gratuita.
+1. Revisar `KLING_45S_PROMPT_V05.txt` e `REVISAO_V05_PROMPT.md`. O texto usa as mesmas dez imagens na mesma ordem da V04 e inclui o estilo 2D anos 90 com acabamento moderno.
+2. Conferir as escolhas ainda propostas de quatro mortes por espada/três por Raikiri e as falas priorizadas. Nenhuma aprovação de imagem está sendo reaberta.
+3. Antes do envio, conferir limite do campo de prompt, resolução real e gratuidade no Higgsfield. Não presumir que o texto mude esses parâmetros.
+4. Apresentar a versão concreta para revisão antes de consumir outra tentativa. Não houve nova geração de imagem ou vídeo.

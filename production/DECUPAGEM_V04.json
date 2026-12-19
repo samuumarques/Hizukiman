@@ -1,0 +1,25 @@
+{
+  "status": "proposta_para_revisao",
+  "duration_seconds": 45,
+  "proposed_casualties": ["agricultor", "carregador_invertido"],
+  "shots": [
+    {"id": "P01", "in": 0, "out": 2, "action": "Passo e equipamento sob a chuva"},
+    {"id": "P02", "in": 2, "out": 4, "action": "Interrupção e primeiro pedido fora de campo"},
+    {"id": "P03", "in": 4, "out": 7, "action": "Menina aponta para saída; humanos fecham passagem"},
+    {"id": "P04", "in": 7, "out": 9.5, "action": "Reflexo do guerreiro e ausência da menina"},
+    {"id": "P05", "in": 9.5, "out": 11, "action": "Manga remendada e garra no reflexo"},
+    {"id": "P06", "in": 11, "out": 12, "action": "Resposta, desaparecimento da menina e ruptura dos disfarces"},
+    {"id": "P07", "in": 12, "out": 16, "action": "Defesa de katana e pressão contra torii"},
+    {"id": "P08", "in": 16, "out": 20, "action": "Embainha, selo e bola de fogo para afastar"},
+    {"id": "P09", "in": 20, "out": 24, "action": "Bando contorna fogo e prende braço direito"},
+    {"id": "P10", "in": 24, "out": 28, "action": "Rompe agarrão, rasga capa e recua aos degraus"},
+    {"id": "P11", "in": 28, "out": 29.5, "action": "Carrega Raikiri e estabelece passagem"},
+    {"id": "P12", "in": 29.5, "out": 31.5, "action": "Contato letal contra agricultor — proposta"},
+    {"id": "P13", "in": 31.5, "out": 33.5, "action": "Pivô e contato letal contra carregador — proposta"},
+    {"id": "P14", "in": 33.5, "out": 36, "action": "Passagem ao lado do oleiro; cinco sobreviventes perseguem"},
+    {"id": "P15", "in": 36, "out": 39, "action": "Subida e chegada ao patamar"},
+    {"id": "P16", "in": 39, "out": 41, "action": "Mom velada e pausa"},
+    {"id": "P17", "in": 41, "out": 44.5, "action": "Pergunta de Mom e retirada do véu"},
+    {"id": "P18", "in": 44.5, "out": 45, "action": "Preto e silêncio"}
+  ]
+}

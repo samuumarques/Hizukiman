@@ -47,8 +47,8 @@ Revisão do plano de slots: incluir a menina, que faltava na distribuição ante
 2. Menina, aparência e gesto de apontar para a saída.
 3. Quatro guardiões originais: disfarces humanos acima e formas reais abaixo.
 4. Três guardiões adicionais: disfarces humanos acima e formas reais abaixo.
-5. Mom velada, isolada da forma revelada.
-6. Mom revelada aprovada, sem olho âmbar.
+5. Mom na prancha aprovada com as duas formas: velada à esquerda e revelada à direita. A revelada fica restrita ao final no prompt.
+6. Detalhes do protagonista: máscara e tatuagem. Conservar a capa do slot 1.
 7. Clareira, poça e torii.
 8. Escadaria e altar.
 9. Quadro-chave do cerco e bola de fogo pela máscara.
@@ -98,3 +98,9 @@ Quadros 9 e 10 criados e arquivados como propostas v1: `assets/COMBATE_09_cerco_
 ## Função das técnicas — decisão expressa
 
 Samuel aprovou os quadros como referências: “para referenciar está bom”. Definiu bola de fogo principalmente para afastar e Raikiri para matar alguns. As imagens permanecem as mesmas; a progressão e os resultados devem estar explícitos no prompt. Trecho obrigatório registrado em `KLING_PROMPT_V03_RASCUNHO.md`. Quantidade exata e identidade dos mortos ainda não foram definidas, e não devem ser apresentadas como decisões já tomadas. Nenhuma geração de vídeo está autorizada por esta aprovação.
+
+## Pacote e prompt integral V04 — para revisão
+
+Preparado `higgsfield_v04/` com dez cópias exatas das referências, numeradas image1 a image10, manifesto e prompt completo. A ficha da menina vem do pacote original aprovado. Mom usa um slot com suas duas formas; o slot 6 fica para os detalhes do protagonista. Essa distribuição é proposta, ainda não testada no Kling. O arquivo `KLING_45S_PROMPT_V04.txt` inclui fogo para afastar, Raikiri para matar e o restante do grupo mantendo a perseguição.
+
+Para dar clareza à continuidade, V04 propõe matar dois: agricultor e carregador invertido; cinco sobrevivem. Isso é escolha proposta nesta versão, não decisão já expressa por Samuel. A decupagem de dezoito planos soma 45 segundos e inclui meio segundo final de preto; tempos foram verificados, não executados em vídeo. `REVISAO_V04.md` registra as novas propostas e limitações. O ZIP de entrega é gerado pelo utilitário a partir dos arquivos versionados. Não houve submissão ao Higgsfield, cotação ou gasto.

@@ -23,3 +23,9 @@ python tools/archive_image.py CAMINHO_ORIGEM NOME_DESCRITIVO.png --status propos
 ```
 
 Em seguida conferir e registrar os novos arquivos em commit. A exibição no chat não confirma arquivamento. Commit local e envio ao GitHub são etapas distintas: verificar ambos antes de relatar backup remoto.
+
+## Preparação para Higgsfield — V04
+
+`production/higgsfield_v04/` contém as dez referências numeradas, prompt integral, manifesto e decupagem proposta de 45 segundos. Ler `production/REVISAO_V04.md`: número e identidades dos mortos, divisão dos slots e falas ainda são propostas para revisão. Nenhuma geração de vídeo foi executada.
+
+Para reconstruir e verificar o ZIP de entrega: `python tools/build_higgsfield_package.py`. Ele produz `Arquivo_Santuario.zip` a partir dos arquivos versionados; o ZIP gerado fica fora do Git para evitar duplicação dos mesmos dados. As dez imagens e os documentos do pacote estão versionados.

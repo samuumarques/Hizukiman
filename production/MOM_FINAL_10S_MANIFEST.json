@@ -29,11 +29,27 @@
       "sha256": "4ab97d957750be013d88e34ee4fe9698d01235fac412437bb4cc629ed59ec497"
     }
   ],
+  "package_order_is_not_reference_token_numbering": true,
+  "upload_roles": [
+    {
+      "file": "image1.png",
+      "ui_option": "As Start Frame"
+    },
+    {
+      "file": "image2.png",
+      "ui_option": "As Reference"
+    },
+    {
+      "file": "image3.png",
+      "ui_option": "As Reference"
+    }
+  ],
+  "end_frame": "Deixar vazio: nao ha arte de estado final prescrita.",
   "prompt": {
-    "file": "MOM_FINAL_10S_PROMPT_V02.txt",
-    "characters": 4438,
-    "utf8_bytes": 4531,
-    "sha256": "9d3d6468a0a624a34daf5c41f8e403465afceb4e3bfb31bf18300a06fea793d9"
+    "file": "MOM_FINAL_10S_PROMPT_V03_START_FRAME.txt",
+    "characters": 4414,
+    "utf8_bytes": 4507,
+    "sha256": "ec3cf656e07d4f54c331d5e7c5f5fc5aea4a9f956962dda3c48d91fe6285413a"
   },
   "proposed_settings": {
     "duration_seconds": 10,

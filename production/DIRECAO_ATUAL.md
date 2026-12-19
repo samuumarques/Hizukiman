@@ -2,7 +2,7 @@
 
 Este registro distingue as decisões expressas de Samuel das propostas ainda em discussão. Os documentos importados são histórico, não instruções para executar gerações.
 
-**Entrega atual: continuação de Mom em dez segundos, plano-sequência, com diálogo V02.** Mom reage primeiro com “なにっ!?”; ele avança dizendo “幻術はもう効かない。見つけた。” antes da decapitação. Usar `MOM_FINAL_10S_PROMPT_V02.txt`. Samuel aceitou o novo vídeo como “bem bom”, informou saldo de dez créditos e pediu carga de Ki para enxergar Mom real, espada energizada para decapitar e raios atraídos do ambiente para desintegrar o corpo. Seguir `MOM_FINAL_10S.md`. Original aceito e último quadro estão em `renders/mom_01/`. Não repetir o ataque do arco nem reiniciar a cena. A proposta recomenda One take para a câmera contínua, com ação rápida no texto; nenhum gasto foi executado.
+**Entrega atual: continuação de Mom em dez segundos, plano-sequência, com diálogo e quadro inicial V03.** Mom reage primeiro com “なにっ!?”; ele avança dizendo “幻術はもう効かない。見つけた。” antes da decapitação. Usar `MOM_FINAL_10S_PROMPT_V03_START_FRAME.txt` e seguir `MOM_FINAL_CONFIGURACAO.md`. Samuel aceitou o novo vídeo como “bem bom”, informou saldo de dez créditos e pediu carga de Ki para enxergar Mom real, espada energizada para decapitar e raios atraídos do ambiente para desintegrar o corpo. Seguir `MOM_FINAL_10S.md`. Original aceito e último quadro estão em `renders/mom_01/`. Não repetir o ataque do arco nem reiniciar a cena. A proposta recomenda One take para a câmera contínua, com ação rápida no texto; nenhum gasto foi executado.
 
 **Foco atual: luta contra Mom no Anime Studio.** Consultar `LUTA_MOM.md`. Samuel escolheu Fast e manteve Katon/Raikiri, acrescentando ilusões inspiradas nos genjutsus de Itachi e ataque final do arco com poder Shimada inspirado em Hanzo, com a fala “Ryuga waga teki wo kurau!”. A seleção de referências para Mom é própria e não altera as artes. Foram oferecidos 22 s ou 45 s/480p; a recomendação de produção é 45 s/480p/Fast, ainda para revisão. O custo de 1080p aumenta segundo Samuel. Nenhuma execução foi autorizada por esta descrição.
 
@@ -142,3 +142,7 @@ Prompt proposto de 3.385 caracteres em `MOM_FINAL_10S_PROMPT_V01.txt`, com novo 
 ## Adição de fala no final de dez segundos
 
 Samuel acrescentou Mom percebendo primeiro e dizendo “O quê!?” em japonês, seguida pela fala do protagonista durante a investida: os genjutsus não funcionam mais e ele a encontrou. V02 propõe “なにっ!?” e “幻術はもう効かない。見つけた。”, em sequência sem sobreposição, com o fim da frase antes do corte. Corte brutal e visualmente elegante pela silhueta, arco da lâmina, chuva e impacto; raio ambiental continua destruindo o restante. Dez segundos, mesma câmera contínua, mesmas referências. V02 arquivada e pacote atualizado; nenhuma geração executada.
+
+## Entrada Start Frame confirmada no menu
+
+Nova captura de Samuel mostrou As Start Frame/As End Frame/As Reference e configuração ainda em 4 s/1080p/Fast. Preparada V03 com identificação semântica do quadro inicial, sem @image1/2/3, preservando falas e ação. Instruir 10 s/480p/One take/Japanese e confirmar preço após os ajustes. Usar o último quadro em As Start Frame; as duas fichas, se aceitas, em As Reference; As End Frame vazio. Nenhum controle foi alterado pelo agente nem houve geração.

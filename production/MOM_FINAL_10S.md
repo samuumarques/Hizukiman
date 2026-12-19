@@ -29,7 +29,7 @@ Samuel acrescentou que Mom percebe que foi encontrada antes de ele falar. Ela di
 - **Protagonista, aproximadamente 2,7–5,2 s:** “幻術はもう効かない。見つけた。” — *Genjutsu wa mō kikanai. Mitsuketa.* — “O genjutsu não funciona mais. Eu te encontrei.” A tradução e o tempo são a proposta de execução dessa adição.
 - A fala dele acompanha o avanço e termina antes do contato da espada. Não sobrepor as vozes. Efeitos ficam abaixo das palavras até o impacto.
 - O golpe usa rotação do quadril, arco fino de luz na lâmina, chuva cortada e cabeça separando em silhueta, com reação e recuperação de peso. Preservar a decapitação e a desintegração posterior por raios ambientais.
-- Prompt de uso: `MOM_FINAL_10S_PROMPT_V02.txt`, com 4.438 caracteres e 4.531 bytes UTF-8. V01 permanece como histórico da versão sem falas. O pacote atual inclui somente V02.
+- Prompt de uso: `MOM_FINAL_10S_PROMPT_V03_START_FRAME.txt`. V01 é histórica sem falas; V02 adicionou as falas; V03 mantém a ação e as vozes, adaptando a entrada ao campo As Start Frame confirmado no menu mostrado pelo usuário. O pacote inclui somente a versão atual.
 
 ## Referências e uso
 
@@ -39,7 +39,7 @@ Ordem própria da continuação:
 2. Protagonista com capa, apoio para identidade e detalhe ao aproximar.
 3. Mom nas duas formas aprovadas, apoio para rosto e seis braços; usar a aparência revelada que já existe no final recebido.
 
-Se houver **Extend/Continue** na plataforma, avaliar a continuação a partir do vídeo original. Se houver **Start frame/Frames**, usar o PNG como quadro inicial. A interface atual dessas funções ainda não foi conferida. Anexar apenas como referência livre não garante que o primeiro quadro reproduza a composição; não prometer emenda perfeita por instrução textual.
+Se houver **Extend/Continue** na plataforma, avaliar a continuação a partir do vídeo original. Se houver **Start frame/Frames**, usar o PNG como quadro inicial. O usuário confirmou por captura as opções As Start Frame, As End Frame e As Reference. Extend/Continue continua sem confirmação. Ver `MOM_FINAL_CONFIGURACAO.md`. Anexar apenas como referência livre não garante que o primeiro quadro reproduza a composição; não prometer emenda perfeita por instrução textual.
 
 Para respeitar o pedido atual de plano-sequência, a recomendação é **Tempo: One take**, opção vista anteriormente na tela do usuário. A velocidade dos golpes continua rápida no texto. O ritmo Fast, usado no filme anterior, incluía cortes rápidos; não presumir que mantenha câmera contínua. Confirmar as demais opções sem aumentar o custo além dos dez créditos informados.
 

@@ -46,4 +46,4 @@ Direção atual em `production/LUTA_MOM.md`. Seleção de seis imagens existente
 
 ## Continuação de Mom — dez segundos
 
-Novo filme aceito em `production/renders/mom_01/original.mp4`. A continuação proposta em `production/MOM_FINAL_10S_PROMPT_V02.txt` parte de seu último quadro, preservado em `production/assets/CONT_MOM_ultimo_frame_aceito.png`. Ler `production/MOM_FINAL_10S.md` antes de executar: câmera contínua, Ki, Mom real, espada e raios ambientais. Reconstruir ZIP com `python tools/build_mom_final10.py`. Não houve geração deste trecho.
+Novo filme aceito em `production/renders/mom_01/original.mp4`. A continuação proposta em `production/MOM_FINAL_10S_PROMPT_V03_START_FRAME.txt` parte de seu último quadro, preservado em `production/assets/CONT_MOM_ultimo_frame_aceito.png`. Ler `production/MOM_FINAL_10S.md` antes de executar: câmera contínua, Ki, Mom real, espada e raios ambientais. Reconstruir ZIP com `python tools/build_mom_final10.py`. Não houve geração deste trecho.

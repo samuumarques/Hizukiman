@@ -10,7 +10,9 @@ Curta de terror folclórico japonês de 45 segundos, dirigido por Samuel Marques
 - `production/QUADROS_COMBATE.md`: composição dos quadros ainda não gerados.
 - `AGENTS.md`: instrução permanente de arquivamento e commits para cada entrega.
 
-O acervo ainda é parcial. O reenvio de nove imagens na conversa mostrou as quatro artes que faltavam, mas não forneceu arquivos locais nem identificadores baixáveis às ferramentas. Não estão marcadas como arquivadas. As cinco demais imagens desse reenvio já possuem arquivos locais correspondentes; o histórico de Mom também foi preservado.
+As nove imagens de `projetohizuman.zip` estão arquivadas integralmente em `production/assets/`, com nomes descritivos. O ZIP original está em `production/recebidos/projetohizuman.zip`. A correspondência de cada nome original para seu destino e SHA-256 consta no inventário. As quatro pendências anteriores foram resolvidas.
+
+O acervo atual contém nove imagens aprovadas, uma proposta anterior de Mom preservada como histórico e dez imagens do pacote inicial. Nenhuma imagem recebida no ZIP ficou pendente.
 
 Para verificar o acervo: `python tools/archive_image.py --refresh` (requer Pillow, disponível no ambiente atual).
 

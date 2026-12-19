@@ -1,9 +1,11 @@
-# Arquivo parcial do projeto
+# Arquivo verificado do projeto
 
-Os seis PNGs em `assets/` foram abertos e verificados. Incluem detalhes-base do protagonista, raio, Mom atual, os dois ambientes e uma versão histórica de Mom.
+Todas as nove imagens de `recebidos/projetohizuman.zip` foram extraídas, abertas, verificadas e arquivadas sem modificação em `assets/`. O ZIP original também foi preservado. Não há pendências de arquivamento desse envio.
 
-As quatro artes listadas em `ACERVO_VERIFICADO.json` aparecem na conversa, mas seus arquivos não foram recuperados. Este pacote não representa o acervo completo.
+`ACERVO_VERIFICADO.json` relaciona os nomes originais no ZIP aos destinos, dimensões, tamanhos e hashes SHA-256. Há dez PNGs em `assets/`: nove aprovados e uma versão anterior de Mom em `assets/historico/`.
 
-`originais_transferidos/` contém o pacote inicial, anterior às revisões. Não utilizar seus demônios ou sua revelação de Mom como substitutos das versões novas aprovadas.
+`originais_transferidos/` preserva o pacote inicial com suas dez imagens e documentos. São históricos e não substituem os novos desenhos aprovados.
 
-As decisões, a encenação e a preparação dos quadros estão nos arquivos Markdown. A recuperação das quatro artes requer os arquivos de imagem, por download na conversa e reenvio ao ambiente.
+O antigo `Arquivo_Parcial_Santuario.zip`, se ainda existir fora do Git, é uma cópia desatualizada. O acervo atual está nos arquivos versionados deste repositório.
+
+As decisões, a encenação e a preparação dos quadros estão nos arquivos Markdown. Cada nova imagem deve ser arquivada e verificada antes de confirmar sua entrega, conforme `AGENTS.md`.

@@ -62,7 +62,7 @@ As duas referências de ação devem fixar também o desenho dos efeitos para qu
 - Referências expressas das técnicas: jutsu bola de fogo e Raikiri. Não se trata apenas de espada flamejante ou deslocamento rápido; a nova proposta visual mostra fogo expelido pela abertura da boca da máscara e raio concentrado na mão direita.
 - Foram criadas duas imagens para revisão: bola de fogo com selo de mãos; preparação da mão perfurante de raio com a mão esquerda apoiando o pulso direito. Ambas mostram capa, tatuagem, katana embainhada e ambiente de chuva no santuário.
 - Samuel aprovou as duas referências de técnicas com “aprovado”. Estas imagens estudam personagem e efeitos, sem o bando. Ainda não validam os quadros de combate previstos para os slots 9 e 10.
-- A referência de raio está em `/workspace/generated_images/exec-6db16ece-9b75-40d0-a5e9-2447bf5fbfe4.png`. A imagem de fogo foi exibida na conversa, mas seu arquivo não foi localizado na pasta local. Recuperar antes de montar o pacote final.
+- Referências aprovadas e arquivadas: `assets/FX_02_raio_aprovado.png` e `assets/FX_01_bola_de_fogo_aprovada.png`. A pendência do fogo foi resolvida pelo ZIP enviado por Samuel.
 
 ## Acervo e limites do registro
 
@@ -72,11 +72,11 @@ As duas referências de ação devem fixar também o desenho dos efeitos para qu
 
 - Samuel gostou da nova prancha dos quatro guardiões e pediu mais três, mais agressivos, mantendo terror corporal. Os quatro anteriores permanecem como base aceita. Foi apresentada uma segunda prancha com três pares humano/demônio: oleiro de tórax e ombros deformados, mulher de mandíbula e pescoço distendidos, carregador de articulações invertidas. Samuel aprovou os três adicionais e encerrou esta etapa com “ótimo, temos o que precisamos nessa parte”. Os sete guardiões e seus disfarces humanos estão aprovados. As funções sugeridas para a coreografia são pressão frontal, alcance/agarrão e flanqueamento. O elenco passa a ter sete conceitos de guardiões; a seleção e a distribuição nas referências de grupo ainda precisam ser ajustadas ao limite de dez imagens, sem acrescentar automaticamente três slots.
 
-- Revisão dos guardiões: Samuel considera inadequados os conceitos anteriores e pediu uma direção mais assustadora apoiada nas referências de terror. Foi apresentada uma nova prancha comparativa de quatro humanos e quatro formas reais: agricultor de braços alongados, anciã com olho na palma, camponesa de rosto com costura central e lenhador de postura quadrúpede. A prancha dos quatro foi aceita por Samuel e integra o conjunto de sete guardiões aprovados. Preserva sinais de correspondência entre disfarces e formas demoníacas. Foi exibida na conversa; não presumir disponibilidade do PNG local sem verificar.
+- Revisão dos guardiões: Samuel considera inadequados os conceitos anteriores e pediu uma direção mais assustadora apoiada nas referências de terror. Foi apresentada uma nova prancha comparativa de quatro humanos e quatro formas reais: agricultor de braços alongados, anciã com olho na palma, camponesa de rosto com costura central e lenhador de postura quadrúpede. A prancha dos quatro foi aceita por Samuel e integra o conjunto de sete guardiões aprovados. Preserva sinais de correspondência entre disfarces e formas demoníacas. As duas pranchas estão agora arquivadas como `assets/GUARDIOES_01_quatro_aprovados.png` e `assets/GUARDIOES_02_tres_adicionais_aprovados.png`, verificadas a partir do ZIP recebido.
 
 - Pacote original extraído em `/workspace/santuario_referencias/Transferencia_Work_Santuario/`, preservado sem alterações.
 - Primeira proposta nova disponível em `/workspace/generated_images/exec-00f0d715-95a9-4d9b-96c7-b81dc00fc0ce.png`.
-- Segunda proposta com capa foi exibida na conversa. Seu arquivo não foi localizado na pasta local de imagens nesta revisão; não confundir a primeira proposta sem capa com a versão escolhida. Recuperar a imagem da conversa antes de montar o pacote final.
+- Segunda proposta com capa está arquivada como `assets/CHAR_02_capa_aprovada.png`, verificada a partir do ZIP recebido. Usar com os detalhes da primeira prancha.
 - Nenhuma animação foi gerada nesta tarefa. Plano V03 aprovado como base e referências de fogo e raio aprovadas; composição final do pacote ainda aguarda revisão. Não há confirmação atual de parâmetros ou custo da plataforma.
 
 ## Ambientes e encenação — proposta atual
@@ -85,4 +85,8 @@ Foram criados dois novos ambientes após Samuel autorizar prosseguir: `assets/EN
 
 ## Arquivamento autorizado
 
-Samuel determinou guardar todas as imagens recebidas e futuras, autorizando o Git. Foram criados AGENTS.md e utilitário de arquivamento com verificação de integridade. O pacote original foi copiado para production/originais_transferidos. Os nove anexos visuais do último reenvio correspondem a cinco arquivos já disponíveis e quatro artes ainda sem arquivo baixável nas ferramentas; o reenvio visual não foi tratado como confirmação de arquivamento. Consultar ACERVO_VERIFICADO.json para o estado real.
+Samuel determinou guardar todas as imagens recebidas e futuras, autorizando o Git. Foram criados AGENTS.md e utilitário de arquivamento com verificação de integridade. O pacote original foi copiado para production/originais_transferidos. O reenvio visual anterior não forneceu arquivos baixáveis, mas a pendência foi resolvida pelo envio posterior de `projetohizuman.zip`: todas as nove imagens estão agora arquivadas e verificadas, junto com o ZIP original. Consultar ACERVO_VERIFICADO.json para o estado real.
+
+## Arquivamento concluído — projetohizuman.zip
+
+Nove de nove imagens recebidas foram verificadas e preservadas byte a byte; os cinco arquivos já existentes foram confirmados e os quatro ausentes foram adicionados. O ZIP original também está preservado em `recebidos/projetohizuman.zip`. Todas as pendências anteriores de capa, fogo e guardiões estão resolvidas. O inventário registra origem e hash para cada arquivo. Essa conclusão diz respeito ao arquivamento; os quadros de combate e a animação ainda não foram produzidos.

@@ -16,6 +16,4 @@ Oleiro bloqueia parte dos primeiros degraus; abertura estreita entre ele e o roc
 
 ## Referências necessárias antes de gerar
 
-Arquivos confirmados em `assets/`: base de detalhes do protagonista, raio aprovado, Mom nas duas formas e os dois ambientes aprovados. A prancha de detalhes sem capa não substitui a prancha escolhida com capa.
-
-Ainda faltam como arquivos locais: prancha do protagonista com capa; técnica de fogo aprovada; prancha dos quatro primeiros guardiões; prancha dos três guardiões adicionais. Foram exibidas e aprovadas na conversa, mas não encontradas no workspace. Solicitar reenvio das quatro imagens antes de montar as referências finais. Não reconstruir os designs aprovados a partir do antigo pacote rejeitado nem declarar que estes quadros já estão prontos.
+Todas as referências necessárias estão agora arquivadas em `assets/`: detalhes-base do protagonista, protagonista com capa, fogo, raio, as duas pranchas dos sete guardiões, Mom e os dois ambientes. As quatro pendências anteriores foram resolvidas pelo ZIP recebido. Consultar `ACERVO_VERIFICADO.json` para origem, integridade e nomes dos arquivos. Os dois quadros de combate ainda não foram gerados.

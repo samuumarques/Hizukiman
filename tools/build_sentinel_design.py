@@ -28,18 +28,18 @@ def main():
     assert set(re.findall(r'@image\d+', text)) == {'@image1', '@image2', '@image3'}
     assert all(t in text for t in ['終わりだ。', '千鳥！', 'loses consciousness', 'LOWER LEFT', 'BEHIND', 'rear-lateral'])
     manifest = {
-        'status': 'design_v01_proposto_para_avaliacao',
+        'status': 'design_v01_aprovado_pelo_usuario',
         'asset': entry,
         'generation_original': '/workspace/generated_images/exec-8bbb8277-78b7-4496-87ef-cab9a4b2339f.png',
         'generation_prompt': 'generation_sources/SENTINELA_DESIGN_V01_PROMPT.txt',
         'design_features_proposed': {'height_metres': 3.2, 'arms': 2, 'legs': 2, 'head': 1, 'armor': 'ferro negro, elmo fechado, cordas', 'vulnerability': 'juncao sob axila direita envolve costelas ate costas; intacta na ficha'},
         'image_views': 'frente/tres_quartos, costas, detalhe; um unico Sentinela',
-        'current_user_priority': 'Fazer o design antes de consolidar a proxima geracao.',
+        'current_user_priority': 'Design aprovado; envio atual em PROMPT_45S_V02.txt e DIRECAO_PROMPT_V02.md.',
         'new_scene': {'duration_seconds': 45, 'confirmed_by_user': True, 'pace': 'Fast', 'language': 'Japanese', 'style': ['Realistic Seinen', '1990s Retro Cel', 'atmosfera sombria de Berserk'], 'video_submitted_by_agent': False},
         'accepted_previous_video': 'renders/mom_final_aceito/original.mp4',
         'continuity_frame': known['assets/CONT_SENTINELA_ultimo_frame_Mom_aceito.png'],
-        'draft_prompt': {'file': prompt.name, 'characters': len(text), 'utf8_bytes': len(text.encode()), 'sha256': hashlib.sha256(prompt.read_bytes()).hexdigest(), 'status': 'base_condicionada_ao_design', 'shots': [{'start': a, 'end': b} for a,b in ranges]},
-        'proposed_reference_roles': {'@image1': 'Hizukiman ficha', '@image2': 'Sentinela V01, se aprovada', '@image3': 'Ultimo quadro real do filme aceito'},
+        'draft_prompt': {'file': prompt.name, 'characters': len(text), 'utf8_bytes': len(text.encode()), 'sha256': hashlib.sha256(prompt.read_bytes()).hexdigest(), 'status': 'historico_base_v01_substituido_pela_v02', 'shots': [{'start': a, 'end': b} for a,b in ranges]},
+        'proposed_reference_roles': {'@image1': 'Hizukiman ficha', '@image2': 'Sentinela V01 aprovado', '@image3': 'Ultimo quadro real do filme aceito'},
         'all_reference_images_upload_as': 'Reference, conferir compatibilidade/rotulos antes de enviar',
         'ui_style_screenshots': 'Nomes/intencao registrados em DESIGN_V01.md; imagens embutidas sem originais locais identificados.',
     }
@@ -55,7 +55,7 @@ def main():
         assert z.read('sentinela_design_v01/SENTINELA_design_v1.png') == image.read_bytes()
         for name in names:
             assert z.read('sentinela_design_v01/' + name) == (OUT / name).read_bytes()
-    print(f'Verified proposed Sentinel asset, accepted frame, single 45-second draft ({len(text)} characters), Japanese calls, ending and ZIP.')
+    print(f'Verified approved Sentinel asset, accepted frame, single 45-second draft ({len(text)} characters), Japanese calls, ending and ZIP.')
 
 
 if __name__ == '__main__':

@@ -1,5 +1,5 @@
 {
-  "status": "design_v01_proposto_para_avaliacao",
+  "status": "design_v01_aprovado_pelo_usuario",
   "asset": {
     "arquivo": "assets/SENTINELA_design_v1.png",
     "dimensoes": [
@@ -8,7 +8,7 @@
     ],
     "bytes": 3055937,
     "sha256": "99a4328c7226bbdddf3e422d23ad84174588414b70e7f17c9b8cd8fcf93c6c74",
-    "status": "proposta"
+    "status": "aprovado"
   },
   "generation_original": "/workspace/generated_images/exec-8bbb8277-78b7-4496-87ef-cab9a4b2339f.png",
   "generation_prompt": "generation_sources/SENTINELA_DESIGN_V01_PROMPT.txt",
@@ -21,7 +21,7 @@
     "vulnerability": "juncao sob axila direita envolve costelas ate costas; intacta na ficha"
   },
   "image_views": "frente/tres_quartos, costas, detalhe; um unico Sentinela",
-  "current_user_priority": "Fazer o design antes de consolidar a proxima geracao.",
+  "current_user_priority": "Design aprovado; envio atual em PROMPT_45S_V02.txt e DIRECAO_PROMPT_V02.md.",
   "new_scene": {
     "duration_seconds": 45,
     "confirmed_by_user": true,
@@ -50,7 +50,7 @@
     "characters": 4467,
     "utf8_bytes": 4519,
     "sha256": "0a580b8f8d5c40055aea8188538edb2b27296792105d201731aea21241e559c0",
-    "status": "base_condicionada_ao_design",
+    "status": "historico_base_v01_substituido_pela_v02",
     "shots": [
       {
         "start": 0,
@@ -100,7 +100,7 @@
   },
   "proposed_reference_roles": {
     "@image1": "Hizukiman ficha",
-    "@image2": "Sentinela V01, se aprovada",
+    "@image2": "Sentinela V01 aprovado",
     "@image3": "Ultimo quadro real do filme aceito"
   },
   "all_reference_images_upload_as": "Reference, conferir compatibilidade/rotulos antes de enviar",

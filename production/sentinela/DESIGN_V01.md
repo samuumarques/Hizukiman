@@ -1,10 +1,12 @@
 # Sentinela — proposta visual V01
 
+**APROVADO por Samuel com “aprovado.”.** O arquivo foi reclassificado no inventário sem mudar seus bytes. Direção de envio atual em `DIRECAO_PROMPT_V02.md`, com combate inspirado nos movimentos de Bane e rajada de socos desviada após Ultra Instinto. Os registros abaixo descrevem a criação da ficha.
+
 ## Pedido e estado
 
 Samuel aprovou o resultado da luta final de Mom como satisfatório e pediu a continuação. Em seguida pediu explicitamente fazer o design do Sentinela. Confirmou **um único vídeo de 45 segundos** para o novo combate.
 
-Imagem criada: `../assets/SENTINELA_design_v1.png`, uma **proposta para avaliação**, sem aprovação presumida. Arquivo original da geração preservado em `/workspace/generated_images/exec-8bbb8277-78b7-4496-87ef-cab9a4b2339f.png` e copiado byte a byte para o acervo; inventário registra dimensões e SHA-256. Prompt original em `../generation_sources/SENTINELA_DESIGN_V01_PROMPT.txt`.
+Imagem criada: `../assets/SENTINELA_design_v1.png`, uma proposta na criação, **agora aprovada por Samuel**. Arquivo original da geração preservado em `/workspace/generated_images/exec-8bbb8277-78b7-4496-87ef-cab9a4b2339f.png` e copiado byte a byte para o acervo; inventário registra dimensões e SHA-256. Prompt original em `../generation_sources/SENTINELA_DESIGN_V01_PROMPT.txt`.
 
 ## Desenho proposto
 
@@ -37,4 +39,4 @@ A tira de amostras finais mostra o corte e a perda da cabeça de Mom. O aceite �
 
 ## Estado da entrega
 
-Sentinela V01 criado e arquivado como proposta. O pedido completo e uma base de prompt de 45 s ficam em `CONTINUACAO_45S.md` e `PROMPT_45S_BASE_V01.txt`. A ficha e a mecânica de quebra ainda precisam da avaliação de Samuel antes de consolidar a referência da próxima geração; nenhuma geração de vídeo foi executada pelo agente.
+Sentinela V01 criado, arquivado e posteriormente aprovado. O pedido completo e uma base de prompt de 45 s ficam em `CONTINUACAO_45S.md` e `PROMPT_45S_BASE_V01.txt`. O prompt de envio atual é `PROMPT_45S_V02.txt`; nenhuma geração de vídeo foi executada pelo agente.

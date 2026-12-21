@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the approved Sentinel fight V03 with exact reference images."""
+"""Build the current Anime Studio Sentinel package, keeping prior versions archived."""
 import hashlib
 import json
 from pathlib import Path
@@ -10,11 +10,12 @@ ROOT = Path(__file__).resolve().parents[1]
 PROD = ROOT / 'production'
 OUT = PROD / 'sentinela'
 SOURCES = [
-    ('assets/CHAR_02_capa_aprovada.png', 'Hizukiman: identidade e equipamento.'),
-    ('assets/SENTINELA_design_v1.png', 'Um unico Sentinela aprovado nas tres vistas.'),
-    ('assets/POS_MOM_referencia_estilizada_v1.png', 'Nova arte pos-Mom: estetica, roupa, arma, chuva e luz; proposta de cena inicial.'),
+    ('assets/CHAR_02_capa_aprovada.png', 'Identidade de Hizukiman; aplicar o estilo atual.'),
+    ('assets/SENTINELA_design_v1.png', 'Um Sentinela aprovado; preservar partes e proporcoes, aplicar estilo anime.'),
+    ('assets/POS_MOM_anime90_v2.png', 'Abertura no novo anime90, pose/cenario, mascara INTACTA antes do impacto.'),
+    ('assets/HIZUKIMAN_mascara_dano_anime90_v1.png', 'Somente geometria do dano APOS primeiro soco; nao define estado de abertura ou cor dos olhos.'),
 ]
-RANGES = [(0, 3), (3, 7), (7, 10), (10, 14), (14, 18), (18, 23), (23, 27), (27, 31), (31, 34), (34, 36), (36, 40), (40, 45)]
+RANGES = [(0, 8), (8, 15), (15, 19), (19, 25), (25, 32), (32, 36), (36, 41), (41, 45)]
 
 
 def sha(data):
@@ -30,53 +31,61 @@ def main():
         assert known[source]['status'] == 'aprovado' if slot < 3 else known[source]['status'] in {'proposta', 'aprovado'}
         images.append({'slot': slot, 'file': f'image{slot}.png', 'token': f'@image{slot}', 'source': source, 'role': role, 'sha256': sha(data), 'status': known[source]['status']})
     assert (PROD / 'assets/CONT_SENTINELA_ultimo_frame_Mom_aceito.png').read_bytes() == (PROD / 'renders/mom_final_aceito/ultimo_frame.png').read_bytes()
-    prompt = OUT / 'PROMPT_45S_V03.txt'
+    prompt = OUT / 'PROMPT_45S_V04_ANIME_STUDIO.txt'
     data = prompt.read_bytes()
     text = data.decode()
     assert len(text) < 4500 and len(data) < 4800
-    assert set(re.findall(r'@image\d+', text)) == {'@image1', '@image2', '@image3'}
-    assert [(int(a), int(b)) for a,b in re.findall(r'^(\d+)-(\d+)s ', text, re.M)] == RANGES
+    assert set(re.findall(r'@image\d+', text)) == {'@image1', '@image2', '@image3', '@image4'}
+    assert [(int(a), int(b)) for a,b in re.findall(r'^(\d+)-(\d+)s:', text, re.M)] == RANGES
     assert sum(b-a for a,b in RANGES) == 45
     assert all(RANGES[i][1] == RANGES[i+1][0] for i in range(len(RANGES)-1))
-    assert all(t in text for t in ['Bane-style', 'HEADBUTT', 'KNEE', 'SIX rapid punches', 'EVERY punch', 'None lands', '終わりだ。', '千鳥！', 'loses consciousness', 'LOWER LEFT', 'BEHIND', 'rear opening'])
+    assert all(t in text for t in ['殺してやる！', '終わりだ。', '千鳥！', 'ONLY AFTER first punch', 'EXACT missing shape', 'EVERY punch', 'NONE lands', 'blood again', 'coughs', 'loses consciousness', 'BEHIND', 'rear-lateral'])
     manifest = {
-        'version': 'sentinela_prompt_v03',
-        'status': 'prompt_preparado_para_revisao_sem_execucao',
-        'sentinel_design': {'source': SOURCES[1][0], 'status': 'aprovado', 'user_approval': 'aprovado.'},
-        'budget': {'generations_requested_now': 1, 'duration_seconds': 45, 'account_checked': False, 'agent_video_submissions': 0},
-        'settings': {'model': 'Kling/Higgsfield, conferir tela atual', 'mode': 'Reference', 'duration_seconds': 45, 'aspect_ratio': '16:9', 'pace': 'Fast se houver seletor; FAST no prompt', 'generation_mode': 'Director se oferecido no Kling direto', 'language': 'Japanese', 'start_frame': None, 'end_frame': None, 'resolution': 'Conferir resolucao/custo na tentativa disponivel; nao assumir gratuidade.'},
+        'version': 'sentinela_prompt_v04_anime_studio',
+        'status': 'preparado_para_revisao_sem_execucao',
+        'sentinel_design': {'source': SOURCES[1][0], 'status': 'aprovado'},
+        'budget': {'generations_requested_now': 1, 'duration_seconds': 45, 'credits_visible_in_user_screenshot': 45, 'account_or_balance_checked': False, 'agent_video_submissions': 0},
+        'settings_observed_or_requested': {'ui': 'Anime Studio', 'style_genre_color_label': '1990s Retro Cel, Fight, Fear', 'tempo_frame_rate_label': 'Fast, 24fps', 'frame_rate': 24, 'language': 'Japanese', 'aspect_ratio': '16:9', 'resolution': '480p', 'duration_seconds': 45, 'mode': 'Reference', 'start_frame': None, 'end_frame': None},
         'images': images,
         'upload_roles': [{'file': i['file'], 'ui_option': 'As Reference'} for i in images],
         'reference_label_check_required': True,
-        'new_reference_3': {'type': 'nova_arte_estilizada', 'status': known[SOURCES[2][0]]['status'], 'original_generation': '/workspace/generated_images/exec-baa4fa02-b1e4-434e-a5d0-293d0f93961b.png', 'generation_prompt': 'generation_sources/POS_MOM_REFERENCIA_ESTILIZADA_V01_PROMPT.txt', 'based_on': ['assets/CONT_SENTINELA_ultimo_frame_Mom_aceito.png', 'assets/CHAR_02_capa_aprovada.png'], 'exact_video_frame': False},
-        'original_video_frame_preserved': 'assets/CONT_SENTINELA_ultimo_frame_Mom_aceito.png',
         'prompt': {'file': prompt.name, 'characters': len(text), 'utf8_bytes': len(data), 'sha256': sha(data)},
-        'shots': [{'start': a, 'end': b} for a,b in RANGES],
-        'explicit_user_additions': ['Sentinela aprovado.', 'Criar uma arte pos-Mom na estetica pedida em vez de usar o quadro extraido como entrada.', 'Surpresa sem aviso.', 'Varios socos, cabecada, joelhada e arremessos; movimento inspirado em Bane.', 'Apos Ultra Instinto, desviar de todos os socos velozes antes de disputar o combate.'],
-        'brawler_pressure': {'range_seconds': [0, 14], 'moves': ['socos no corpo', 'gancho', 'clinche', 'cabecada', 'joelhada', 'dois arremessos']},
-        'ultra_instinct_turn': {'awakening_seconds': [14, 18], 'punch_volley_seconds': [18, 23], 'all_punches_in_volley_miss': True, 'six_punches_is_agent_staging_proposal': True, 'no_healing': True},
-        'damage_rule': 'Painel inferior ESQUERDO da mascara quebra na cabecada; manter. Chifre DIREITO ja era quebrado antes. Lado preciso do dano e aparencia prateada do Ultra Instinto sao propostas.',
-        'armor_causality': 'Flecha no fecho sob axila DIREITA; katana solta placa que envolve costelas ate costas; Chidori entra pela abertura posterior/lateral.',
-        'weapon_states': 'Katana inicialmente em direita; embainha para arco; pousa arco para sacar; embainha antes de Chidori; final com katana embainhada e arco na pedra.',
-        'dialogue': [{'speaker': 'Hizukiman', 'text': '終わりだ。', 'romanization': 'Owari da.', 'meaning_pt': 'Acabou.', 'time_seconds': [34, 36], 'delivery': 'baixo e firme, atras do Sentinela'}, {'speaker': 'Hizukiman', 'text': '千鳥！', 'romanization': 'Chidori!', 'time_seconds': [36, 40], 'delivery': 'gritado na saida da investida'}],
-        'ending': 'Sentinela derrotado no chao; Hizukiman ferido, mascara danificada, Ultra Instinto cessa e ele perde a consciencia ao lado. Ambos imoveis.',
-        'new_generated_images': 1,
+        'time_blocks': [{'start': a, 'end': b} for a,b in RANGES],
+        'new_reference_art': [
+            {'slot': 3, 'status': known[SOURCES[2][0]]['status'], 'original_generation': '/workspace/generated_images/exec-f00ec4ff-545f-4fe9-90df-8a5400a41ccb.png', 'generation_prompt': 'generation_sources/POS_MOM_ANIME90_V02_PROMPT.txt', 'based_on': ['assets/POS_MOM_referencia_estilizada_v1.png', 'assets/FX_02_raio_aprovado.png'], 'exact_video_frame': False},
+            {'slot': 4, 'status': known[SOURCES[3][0]]['status'], 'original_generation': '/workspace/generated_images/exec-94f4993e-cb52-4365-8e94-1fc30d9c56ff.png', 'generation_prompt': 'generation_sources/HIZUKIMAN_MASCARA_DANO_ANIME90_V01_PROMPT.txt', 'based_on': ['assets/POS_MOM_anime90_v2.png', 'assets/CHAR_02_capa_aprovada.png'], 'purpose': 'dano persistente, valido depois do primeiro soco; proposta de quarta referencia'}
+        ],
+        'successful_mom_prompt_reference': 'referencias/PROMPT_MOM_RETORNO_ANIME_STUDIO.md',
+        'user_reported_previous_result': 'Usuario disse que o primeiro resultado foi bom; nao foi anexado novo MP4 de Sentinela nesta mensagem. Revisao baseada no feedback e no exemplo/prompt de Mom fornecidos.',
+        'entry_interpretation': 'Ataque vindo por tras/ponto cego de Hizukiman; nao Sentinela socando com as costas voltadas ao alvo.',
+        'blood': {'style': 'respingos curtos de tinta vermelha de anime, sem ferida interna', 'distinct_early_events_proposed': ['soco inicial', 'primeira joelhada', 'nova joelhada/tosse']},
+        'mask_damage': {'starts': 'primeiro soco', 'side': 'inferior esquerdo anatomico, direita para quem observa frontalmente', 'shape_source': SOURCES[3][0], 'persists_through_last_frame': True, 'ultra_instinct_does_not_heal': True, 'original_right_broken_horn_is_separate': True},
+        'ultra_instinct': {'awakening_seconds': [15, 19], 'punch_dodges_seconds': [19, 25], 'every_fast_punch_misses': True, 'no_healing': True},
+        'armor_causality': 'Flecha no fecho sob axila DIREITA; katana abre placa ate costas; Chidori entra pela abertura posterior/lateral.',
+        'dialogue': [
+            {'speaker': 'Sentinela', 'text': '殺してやる！', 'romanization': 'Koroshite yaru!', 'meaning_pt': 'Eu vou te matar!', 'time_block': [0, 8], 'delivery': 'grito grave junto do soco inicial'},
+            {'speaker': 'Hizukiman', 'text': '終わりだ。', 'romanization': 'Owari da.', 'meaning_pt': 'Acabou.', 'time_block': [32, 36], 'delivery': 'baixo e firme, atras do Sentinela'},
+            {'speaker': 'Hizukiman', 'text': '千鳥！', 'romanization': 'Chidori!', 'time_block': [36, 41], 'delivery': 'gritado na saida da investida'}
+        ],
+        'ending': 'Sentinela derrotado; Hizukiman inconsciente ao lado, respirando fraco, mesmo dano de mascara, armas coerentes.',
+        'new_generated_images': 2,
+        'prior_images_and_prompts_preserved': True,
     }
-    (OUT / 'MANIFEST_PROMPT_V03.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n')
-    names = [prompt.name, 'DIRECAO_PROMPT_V03.md', 'CONFIGURACAO_45S_V03.md', 'MANIFEST_PROMPT_V03.json']
-    package = ROOT / 'Sentinela_Kling_45s.zip'
+    (OUT / 'MANIFEST_PROMPT_V04.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n')
+    names = [prompt.name, 'DIRECAO_V04_ANIME_STUDIO.md', 'CONFIGURACAO_V04_ANIME_STUDIO.md', 'MANIFEST_PROMPT_V04.json']
+    package = ROOT / 'Sentinela_AnimeStudio_45s.zip'
     with zipfile.ZipFile(package, 'w', zipfile.ZIP_DEFLATED) as z:
         for item in images:
-            z.write(PROD / item['source'], 'sentinela_kling_45s/' + item['file'])
+            z.write(PROD / item['source'], 'sentinela_animestudio_45s/' + item['file'])
         for name in names:
-            z.write(OUT / name, 'sentinela_kling_45s/' + name)
+            z.write(OUT / name, 'sentinela_animestudio_45s/' + name)
     with zipfile.ZipFile(package) as z:
         assert z.testzip() is None
         for item in images:
-            assert sha(z.read('sentinela_kling_45s/' + item['file'])) == item['sha256']
+            assert sha(z.read('sentinela_animestudio_45s/' + item['file'])) == item['sha256']
         for name in names:
-            assert z.read('sentinela_kling_45s/' + name) == (OUT / name).read_bytes()
-    print(f'Verified approved design, 3 exact references, 45-second timing, brawler moves, all-dodged volley, dialogue, ending and ZIP; {len(text)} chars / {len(data)} bytes.')
+            assert z.read('sentinela_animestudio_45s/' + name) == (OUT / name).read_bytes()
+    print(f'Verified Anime Studio V04: 4 exact reference files, 45 seconds, three Japanese lines, blood beats, persistent mask, all-dodged punches, ZIP; {len(text)} chars / {len(data)} bytes.')
 
 
 if __name__ == '__main__':

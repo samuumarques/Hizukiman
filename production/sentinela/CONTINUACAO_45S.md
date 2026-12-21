@@ -1,5 +1,7 @@
 # Hizukiman contra o Sentinela — preparação de 45 segundos
 
+**Envio atual: V04 no Anime Studio.** Ficha do Sentinela continua aprovada; acabamento da animação segue 1990s Retro Cel, Fight, Fear. Usar `PROMPT_45S_V04_ANIME_STUDIO.txt`, `DIRECAO_V04_ANIME_STUDIO.md` e `CONFIGURACAO_V04_ANIME_STUDIO.md`. Quatro referências, golpe inicial com grito japonês, sangue gráfico e máscara quebrada até o fim. Registros abaixo preservam etapas anteriores.
+
 **Atualização:** Samuel aprovou o Sentinela. Usar `DIRECAO_PROMPT_V03.md`, `PROMPT_45S_V03.txt` e `CONFIGURACAO_45S_V03.md`. Acrescentou luta como Bane (socos, clinche, cabeçada, joelhada, arremessos) e Ultra Instinto desviando de todos os socos velozes antes de contra-atacar. A tabela abaixo é a base histórica V01.
 
 ## Requisitos expressos de Samuel

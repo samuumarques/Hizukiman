@@ -1,5 +1,7 @@
 # Arte pós-Mom V01 — referência de cena do Sentinela
 
+**Arte histórica V01.** Samuel voltou ao visual do Anime Studio; abertura atual proposta `POS_MOM_anime90_v2.png`, com detalhe de dano separado. Ler `DIRECAO_V04_ANIME_STUDIO.md`. Esta imagem permanece arquivada, fora dos quatro slots atuais.
+
 Samuel pediu criar uma imagem na estética combinada em vez de usar o quadro extraído do vídeo como entrada do Kling. Criada `../assets/POS_MOM_referencia_estilizada_v1.png`, **proposta para avaliação**, sem aprovação presumida. Ela ocupa **@image3** na entrega V03; @image1 continua a ficha de Hizukiman e @image2 o Sentinela aprovado.
 
 A geração usou diretamente o quadro final real do vídeo aceito e a ficha original do guerreiro como referências. O PNG resultante foi preservado byte a byte; dimensões e SHA-256 no inventário. Origem local `/workspace/generated_images/exec-baa4fa02-b1e4-434e-a5d0-293d0f93961b.png`; prompt em `../generation_sources/POS_MOM_REFERENCIA_ESTILIZADA_V01_PROMPT.txt`.

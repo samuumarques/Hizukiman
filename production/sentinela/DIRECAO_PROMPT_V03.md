@@ -1,5 +1,7 @@
 # Sentinela — prompt V03 de 45 segundos
 
+**Histórico V03. Direção atual: Anime Studio V04 com 1990s Retro Cel, Fight, Fear. Usar PROMPT_45S_V04_ANIME_STUDIO.txt e CONFIGURACAO_V04_ANIME_STUDIO.md; quatro referências e máscara quebrada desde o primeiro soco.**
+
 **Alteração atual V03:** Samuel pediu criar uma nova arte do pós-Mom na estética solicitada, em vez de usar o quadro extraído como referência visual. Criada `../assets/POS_MOM_referencia_estilizada_v1.png`, proposta para avaliação. Ela substitui apenas a referência 3; a ficha de Hizukiman, o Sentinela aprovado, a coreografia, os tempos e as falas continuam. O quadro original fica preservado para documentação, fora dos três slots atuais. Usar `PROMPT_45S_V03.txt` e `CONFIGURACAO_45S_V03.md`.
 
 ## Aprovação e pedido atual

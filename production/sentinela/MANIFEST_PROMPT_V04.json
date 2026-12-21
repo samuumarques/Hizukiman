@@ -1,0 +1,218 @@
+{
+  "version": "sentinela_prompt_v04_anime_studio",
+  "status": "preparado_para_revisao_sem_execucao",
+  "sentinel_design": {
+    "source": "assets/SENTINELA_design_v1.png",
+    "status": "aprovado"
+  },
+  "budget": {
+    "generations_requested_now": 1,
+    "duration_seconds": 45,
+    "credits_visible_in_user_screenshot": 45,
+    "account_or_balance_checked": false,
+    "agent_video_submissions": 0
+  },
+  "settings_observed_or_requested": {
+    "ui": "Anime Studio",
+    "style_genre_color_label": "1990s Retro Cel, Fight, Fear",
+    "tempo_frame_rate_label": "Fast, 24fps",
+    "frame_rate": 24,
+    "language": "Japanese",
+    "aspect_ratio": "16:9",
+    "resolution": "480p",
+    "duration_seconds": 45,
+    "mode": "Reference",
+    "start_frame": null,
+    "end_frame": null
+  },
+  "images": [
+    {
+      "slot": 1,
+      "file": "image1.png",
+      "token": "@image1",
+      "source": "assets/CHAR_02_capa_aprovada.png",
+      "role": "Identidade de Hizukiman; aplicar o estilo atual.",
+      "sha256": "abf1a0c5ead3fa5b69e4f0f8219bb30ea6a5c5ff946e6d25ffea417f5152b0f8",
+      "status": "aprovado"
+    },
+    {
+      "slot": 2,
+      "file": "image2.png",
+      "token": "@image2",
+      "source": "assets/SENTINELA_design_v1.png",
+      "role": "Um Sentinela aprovado; preservar partes e proporcoes, aplicar estilo anime.",
+      "sha256": "99a4328c7226bbdddf3e422d23ad84174588414b70e7f17c9b8cd8fcf93c6c74",
+      "status": "aprovado"
+    },
+    {
+      "slot": 3,
+      "file": "image3.png",
+      "token": "@image3",
+      "source": "assets/POS_MOM_anime90_v2.png",
+      "role": "Abertura no novo anime90, pose/cenario, mascara INTACTA antes do impacto.",
+      "sha256": "6d796253e12e77040a35510566d8fed1b0163ba32b6c9aa9ddce330c4728961f",
+      "status": "proposta"
+    },
+    {
+      "slot": 4,
+      "file": "image4.png",
+      "token": "@image4",
+      "source": "assets/HIZUKIMAN_mascara_dano_anime90_v1.png",
+      "role": "Somente geometria do dano APOS primeiro soco; nao define estado de abertura ou cor dos olhos.",
+      "sha256": "b8a4ffc17253eab2d86b9896333f3bfa1fdfb623c10db6f7c2b70afa248f1180",
+      "status": "proposta"
+    }
+  ],
+  "upload_roles": [
+    {
+      "file": "image1.png",
+      "ui_option": "As Reference"
+    },
+    {
+      "file": "image2.png",
+      "ui_option": "As Reference"
+    },
+    {
+      "file": "image3.png",
+      "ui_option": "As Reference"
+    },
+    {
+      "file": "image4.png",
+      "ui_option": "As Reference"
+    }
+  ],
+  "reference_label_check_required": true,
+  "prompt": {
+    "file": "PROMPT_45S_V04_ANIME_STUDIO.txt",
+    "characters": 4488,
+    "utf8_bytes": 4528,
+    "sha256": "28f5d99a5cb176f9f7243c4303833fbdb03bb8a4d1875c016ba7c0c723467c32"
+  },
+  "time_blocks": [
+    {
+      "start": 0,
+      "end": 8
+    },
+    {
+      "start": 8,
+      "end": 15
+    },
+    {
+      "start": 15,
+      "end": 19
+    },
+    {
+      "start": 19,
+      "end": 25
+    },
+    {
+      "start": 25,
+      "end": 32
+    },
+    {
+      "start": 32,
+      "end": 36
+    },
+    {
+      "start": 36,
+      "end": 41
+    },
+    {
+      "start": 41,
+      "end": 45
+    }
+  ],
+  "new_reference_art": [
+    {
+      "slot": 3,
+      "status": "proposta",
+      "original_generation": "/workspace/generated_images/exec-f00ec4ff-545f-4fe9-90df-8a5400a41ccb.png",
+      "generation_prompt": "generation_sources/POS_MOM_ANIME90_V02_PROMPT.txt",
+      "based_on": [
+        "assets/POS_MOM_referencia_estilizada_v1.png",
+        "assets/FX_02_raio_aprovado.png"
+      ],
+      "exact_video_frame": false
+    },
+    {
+      "slot": 4,
+      "status": "proposta",
+      "original_generation": "/workspace/generated_images/exec-94f4993e-cb52-4365-8e94-1fc30d9c56ff.png",
+      "generation_prompt": "generation_sources/HIZUKIMAN_MASCARA_DANO_ANIME90_V01_PROMPT.txt",
+      "based_on": [
+        "assets/POS_MOM_anime90_v2.png",
+        "assets/CHAR_02_capa_aprovada.png"
+      ],
+      "purpose": "dano persistente, valido depois do primeiro soco; proposta de quarta referencia"
+    }
+  ],
+  "successful_mom_prompt_reference": "referencias/PROMPT_MOM_RETORNO_ANIME_STUDIO.md",
+  "user_reported_previous_result": "Usuario disse que o primeiro resultado foi bom; nao foi anexado novo MP4 de Sentinela nesta mensagem. Revisao baseada no feedback e no exemplo/prompt de Mom fornecidos.",
+  "entry_interpretation": "Ataque vindo por tras/ponto cego de Hizukiman; nao Sentinela socando com as costas voltadas ao alvo.",
+  "blood": {
+    "style": "respingos curtos de tinta vermelha de anime, sem ferida interna",
+    "distinct_early_events_proposed": [
+      "soco inicial",
+      "primeira joelhada",
+      "nova joelhada/tosse"
+    ]
+  },
+  "mask_damage": {
+    "starts": "primeiro soco",
+    "side": "inferior esquerdo anatomico, direita para quem observa frontalmente",
+    "shape_source": "assets/HIZUKIMAN_mascara_dano_anime90_v1.png",
+    "persists_through_last_frame": true,
+    "ultra_instinct_does_not_heal": true,
+    "original_right_broken_horn_is_separate": true
+  },
+  "ultra_instinct": {
+    "awakening_seconds": [
+      15,
+      19
+    ],
+    "punch_dodges_seconds": [
+      19,
+      25
+    ],
+    "every_fast_punch_misses": true,
+    "no_healing": true
+  },
+  "armor_causality": "Flecha no fecho sob axila DIREITA; katana abre placa ate costas; Chidori entra pela abertura posterior/lateral.",
+  "dialogue": [
+    {
+      "speaker": "Sentinela",
+      "text": "殺してやる！",
+      "romanization": "Koroshite yaru!",
+      "meaning_pt": "Eu vou te matar!",
+      "time_block": [
+        0,
+        8
+      ],
+      "delivery": "grito grave junto do soco inicial"
+    },
+    {
+      "speaker": "Hizukiman",
+      "text": "終わりだ。",
+      "romanization": "Owari da.",
+      "meaning_pt": "Acabou.",
+      "time_block": [
+        32,
+        36
+      ],
+      "delivery": "baixo e firme, atras do Sentinela"
+    },
+    {
+      "speaker": "Hizukiman",
+      "text": "千鳥！",
+      "romanization": "Chidori!",
+      "time_block": [
+        36,
+        41
+      ],
+      "delivery": "gritado na saida da investida"
+    }
+  ],
+  "ending": "Sentinela derrotado; Hizukiman inconsciente ao lado, respirando fraco, mesmo dano de mascara, armas coerentes.",
+  "new_generated_images": 2,
+  "prior_images_and_prompts_preserved": true
+}

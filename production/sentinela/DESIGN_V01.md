@@ -1,5 +1,7 @@
 # Sentinela — proposta visual V01
 
+**Envio atual: V04 no Anime Studio.** Ficha do Sentinela continua aprovada; acabamento da animação segue 1990s Retro Cel, Fight, Fear. Usar `PROMPT_45S_V04_ANIME_STUDIO.txt`, `DIRECAO_V04_ANIME_STUDIO.md` e `CONFIGURACAO_V04_ANIME_STUDIO.md`. Quatro referências, golpe inicial com grito japonês, sangue gráfico e máscara quebrada até o fim. Registros abaixo preservam etapas anteriores.
+
 **APROVADO por Samuel com “aprovado.”.** O arquivo foi reclassificado no inventário sem mudar seus bytes. Direção de envio atual em `DIRECAO_PROMPT_V03.md`, com combate inspirado nos movimentos de Bane e rajada de socos desviada após Ultra Instinto. Os registros abaixo descrevem a criação da ficha.
 
 ## Pedido e estado

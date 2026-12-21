@@ -121,6 +121,16 @@
       "status": "aprovado"
     },
     {
+      "arquivo": "assets/HIZUKIMAN_mascara_dano_anime90_v1.png",
+      "dimensoes": [
+        1448,
+        1086
+      ],
+      "bytes": 2133005,
+      "sha256": "b8a4ffc17253eab2d86b9896333f3bfa1fdfb623c10db6f7c2b70afa248f1180",
+      "status": "proposta"
+    },
+    {
       "arquivo": "assets/MOM_FINAL_06_confronto_inicio_v1.png",
       "dimensoes": [
         1672,
@@ -139,6 +149,16 @@
       "bytes": 2337614,
       "sha256": "4ab97d957750be013d88e34ee4fe9698d01235fac412437bb4cc629ed59ec497",
       "status": "aprovado"
+    },
+    {
+      "arquivo": "assets/POS_MOM_anime90_v2.png",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "bytes": 2559367,
+      "sha256": "6d796253e12e77040a35510566d8fed1b0163ba32b6c9aa9ddce330c4728961f",
+      "status": "proposta"
     },
     {
       "arquivo": "assets/POS_MOM_referencia_estilizada_v1.png",

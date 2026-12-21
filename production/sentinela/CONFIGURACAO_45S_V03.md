@@ -1,5 +1,7 @@
 # Envio — Sentinela V03, 45 segundos
 
+**Histórico V03. Direção atual: Anime Studio V04 com 1990s Retro Cel, Fight, Fear. Usar PROMPT_45S_V04_ANIME_STUDIO.txt e CONFIGURACAO_V04_ANIME_STUDIO.md; quatro referências e máscara quebrada desde o primeiro soco.**
+
 1. Abrir Kling/Higgsfield no modo **Reference**. Carregar tudo como referência, nessa ordem:
    - **image1.png:** Hizukiman, ficha original com capa.
    - **image2.png:** Sentinela aprovado.

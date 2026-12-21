@@ -1,5 +1,7 @@
 # Mom — uma única luta final de 45 segundos
 
+**Resultado recebido e aceito como satisfatório por Samuel.** Original verificado em `../renders/mom_final_aceito/`. Próxima etapa: `../sentinela/DESIGN_V01.md`.
+
 ## Escopo confirmado por Samuel
 
 **Uma geração de 45 segundos agora**, começando com os dois frente a frente e concluindo a batalha. A divisão em dois vídeos foi interpretação do agente e foi corrigida pelo usuário. A existência de duas tentativas gratuitas não define dois capítulos; o pacote anterior de 90 s é histórico.

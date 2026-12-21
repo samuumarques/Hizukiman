@@ -1,0 +1,19 @@
+{
+  "file": "original.mp4",
+  "source_filename": "hf_20261221_173851_58e90450-d2b6-4245-9db9-1bc9709881d5.mp4",
+  "source_upload": "sediment://file_00000000b6dc820e95f009d775f2dcc6",
+  "bytes": 19074266,
+  "sha256": "73fa5750c580f6b2d72946c7f238f90b7eebb15c7ac655188149974495648f8f",
+  "user_feedback": "tivemos um resultado satisfatorio",
+  "status": "aceito_como_base_para_continuacao_Sentinela",
+  "reported_continuity": "Apos decapitar Mom, Hizukiman levemente exausto e atacado por Sentinela.",
+  "audio_reviewed": false,
+  "last_frame": {
+    "file": "ultimo_frame.png",
+    "index_zero_based": 1064,
+    "timestamp_seconds": 44.333333333333336,
+    "sha256": "7f24948bd3cee1a2ac3991107685e5b575e7faa1433a7fa4e2526bbcba651781",
+    "asset_copy": "assets/CONT_SENTINELA_ultimo_frame_Mom_aceito.png"
+  },
+  "observed_final_visual_state": "Em pe, katana na mao direita, mascara inteira no painel facial e chifre direito previamente quebrado; braco direito tatuado, ombreira esquerda, lenco vermelho, faixas claras; patio sob chuva, horizonte quente."
+}

@@ -1,0 +1,108 @@
+{
+  "status": "design_v01_proposto_para_avaliacao",
+  "asset": {
+    "arquivo": "assets/SENTINELA_design_v1.png",
+    "dimensoes": [
+      1536,
+      1024
+    ],
+    "bytes": 3055937,
+    "sha256": "99a4328c7226bbdddf3e422d23ad84174588414b70e7f17c9b8cd8fcf93c6c74",
+    "status": "proposta"
+  },
+  "generation_original": "/workspace/generated_images/exec-8bbb8277-78b7-4496-87ef-cab9a4b2339f.png",
+  "generation_prompt": "generation_sources/SENTINELA_DESIGN_V01_PROMPT.txt",
+  "design_features_proposed": {
+    "height_metres": 3.2,
+    "arms": 2,
+    "legs": 2,
+    "head": 1,
+    "armor": "ferro negro, elmo fechado, cordas",
+    "vulnerability": "juncao sob axila direita envolve costelas ate costas; intacta na ficha"
+  },
+  "image_views": "frente/tres_quartos, costas, detalhe; um unico Sentinela",
+  "current_user_priority": "Fazer o design antes de consolidar a proxima geracao.",
+  "new_scene": {
+    "duration_seconds": 45,
+    "confirmed_by_user": true,
+    "pace": "Fast",
+    "language": "Japanese",
+    "style": [
+      "Realistic Seinen",
+      "1990s Retro Cel",
+      "atmosfera sombria de Berserk"
+    ],
+    "video_submitted_by_agent": false
+  },
+  "accepted_previous_video": "renders/mom_final_aceito/original.mp4",
+  "continuity_frame": {
+    "arquivo": "assets/CONT_SENTINELA_ultimo_frame_Mom_aceito.png",
+    "dimensoes": [
+      848,
+      480
+    ],
+    "bytes": 778149,
+    "sha256": "7f24948bd3cee1a2ac3991107685e5b575e7faa1433a7fa4e2526bbcba651781",
+    "status": "aprovado"
+  },
+  "draft_prompt": {
+    "file": "PROMPT_45S_BASE_V01.txt",
+    "characters": 4467,
+    "utf8_bytes": 4519,
+    "sha256": "0a580b8f8d5c40055aea8188538edb2b27296792105d201731aea21241e559c0",
+    "status": "base_condicionada_ao_design",
+    "shots": [
+      {
+        "start": 0,
+        "end": 3
+      },
+      {
+        "start": 3,
+        "end": 8
+      },
+      {
+        "start": 8,
+        "end": 12
+      },
+      {
+        "start": 12,
+        "end": 16
+      },
+      {
+        "start": 16,
+        "end": 21
+      },
+      {
+        "start": 21,
+        "end": 26
+      },
+      {
+        "start": 26,
+        "end": 31
+      },
+      {
+        "start": 31,
+        "end": 35
+      },
+      {
+        "start": 35,
+        "end": 36
+      },
+      {
+        "start": 36,
+        "end": 40
+      },
+      {
+        "start": 40,
+        "end": 45
+      }
+    ]
+  },
+  "proposed_reference_roles": {
+    "@image1": "Hizukiman ficha",
+    "@image2": "Sentinela V01, se aprovada",
+    "@image3": "Ultimo quadro real do filme aceito"
+  },
+  "all_reference_images_upload_as": "Reference, conferir compatibilidade/rotulos antes de enviar",
+  "ui_style_screenshots": "Nomes/intencao registrados em DESIGN_V01.md; imagens embutidas sem originais locais identificados."
+}

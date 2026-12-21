@@ -1,0 +1,178 @@
+{
+  "version": "mom_kling_45s_final_v01",
+  "status": "proposta_preparada_nao_executada",
+  "generations_requested_now": 1,
+  "duration_requested_seconds": 45,
+  "supersedes": "mom_kling_2x45: usuario corrigiu a interpretacao de dois capitulos; fazer a luta completa agora.",
+  "budget": {
+    "free_attempts_reported_by_user": 2,
+    "free_attempts_planned_for_current_scene": 1,
+    "account_verified": false,
+    "agent_generations_submitted": 0
+  },
+  "images": [
+    {
+      "slot": 1,
+      "file": "image1.png",
+      "token": "@image1",
+      "source": "assets/CHAR_02_capa_aprovada.png",
+      "role": "Guerreiro com capa; identidade e equipamento.",
+      "sha256": "abf1a0c5ead3fa5b69e4f0f8219bb30ea6a5c5ff946e6d25ffea417f5152b0f8"
+    },
+    {
+      "slot": 2,
+      "file": "image2.png",
+      "token": "@image2",
+      "source": "assets/MOM_duas_formas_aprovadas.png",
+      "role": "Apenas Mom revelada, figura a direita, seis bracos.",
+      "sha256": "4ab97d957750be013d88e34ee4fe9698d01235fac412437bb4cc629ed59ec497"
+    }
+  ],
+  "upload_roles": [
+    {
+      "file": "image1.png",
+      "ui_option": "As Reference"
+    },
+    {
+      "file": "image2.png",
+      "ui_option": "As Reference"
+    }
+  ],
+  "settings": {
+    "model_requested": "Kling 4.5 Preview",
+    "mode": "Reference",
+    "start_frame": null,
+    "end_frame": null,
+    "duration_seconds": 45,
+    "aspect_ratio": "16:9",
+    "resolution": "Conferir a resolucao incluida no Generate Free; 480p foi observada na tela anterior.",
+    "generation_mode": "Director se disponivel no Kling direto; Fast se houver seletor de Tempo.",
+    "camera": "Montagem com cortes e continuidade de acao; nao One take."
+  },
+  "prompt": {
+    "file": "PROMPT_45S_V01.txt",
+    "characters": 4428,
+    "utf8_bytes": 4482,
+    "sha256": "9ebc915cda457c0e8a27f1c3e29bf05f78bcdccdf10be291b78b2c0c3e13c209"
+  },
+  "shots": [
+    {
+      "start": 0,
+      "end": 3
+    },
+    {
+      "start": 3,
+      "end": 7
+    },
+    {
+      "start": 7,
+      "end": 11
+    },
+    {
+      "start": 11,
+      "end": 15
+    },
+    {
+      "start": 15,
+      "end": 19
+    },
+    {
+      "start": 19,
+      "end": 22
+    },
+    {
+      "start": 22,
+      "end": 25
+    },
+    {
+      "start": 25,
+      "end": 29
+    },
+    {
+      "start": 29,
+      "end": 33
+    },
+    {
+      "start": 33,
+      "end": 36
+    },
+    {
+      "start": 36,
+      "end": 40
+    },
+    {
+      "start": 40,
+      "end": 43
+    },
+    {
+      "start": 43,
+      "end": 45
+    }
+  ],
+  "story_order": [
+    "frente_a_frente",
+    "combate_parelho",
+    "evolucao_para_defender_e_contra_atacar",
+    "amaterasu_olho_esquerdo_queima_fios",
+    "mom_lanca_pesadelo",
+    "mom_ri_e_brinca_com_ele",
+    "ele_permanece_calmo_e_respira",
+    "brecha_descoberta_pela_atencao",
+    "espada_carregada_de_raio",
+    "decapitacao_real"
+  ],
+  "explicit_user_requirements": [
+    "Uma cena completa de 45 segundos agora.",
+    "Embate bem parelho.",
+    "Mom subestima, ri e brinca no reino dos pesadelos.",
+    "Ele mantem a calma para finalizar.",
+    "Forma evoluida, Amaterasu no olho esquerdo, respiracao encontra brecha, espada com raio decapita."
+  ],
+  "agent_proposals": [
+    "Tempos e enquadramentos exatos.",
+    "Representacao visual da evolucao sem alterar identidade.",
+    "Pingo real e costura nas imagens como pista da brecha.",
+    "Tres falas japonesas e risada nao verbal.",
+    "Breve desfecho de cinzas e eletricidade apos o corte."
+  ],
+  "dialogue": [
+    {
+      "speaker": "guerreiro",
+      "text": "天照！",
+      "range_seconds": [
+        19,
+        22
+      ]
+    },
+    {
+      "speaker": "Mom",
+      "text": "なにっ!?",
+      "range_seconds": [
+        33,
+        36
+      ]
+    },
+    {
+      "speaker": "guerreiro",
+      "text": "幻術はもう効かない。見つけた。",
+      "range_seconds": [
+        36,
+        40
+      ]
+    }
+  ],
+  "laughter": {
+    "speaker": "Mom",
+    "range_seconds": [
+      25,
+      33
+    ],
+    "nonverbal": true,
+    "stops_when_breach_is_recognized": true
+  },
+  "escape_rule": "Respiracao calma permite atencao ao real e leitura da brecha; nao um novo ataque ou explosao de Ki.",
+  "eye_rule": "Esquerdo anatomico, a direita de quem observa um rosto frontal.",
+  "form_status": "Proposta descritiva; mesma mascara, corpo, equipamentos; nenhuma nova ficha canonica aprovada.",
+  "example_study": "referencias/higgsfield_duelo_exemplo/ESTUDO.md",
+  "new_generated_images": 0
+}

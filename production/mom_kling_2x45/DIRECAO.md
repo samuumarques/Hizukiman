@@ -1,5 +1,7 @@
 # Mom — duelo em dois trechos de 45 segundos
 
+**HISTÓRICO SUPERADO. Samuel corrigiu: uma única cena completa de 45 s agora. Usar `../mom_kling_45s_final/`. Não enviar estes dois prompts como fluxo atual.**
+
 ## Pedido em vigor
 
 Samuel forneceu um prompt e um vídeo de exemplo Kling, quer esse tipo de desenho e encenação, informou **duas gerações gratuitas de 45 segundos** e pediu luta mais longa. O protagonista precisa evoluir de forma para vencer e usar **Amaterasu com o olho esquerdo**, como referência ao uso de Itachi. As duas imagens existentes são as fichas do protagonista com capa e de Mom. O exemplo foi estudado em `../referencias/higgsfield_duelo_exemplo/ESTUDO.md`.

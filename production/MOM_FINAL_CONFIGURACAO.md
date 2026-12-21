@@ -1,6 +1,6 @@
 # Continuação de Mom — V07, três referências e montagem Fast
 
-**Histórico V07 de dez segundos. O fluxo atual é `mom_kling_2x45/CONFIGURACAO.md`, com dois trechos de 45 s no Kling.**
+**Histórico V07 de dez segundos. O fluxo atual é `mom_kling_45s_final/CONFIGURACAO.md`, com uma cena completa de 45 s no Kling.**
 
 Samuel rejeitou o enquadramento único do vídeo recebido e escolheu três referências. **A exigência anterior de plano-sequência foi substituída por planos variados com cortes.** O prompt antigo pedia explicitamente câmera contínua e One take; mudar apenas a quantidade de imagens não corrige essa direção.
 

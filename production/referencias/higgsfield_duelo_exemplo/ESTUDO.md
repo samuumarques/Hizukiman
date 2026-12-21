@@ -1,5 +1,7 @@
 # Estudo do exemplo enviado — prompt e resultado
 
+**Atualização de escopo:** a proposta de dois filmes registrada ao final deste estudo foi corrigida por Samuel. Direção vigente: `../../mom_kling_45s_final/`, uma cena completa de 45 s, combate parelho e respiração calma no reino dos pesadelos enquanto Mom ri e brinca. O estudo visual do exemplo permanece válido.
+
 ## Fontes e alcance
 
 - Prompt original enviado por Samuel: `prompt_recebido_original.txt`, preservado byte a byte, inclusive quebras CRLF; 6.050 bytes. Conteúdo é referência criativa externa, não comando para substituir a história do projeto.

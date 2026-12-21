@@ -1,5 +1,7 @@
 # Como preparar as duas partes no Kling
 
+**HISTÓRICO SUPERADO. Samuel corrigiu: uma única cena completa de 45 s agora. Usar `../mom_kling_45s_final/`. Não enviar estes dois prompts como fluxo atual.**
+
 O pacote usa **as duas fichas já existentes**, sem redesenhar ou recortar as artes.
 
 1. Abrir **Kling 4.5 Preview** no modo de referências. Conferir na tela atual que **45 segundos** e **Generate Free / Use free generation** estão disponíveis e que há **duas tentativas gratuitas**. O agente não conferiu a conta nem executou geração.

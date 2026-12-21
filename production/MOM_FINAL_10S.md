@@ -1,6 +1,6 @@
 # Continuação de Mom — dez segundos, montagem Fast
 
-**Histórico de dez segundos. A direção vigente está em `mom_kling_2x45/DIRECAO.md`:** dois trechos de 45 s, evolução e Amaterasu no olho esquerdo, com prompts próprios. Abaixo ficam preservadas as tentativas V01–V07 e suas decisões; não reutilizar como fluxo atual.
+**Histórico de dez segundos. A direção vigente está em `mom_kling_45s_final/DIRECAO.md`:** uma cena completa de 45 s, evolução, Amaterasu no olho esquerdo e calma no reino dos pesadelos, com prompts próprios. Abaixo ficam preservadas as tentativas V01–V07 e suas decisões; não reutilizar como fluxo atual.
 
 ## Decisões do usuário
 

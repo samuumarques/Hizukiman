@@ -1,6 +1,6 @@
 # Luta contra Mom — direção e referências
 
-**Histórico da luta anterior. Para o pedido atual de dois trechos de 45 s com evolução e Amaterasu, ler `mom_kling_2x45/DIRECAO.md`.**
+**Histórico da luta anterior. Para o pedido atual de uma cena completa de 45 s com evolução, Amaterasu e reino dos pesadelos, ler `mom_kling_45s_final/DIRECAO.md`.**
 
 ## Decisões de Samuel
 

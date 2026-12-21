@@ -1,0 +1,17 @@
+{
+  "prompt_original": "prompt_recebido_original.txt",
+  "source_upload": "sediment://file_00000000c838820e901a1706e0af455c",
+  "sha256": "05f87d07ebc19206291bcc2e59ccf6ded71bc3e483c89000dd471bd8421ba17c",
+  "bytes": 6050,
+  "shared_url": "https://higgsfield.ai/s/Vwkjh9pO6O0",
+  "http_attempt": "Blocked by environment proxy: Tunnel connection failed: 403 Forbidden",
+  "role": "Exemplo de direcao fornecido pelo usuario; nao substitui personagens, cenario ou historia do projeto.",
+  "video": {
+    "file": "video_recebido_original.mp4",
+    "source_upload": "sediment://file_00000000134c820e9f530f3a34ec0dcc",
+    "original_name": "20261221-1710-04.3817091.mp4",
+    "bytes": 24422560,
+    "sha256": "3f02978d0c8258337e76e465fe9acc3b03646df9eea13d8f135883ae75799102"
+  },
+  "video_access": "Arquivo enviado diretamente pelo usuario; disponivel para analise local."
+}

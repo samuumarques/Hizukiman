@@ -1,0 +1,192 @@
+{
+  "version": "mom_kling_2x45_v01",
+  "status": "proposta_preparada_sem_submissao",
+  "requested_arc": "Luta final mais longa, evolucao de forma, Amaterasu no olho esquerdo e desfecho ganho em combate.",
+  "proposed_total_seconds": 90,
+  "budget": {
+    "user_report": "Duas geracoes gratuitas de 45 segundos no Kling.",
+    "account_verified": false,
+    "agent_generations_submitted": 0
+  },
+  "settings": {
+    "model_requested": "Kling 4.5 Preview",
+    "input_mode": "Reference",
+    "start_frame": null,
+    "end_frame": null,
+    "duration_each_seconds": 45,
+    "aspect_ratio_proposed": "16:9",
+    "resolution": "Conferir qual resolucao esta coberta pela geracao gratis; 480p foi vista no fluxo anterior.",
+    "generation_mode": "Director se ainda oferecido no Kling direto; multiplos planos.",
+    "pace": "FAST no texto; usar Fast se houver seletor de Tempo. Nao usar One take."
+  },
+  "images": [
+    {
+      "slot": 1,
+      "file": "image1.png",
+      "token": "@image1",
+      "source": "assets/CHAR_02_capa_aprovada.png",
+      "role": "Identidade do guerreiro com capa; preservar detalhes anatomicos.",
+      "sha256": "abf1a0c5ead3fa5b69e4f0f8219bb30ea6a5c5ff946e6d25ffea417f5152b0f8"
+    },
+    {
+      "slot": 2,
+      "file": "image2.png",
+      "token": "@image2",
+      "source": "assets/MOM_duas_formas_aprovadas.png",
+      "role": "Apenas Mom revelada, figura a direita; exatamente seis bracos.",
+      "sha256": "4ab97d957750be013d88e34ee4fe9698d01235fac412437bb4cc629ed59ec497"
+    }
+  ],
+  "upload_roles": [
+    {
+      "file": "image1.png",
+      "ui_option": "As Reference"
+    },
+    {
+      "file": "image2.png",
+      "ui_option": "As Reference"
+    }
+  ],
+  "reference_label_check_required": true,
+  "example": {
+    "url": "https://higgsfield.ai/s/Vwkjh9pO6O0",
+    "directory": "referencias/higgsfield_duelo_exemplo",
+    "prompt_sha256": "05f87d07ebc19206291bcc2e59ccf6ded71bc3e483c89000dd471bd8421ba17c",
+    "video_sha256": "3f02978d0c8258337e76e465fe9acc3b03646df9eea13d8f135883ae75799102",
+    "video_is_screen_recording": true,
+    "recording_seconds": 24.366633,
+    "player_film_seconds": 15,
+    "audio_reviewed": false,
+    "visual_review": "Amostras de 0,5 s e detalhes de combate de 0,25 s; estudo comparativo escrito."
+  },
+  "continuity_base": "renders/mom_01/original.mp4, aceito; Mom ainda viva depois dos dragoes. Nao continuar o teste curto rejeitado com entidade ja desfeita.",
+  "form_status": "Proposta descritiva sem novo redesenho ou nome canonico; mesma identidade, Ki, tatuagem/fissuras luminosas, olho esquerdo vermelho.",
+  "left_eye_rule": "Esquerdo anatomico; a direita de quem ve o rosto frontalmente.",
+  "parts": [
+    {
+      "part": 1,
+      "file": "PARTE_01_45S_PROMPT.txt",
+      "duration_requested_seconds": 45,
+      "characters": 4481,
+      "utf8_bytes": 4513,
+      "sha256": "86ccb50d547d45bfe6ce2c9a31e08ca2c91197b0334e70952e309906688dd6b2",
+      "shots": [
+        {
+          "start": 0,
+          "end": 3
+        },
+        {
+          "start": 3,
+          "end": 7
+        },
+        {
+          "start": 7,
+          "end": 12
+        },
+        {
+          "start": 12,
+          "end": 15
+        },
+        {
+          "start": 15,
+          "end": 19
+        },
+        {
+          "start": 19,
+          "end": 23
+        },
+        {
+          "start": 23,
+          "end": 27
+        },
+        {
+          "start": 27,
+          "end": 31
+        },
+        {
+          "start": 31,
+          "end": 34
+        },
+        {
+          "start": 34,
+          "end": 39
+        },
+        {
+          "start": 39,
+          "end": 42
+        },
+        {
+          "start": 42,
+          "end": 45
+        }
+      ],
+      "execution_status": "nao_executado",
+      "ready_for_copy_after_ui_checks": true,
+      "requires_review_of_actual_part1_ending": false
+    },
+    {
+      "part": 2,
+      "file": "PARTE_02_45S_PROMPT_BASE.txt",
+      "duration_requested_seconds": 45,
+      "characters": 4472,
+      "utf8_bytes": 4526,
+      "sha256": "1722b00f8342f98e2b75df483395b3e470b3d21f69e01642f5448e1744c0ac89",
+      "shots": [
+        {
+          "start": 0,
+          "end": 3
+        },
+        {
+          "start": 3,
+          "end": 7
+        },
+        {
+          "start": 7,
+          "end": 11
+        },
+        {
+          "start": 11,
+          "end": 15
+        },
+        {
+          "start": 15,
+          "end": 18
+        },
+        {
+          "start": 18,
+          "end": 20
+        },
+        {
+          "start": 20,
+          "end": 24
+        },
+        {
+          "start": 24,
+          "end": 27
+        },
+        {
+          "start": 27,
+          "end": 32
+        },
+        {
+          "start": 32,
+          "end": 36
+        },
+        {
+          "start": 36,
+          "end": 40
+        },
+        {
+          "start": 40,
+          "end": 45
+        }
+      ],
+      "execution_status": "nao_executado",
+      "ready_for_copy_after_ui_checks": false,
+      "requires_review_of_actual_part1_ending": true
+    }
+  ],
+  "part2_gate": "Receber, arquivar e revisar parte 1; adaptar pose, posicoes, equipamento e forma reais antes da segunda geracao.",
+  "continuity_frame_optional_later": "So adicionar quadro real da parte 1 como terceira referencia depois de extrair, verificar e atualizar papeis e tokens do prompt.",
+  "new_generated_images": 0
+}

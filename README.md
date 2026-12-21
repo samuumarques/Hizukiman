@@ -1,6 +1,8 @@
 # O Falso Santuário
 
-**Direção em vigor: `production/CORRECAO_V05.md`.** O pacote V04 é histórico e precisa de revisão antes de nova tentativa. A direção atual exige os sete guardiões mortos antes da subida a Mom, com espada e Raikiri, além dos anúncios “Katon: Goukakyuu no Jutsu!” e “Raikiri!”. **As dez imagens permanecem as mesmas.** O prompt V05 mantém o desenho 2D com estética de anime dos anos 90, traço e acabamento modernos, melhorando atuação, movimento e câmera.
+**Entrega atual: [Mom — dois trechos de 45 segundos](production/mom_kling_2x45/DIRECAO.md).** Estudo do exemplo Kling em `production/referencias/higgsfield_duelo_exemplo/ESTUDO.md`. Duas referências existentes, luta difícil, evolução do Ki, Amaterasu no olho esquerdo e espada com raio. Usar `PARTE_01_45S_PROMPT.txt`; a parte 2 é BASE a ajustar ao primeiro resultado. Configuração e orçamento em `production/mom_kling_2x45/CONFIGURACAO.md`. Reconstruir pacote com `python tools/build_mom_kling_2x45.py`. Não houve submissão pelo agente.
+
+**Direção do capítulo dos guardiões: `production/CORRECAO_V05.md`.** O pacote V04 é histórico e precisa de revisão antes de nova tentativa. A direção atual exige os sete guardiões mortos antes da subida a Mom, com espada e Raikiri, além dos anúncios “Katon: Goukakyuu no Jutsu!” e “Raikiri!”. **As dez imagens permanecem as mesmas.** O prompt V05 mantém o desenho 2D com estética de anime dos anos 90, traço e acabamento modernos, melhorando atuação, movimento e câmera.
 
 Curta de terror folclórico japonês de 45 segundos, dirigido por Samuel Marques. Preparação visual para animação no Higgsfield com Kling como modelo pretendido.
 
@@ -44,9 +46,9 @@ Usar `production/KLING_45S_PROMPT_V05.txt` e revisar `production/REVISAO_V05_PRO
 
 Direção atual em `production/LUTA_MOM.md`. Seleção de seis imagens existentes em `production/MOM_REFERENCIAS_MANIFEST.json`; prompt compacto de 45 s proposto em `production/MOM_45S_PROMPT_COMPACTO_V02.txt` (4.029 caracteres). O rascunho longo anterior fica como histórico após truncamento relatado no campo. Fast é escolha do usuário. Para reconstruir o ZIP de referências: `python tools/build_mom_package.py`. Não confundir essa ordem própria com os dez slots da história dos guardiões. Não houve execução ou autorização de gasto.
 
-## Continuação de Mom — dez segundos
+## Histórico — continuação de Mom em dez segundos
 
-Direção atual **V07_FAST_REFERENCES**: Samuel rejeitou a tentativa por ficar em um plano e escolheu três referências. Usar `production/MOM_FINAL_10S_PROMPT_V07_FAST_REFERENCES.txt` com a batalha, o guerreiro com capa e Mom revelada, todas em As Reference, Start/End Frame vazios. **Fast**, 24fps quando disponível, Japanese, 480p e 10s; sete planos propostos com cortes e continuidade física. Ler `production/MOM_FINAL_CONFIGURACAO.md`. A exigência anterior de plano-sequência está superada.
+A versão anterior **V07_FAST_REFERENCES**: Samuel rejeitou a tentativa por ficar em um plano e escolheu três referências. Usar `production/MOM_FINAL_10S_PROMPT_V07_FAST_REFERENCES.txt` com a batalha, o guerreiro com capa e Mom revelada, todas em As Reference, Start/End Frame vazios. **Fast**, 24fps quando disponível, Japanese, 480p e 10s; sete planos propostos com cortes e continuidade física. Ler `production/MOM_FINAL_CONFIGURACAO.md`. A exigência anterior de plano-sequência está superada.
 
 O vídeo recebido está em `production/renders/mom_final_tentativa_01/`, com original, metadados, SHA-256, amostras e análise. Recebido: 9,75 s, 848×480, 24fps. Não aprovado pelo usuário. As versões anteriores e todas as artes continuam preservadas. Nenhuma nova geração foi submetida pelo agente; saldo atual não conferido.
 

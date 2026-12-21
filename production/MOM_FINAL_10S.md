@@ -1,6 +1,6 @@
 # Continuação de Mom — dez segundos, montagem Fast
 
-**Atual: V07_FAST_REFERENCES.** Samuel rejeitou o teste por ficar em um plano e escolheu três referências. O plano-sequência foi substituído por montagem: Fast e sete planos com cortes, mantendo a cronologia e as identidades. Usar `MOM_FINAL_10S_PROMPT_V07_FAST_REFERENCES.txt` e `MOM_FINAL_CONFIGURACAO.md`. Entradas: batalha, guerreiro com capa, Mom revelada, todas As Reference; Start/End Frame vazios. Manter luta antes da abertura, Ki, raio na espada, duas falas, corte perto do fim e breve desintegração. Recebido arquivado em `renders/mom_final_tentativa_01/`, não aprovado. O restante deste documento registra as etapas anteriores; a orientação V07 prevalece.
+**Histórico de dez segundos. A direção vigente está em `mom_kling_2x45/DIRECAO.md`:** dois trechos de 45 s, evolução e Amaterasu no olho esquerdo, com prompts próprios. Abaixo ficam preservadas as tentativas V01–V07 e suas decisões; não reutilizar como fluxo atual.
 
 ## Decisões do usuário
 

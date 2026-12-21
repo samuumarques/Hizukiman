@@ -111,6 +111,16 @@
       "status": "aprovado"
     },
     {
+      "arquivo": "assets/MOM_FINAL_06_confronto_inicio_v1.png",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "bytes": 2804564,
+      "sha256": "97ceb35d75b6b3a459c60ade9d41dfb0059f0fffa8c3c0a138dba5449d748515",
+      "status": "proposta"
+    },
+    {
       "arquivo": "assets/MOM_duas_formas_aprovadas.png",
       "dimensoes": [
         1701,

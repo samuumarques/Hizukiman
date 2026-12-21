@@ -46,6 +46,6 @@ Direção atual em `production/LUTA_MOM.md`. Seleção de seis imagens existente
 
 ## Continuação de Mom — dez segundos
 
-Novo filme aceito em `production/renders/mom_01/original.mp4`. A continuação proposta em `production/MOM_FINAL_10S_PROMPT_V05_REFERENCES.txt` parte de seu último quadro, preservado em `production/assets/CONT_MOM_ultimo_frame_aceito.png`. Ler `production/MOM_FINAL_10S.md` antes de executar: câmera contínua, Ki, Mom real, espada e raios ambientais. Reconstruir ZIP com `python tools/build_mom_final10.py`. Não houve geração deste trecho.
+Direção atual V06: nova imagem proposta `production/assets/MOM_FINAL_06_confronto_inicio_v1.png`, com os dois já em confronto. Prompt `production/MOM_FINAL_10S_PROMPT_V06_COMBATE.txt`: luta difícil, abertura na defesa, raio concentrado na espada e decapitação apenas perto do fim. Ler `production/MOM_FINAL_CONFIGURACAO.md`; One take, 24fps, Japanese, 480p, 10s, custo mostrado dez créditos. A imagem aproxima a cena e não é o último quadro exato do filme anterior. Nenhum vídeo foi submetido pelo agente.
 
-A continuação final usa **três imagens em As Reference**, conforme escolha de Samuel: último quadro, protagonista com capa e Mom revelada. Start/End Frame ficam vazios. O primeiro quadro é orientado pelo prompt, sem fixação técnica nem garantia de emenda exata. Usar V05_REFERENCES e `production/MOM_FINAL_CONFIGURACAO.md`.
+Original aceito em `production/renders/mom_01/original.mp4`, último quadro preservado e versões anteriores intactas. Reconstruir o ZIP de entrega com `python tools/build_mom_final10.py`; o pacote atual contém a nova imagem como Start Frame, prompt atual e instruções. Imagem nova aguarda avaliação de Samuel.

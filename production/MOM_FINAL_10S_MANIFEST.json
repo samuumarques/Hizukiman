@@ -1,85 +1,76 @@
 {
   "status": "proposta_para_revisao_nao_executada",
   "source_video": "renders/mom_01/original.mp4",
-  "source_frame": {
+  "previous_video_context_frame": {
     "index_zero_based": 1042,
     "timestamp_seconds": 43.416666666666664,
     "file": "renders/mom_01/ultimo_frame.png"
+  },
+  "generated_start_frame": {
+    "file": "assets/MOM_FINAL_06_confronto_inicio_v1.png",
+    "status": "proposta",
+    "original": "/workspace/generated_images/exec-f47fea1d-0f20-41fb-9fae-b78ec6458407.png",
+    "prompt": "generation_sources/MOM_FINAL_V06_IMAGE_PROMPT.txt"
   },
   "images": [
     {
       "slot": 1,
       "file": "image1.png",
-      "source": "assets/CONT_MOM_ultimo_frame_aceito.png",
-      "role": "REFERENCIA 1: composicao desejada do inicio, ultimo quadro aceito",
-      "sha256": "bc0df6c85b30b32b50dc5111a8ab2b992be62a28c00ea5976f3d401be55b3179"
-    },
-    {
-      "slot": 2,
-      "file": "image2.png",
-      "source": "assets/CHAR_02_capa_aprovada.png",
-      "role": "REFERENCIA 2: identidade e equipamento do protagonista com capa",
-      "sha256": "abf1a0c5ead3fa5b69e4f0f8219bb30ea6a5c5ff946e6d25ffea417f5152b0f8"
-    },
-    {
-      "slot": 3,
-      "file": "image3.png",
-      "source": "assets/MOM_duas_formas_aprovadas.png",
-      "role": "REFERENCIA 3: Mom revelada, lado direito da prancha, seis bracos",
-      "sha256": "4ab97d957750be013d88e34ee4fe9698d01235fac412437bb4cc629ed59ec497"
+      "source": "assets/MOM_FINAL_06_confronto_inicio_v1.png",
+      "role": "START FRAME proposto: confronto fisico ja em curso, ambos vivos",
+      "sha256": "97ceb35d75b6b3a459c60ade9d41dfb0059f0fffa8c3c0a138dba5449d748515"
     }
   ],
-  "reference_tokens": {
-    "@image1": "image1.png",
-    "@image2": "image2.png",
-    "@image3": "image3.png"
-  },
-  "reference_token_check": "Conferir na interface que os rotulos correspondem a esta ordem antes de gerar.",
   "upload_roles": [
     {
       "file": "image1.png",
-      "ui_option": "As Reference"
-    },
-    {
-      "file": "image2.png",
-      "ui_option": "As Reference"
-    },
-    {
-      "file": "image3.png",
-      "ui_option": "As Reference"
+      "ui_option": "As Start Frame"
     }
   ],
-  "start_frame": "Deixar vazio; usuario escolheu todas as imagens em As Reference.",
-  "input_choice": "Tres referencias; escolha expressa do usuario apos explicacao da diferenca para Start Frame.",
+  "additional_references": "Nao usar: incompativeis com Start Frame na interface mostrada.",
+  "input_choice": "Nova imagem solicitada apos usuario relatar que a tentativa anterior nao deu certo.",
   "end_frame": "Deixar vazio: nao ha arte de estado final prescrita.",
   "prompt": {
-    "file": "MOM_FINAL_10S_PROMPT_V05_REFERENCES.txt",
-    "characters": 4299,
-    "utf8_bytes": 4392,
-    "sha256": "26e8128117bd202cdd798b38d2349c9d43996c797c9a33adcb1d526ca0fa9fc0"
+    "file": "MOM_FINAL_10S_PROMPT_V06_COMBATE.txt",
+    "characters": 4488,
+    "utf8_bytes": 4532,
+    "sha256": "5848e9ae34d3a0c8f5acd975386c6115d0d2ac11644cd7b7785b4f828904808c"
   },
   "proposed_settings": {
     "duration_seconds": 10,
     "resolution": "480p",
-    "tempo": "One take; fast physical action described in prompt"
+    "tempo": "One take",
+    "frame_rate": 24,
+    "language": "Japanese",
+    "aspect_ratio": "16:9",
+    "unlimited": "Off (captura)",
+    "style_visible_label": "1980s Retro Sci... (truncado na captura)"
   },
   "budget": "10 creditos informados pelo usuario; custo atual precisa ser conferido antes de enviar",
-  "continuity": "O prompt pede abertura conforme @image1 e plano-sequencia; referencias nao fixam tecnicamente o primeiro quadro nem garantem emenda exata.",
+  "continuity": "Novo enquadramento mais proximo com confronto iniciado; plano-sequencia nos dez segundos novos. Nao e o ultimo quadro exato do filme anterior.",
   "blocks": [
     {
       "start": 0,
-      "end": 2.5
+      "end": 2.2
     },
     {
-      "start": 2.5,
-      "end": 5.5
+      "start": 2.2,
+      "end": 4.5
     },
     {
-      "start": 5.5,
-      "end": 6.8
+      "start": 4.5,
+      "end": 5.2
     },
     {
-      "start": 6.8,
+      "start": 5.2,
+      "end": 7.8
+    },
+    {
+      "start": 7.8,
+      "end": 9
+    },
+    {
+      "start": 9,
       "end": 10
     }
   ],
@@ -88,18 +79,18 @@
       "speaker": "Mom",
       "text": "なにっ!?",
       "time_seconds": [
-        2.1,
-        2.5
+        4.7,
+        5.1
       ]
     },
     {
       "speaker": "protagonista",
       "text": "幻術はもう効かない。見つけた。",
       "time_seconds": [
-        2.7,
-        5.2
+        5.2,
+        7.8
       ]
     }
   ],
-  "new_generated_art": 0
+  "new_generated_art": 1
 }

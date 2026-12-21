@@ -1,5 +1,7 @@
 # Continuação de Mom — dez segundos em plano-sequência
 
+**Atual: V06_COMBATE.** Samuel relatou que a tentativa não deu certo e pediu uma nova imagem, com luta antes de abrir a guarda de Mom, carregar raio na espada e decapitar. Usar `MOM_FINAL_10S_PROMPT_V06_COMBATE.txt` e `MOM_FINAL_CONFIGURACAO.md`. Imagem proposta `assets/MOM_FINAL_06_confronto_inicio_v1.png`: ambos vivos, espada presa nos fios, cenário e identidades preservados. Início mais próximo que o plano geral anterior; não afirmar emenda exata. Os registros V05 abaixo são histórico. Nenhuma nova geração de vídeo foi executada.
+
 ## Decisões do usuário
 
 Samuel aceitou o resultado enviado em `renders/mom_01/original.mp4` como “bem bom”. Informou saldo de dez créditos, equivalente a dez segundos, e pediu continuação direta do final:
@@ -21,7 +23,7 @@ Arquivo recebido: `hf_20261219_154000_a_b5137458-6e7d-4c42-b1d9-e0155e01f421.mp4
 - PNG extraído sem recorte ou redesenho: `renders/mom_01/ultimo_frame.png`.
 - Composição final observada: plano geral, guerreiro à esquerda, Mom à direita diante do pavilhão, cedro grande entre eles, chão molhado e luz verde/quente da floresta. Mom continua presente após o ataque dos dragões. Não descrever o final anterior como desaparecimento definitivo da entidade.
 
-## Adição de diálogo — preservada na V05
+## Histórico V05 — diálogo
 
 Samuel acrescentou que Mom percebe que foi encontrada antes de ele falar. Ela diz “O quê!?” em japonês; durante a investida ele anuncia que os genjutsus não funcionam mais e que a encontrou. O corte deve ter força brutal e beleza de composição, sem interromper o plano-sequência.
 
@@ -31,7 +33,7 @@ Samuel acrescentou que Mom percebe que foi encontrada antes de ele falar. Ela di
 - O golpe usa rotação do quadril, arco fino de luz na lâmina, chuva cortada e cabeça separando em silhueta, com reação e recuperação de peso. Preservar a decapitação e a desintegração posterior por raios ambientais.
 - Prompt atual: `MOM_FINAL_10S_PROMPT_V05_REFERENCES.txt`. V01 a V04 ficam como histórico; o pacote inclui somente a versão atual.
 
-## Entrada atual: três imagens em As Reference
+## Histórico V05 — três referências
 
 Samuel escolheu usar o último quadro e as duas fichas como referências após receber a explicação da diferença para Start Frame. Esse é o fluxo atual: remover qualquer Start Frame, deixar Start/End Frame vazios e carregar tudo como **As Reference**.
 
@@ -43,7 +45,7 @@ O prompt usa `@image1`, `@image2` e `@image3`; conferir os rótulos reais da int
 
 A captura tem 10 s, 480p, Japanese e preço de dez créditos. Recomendação: One take para câmera contínua, ação rápida no texto. Conferir preço após configurar as entradas. Seguir `MOM_FINAL_CONFIGURACAO.md`.
 
-## Proposta de encenação
+## Histórico V05 — proposta de encenação
 
 | Tempo | Ação |
 | --- | --- |

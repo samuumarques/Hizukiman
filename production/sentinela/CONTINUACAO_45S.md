@@ -1,6 +1,6 @@
 # Hizukiman contra o Sentinela — preparação de 45 segundos
 
-**Atualização:** Samuel aprovou o Sentinela. Usar `DIRECAO_PROMPT_V02.md`, `PROMPT_45S_V02.txt` e `CONFIGURACAO_45S_V02.md`. Acrescentou luta como Bane (socos, clinche, cabeçada, joelhada, arremessos) e Ultra Instinto desviando de todos os socos velozes antes de contra-atacar. A tabela abaixo é a base histórica V01.
+**Atualização:** Samuel aprovou o Sentinela. Usar `DIRECAO_PROMPT_V03.md`, `PROMPT_45S_V03.txt` e `CONFIGURACAO_45S_V03.md`. Acrescentou luta como Bane (socos, clinche, cabeçada, joelhada, arremessos) e Ultra Instinto desviando de todos os socos velozes antes de contra-atacar. A tabela abaixo é a base histórica V01.
 
 ## Requisitos expressos de Samuel
 

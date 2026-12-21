@@ -34,7 +34,7 @@ def main():
         'generation_prompt': 'generation_sources/SENTINELA_DESIGN_V01_PROMPT.txt',
         'design_features_proposed': {'height_metres': 3.2, 'arms': 2, 'legs': 2, 'head': 1, 'armor': 'ferro negro, elmo fechado, cordas', 'vulnerability': 'juncao sob axila direita envolve costelas ate costas; intacta na ficha'},
         'image_views': 'frente/tres_quartos, costas, detalhe; um unico Sentinela',
-        'current_user_priority': 'Design aprovado; envio atual em PROMPT_45S_V02.txt e DIRECAO_PROMPT_V02.md.',
+        'current_user_priority': 'Design aprovado; envio atual em PROMPT_45S_V03.txt e DIRECAO_PROMPT_V03.md.',
         'new_scene': {'duration_seconds': 45, 'confirmed_by_user': True, 'pace': 'Fast', 'language': 'Japanese', 'style': ['Realistic Seinen', '1990s Retro Cel', 'atmosfera sombria de Berserk'], 'video_submitted_by_agent': False},
         'accepted_previous_video': 'renders/mom_final_aceito/original.mp4',
         'continuity_frame': known['assets/CONT_SENTINELA_ultimo_frame_Mom_aceito.png'],

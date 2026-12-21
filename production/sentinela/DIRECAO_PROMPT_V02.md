@@ -1,5 +1,7 @@
 # Sentinela — prompt V02 de 45 segundos
 
+**Histórico V02. Atual: V03 com nova arte pós-Mom no slot 3. Usar PROMPT_45S_V03.txt e CONFIGURACAO_45S_V03.md.**
+
 ## Aprovação e pedido atual
 
 Samuel aprovou a ficha **SENTINELA_design_v1.png** com “aprovado.”. O arquivo permanece idêntico; o inventário agora o classifica como aprovado. Pediu começar o prompt e refinou a luta: entrada inesperada, vários socos, arremessos para lados diferentes, cabeçada e joelhada, com estilo de combate inspirado em **Bane, vilão do Batman**. Isso define movimento e pressão; não muda a roupa, o rosto ou a armadura aprovados.

@@ -1,6 +1,6 @@
 # Sentinela — proposta visual V01
 
-**APROVADO por Samuel com “aprovado.”.** O arquivo foi reclassificado no inventário sem mudar seus bytes. Direção de envio atual em `DIRECAO_PROMPT_V02.md`, com combate inspirado nos movimentos de Bane e rajada de socos desviada após Ultra Instinto. Os registros abaixo descrevem a criação da ficha.
+**APROVADO por Samuel com “aprovado.”.** O arquivo foi reclassificado no inventário sem mudar seus bytes. Direção de envio atual em `DIRECAO_PROMPT_V03.md`, com combate inspirado nos movimentos de Bane e rajada de socos desviada após Ultra Instinto. Os registros abaixo descrevem a criação da ficha.
 
 ## Pedido e estado
 
@@ -39,4 +39,4 @@ A tira de amostras finais mostra o corte e a perda da cabeça de Mom. O aceite �
 
 ## Estado da entrega
 
-Sentinela V01 criado, arquivado e posteriormente aprovado. O pedido completo e uma base de prompt de 45 s ficam em `CONTINUACAO_45S.md` e `PROMPT_45S_BASE_V01.txt`. O prompt de envio atual é `PROMPT_45S_V02.txt`; nenhuma geração de vídeo foi executada pelo agente.
+Sentinela V01 criado, arquivado e posteriormente aprovado. O pedido completo e uma base de prompt de 45 s ficam em `CONTINUACAO_45S.md` e `PROMPT_45S_BASE_V01.txt`. O prompt de envio atual é `PROMPT_45S_V03.txt`; nenhuma geração de vídeo foi executada pelo agente.

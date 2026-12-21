@@ -141,6 +141,16 @@
       "status": "aprovado"
     },
     {
+      "arquivo": "assets/POS_MOM_referencia_estilizada_v1.png",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "bytes": 2714260,
+      "sha256": "89c941c6efd8db74a31707f35027831046702db4d38481de169253249fa56f38",
+      "status": "proposta"
+    },
+    {
       "arquivo": "assets/SENTINELA_design_v1.png",
       "dimensoes": [
         1536,

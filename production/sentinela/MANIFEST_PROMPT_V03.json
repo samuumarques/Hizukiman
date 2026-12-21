@@ -1,0 +1,201 @@
+{
+  "version": "sentinela_prompt_v03",
+  "status": "prompt_preparado_para_revisao_sem_execucao",
+  "sentinel_design": {
+    "source": "assets/SENTINELA_design_v1.png",
+    "status": "aprovado",
+    "user_approval": "aprovado."
+  },
+  "budget": {
+    "generations_requested_now": 1,
+    "duration_seconds": 45,
+    "account_checked": false,
+    "agent_video_submissions": 0
+  },
+  "settings": {
+    "model": "Kling/Higgsfield, conferir tela atual",
+    "mode": "Reference",
+    "duration_seconds": 45,
+    "aspect_ratio": "16:9",
+    "pace": "Fast se houver seletor; FAST no prompt",
+    "generation_mode": "Director se oferecido no Kling direto",
+    "language": "Japanese",
+    "start_frame": null,
+    "end_frame": null,
+    "resolution": "Conferir resolucao/custo na tentativa disponivel; nao assumir gratuidade."
+  },
+  "images": [
+    {
+      "slot": 1,
+      "file": "image1.png",
+      "token": "@image1",
+      "source": "assets/CHAR_02_capa_aprovada.png",
+      "role": "Hizukiman: identidade e equipamento.",
+      "sha256": "abf1a0c5ead3fa5b69e4f0f8219bb30ea6a5c5ff946e6d25ffea417f5152b0f8",
+      "status": "aprovado"
+    },
+    {
+      "slot": 2,
+      "file": "image2.png",
+      "token": "@image2",
+      "source": "assets/SENTINELA_design_v1.png",
+      "role": "Um unico Sentinela aprovado nas tres vistas.",
+      "sha256": "99a4328c7226bbdddf3e422d23ad84174588414b70e7f17c9b8cd8fcf93c6c74",
+      "status": "aprovado"
+    },
+    {
+      "slot": 3,
+      "file": "image3.png",
+      "token": "@image3",
+      "source": "assets/POS_MOM_referencia_estilizada_v1.png",
+      "role": "Nova arte pos-Mom: estetica, roupa, arma, chuva e luz; proposta de cena inicial.",
+      "sha256": "89c941c6efd8db74a31707f35027831046702db4d38481de169253249fa56f38",
+      "status": "proposta"
+    }
+  ],
+  "upload_roles": [
+    {
+      "file": "image1.png",
+      "ui_option": "As Reference"
+    },
+    {
+      "file": "image2.png",
+      "ui_option": "As Reference"
+    },
+    {
+      "file": "image3.png",
+      "ui_option": "As Reference"
+    }
+  ],
+  "reference_label_check_required": true,
+  "new_reference_3": {
+    "type": "nova_arte_estilizada",
+    "status": "proposta",
+    "original_generation": "/workspace/generated_images/exec-baa4fa02-b1e4-434e-a5d0-293d0f93961b.png",
+    "generation_prompt": "generation_sources/POS_MOM_REFERENCIA_ESTILIZADA_V01_PROMPT.txt",
+    "based_on": [
+      "assets/CONT_SENTINELA_ultimo_frame_Mom_aceito.png",
+      "assets/CHAR_02_capa_aprovada.png"
+    ],
+    "exact_video_frame": false
+  },
+  "original_video_frame_preserved": "assets/CONT_SENTINELA_ultimo_frame_Mom_aceito.png",
+  "prompt": {
+    "file": "PROMPT_45S_V03.txt",
+    "characters": 4477,
+    "utf8_bytes": 4525,
+    "sha256": "2cc21b29d28e9f95d1b186f724ecdf034c12424350e9c3acf4a97ada764b11cb"
+  },
+  "shots": [
+    {
+      "start": 0,
+      "end": 3
+    },
+    {
+      "start": 3,
+      "end": 7
+    },
+    {
+      "start": 7,
+      "end": 10
+    },
+    {
+      "start": 10,
+      "end": 14
+    },
+    {
+      "start": 14,
+      "end": 18
+    },
+    {
+      "start": 18,
+      "end": 23
+    },
+    {
+      "start": 23,
+      "end": 27
+    },
+    {
+      "start": 27,
+      "end": 31
+    },
+    {
+      "start": 31,
+      "end": 34
+    },
+    {
+      "start": 34,
+      "end": 36
+    },
+    {
+      "start": 36,
+      "end": 40
+    },
+    {
+      "start": 40,
+      "end": 45
+    }
+  ],
+  "explicit_user_additions": [
+    "Sentinela aprovado.",
+    "Criar uma arte pos-Mom na estetica pedida em vez de usar o quadro extraido como entrada.",
+    "Surpresa sem aviso.",
+    "Varios socos, cabecada, joelhada e arremessos; movimento inspirado em Bane.",
+    "Apos Ultra Instinto, desviar de todos os socos velozes antes de disputar o combate."
+  ],
+  "brawler_pressure": {
+    "range_seconds": [
+      0,
+      14
+    ],
+    "moves": [
+      "socos no corpo",
+      "gancho",
+      "clinche",
+      "cabecada",
+      "joelhada",
+      "dois arremessos"
+    ]
+  },
+  "ultra_instinct_turn": {
+    "awakening_seconds": [
+      14,
+      18
+    ],
+    "punch_volley_seconds": [
+      18,
+      23
+    ],
+    "all_punches_in_volley_miss": true,
+    "six_punches_is_agent_staging_proposal": true,
+    "no_healing": true
+  },
+  "damage_rule": "Painel inferior ESQUERDO da mascara quebra na cabecada; manter. Chifre DIREITO ja era quebrado antes. Lado preciso do dano e aparencia prateada do Ultra Instinto sao propostas.",
+  "armor_causality": "Flecha no fecho sob axila DIREITA; katana solta placa que envolve costelas ate costas; Chidori entra pela abertura posterior/lateral.",
+  "weapon_states": "Katana inicialmente em direita; embainha para arco; pousa arco para sacar; embainha antes de Chidori; final com katana embainhada e arco na pedra.",
+  "dialogue": [
+    {
+      "speaker": "Hizukiman",
+      "text": "終わりだ。",
+      "romanization": "Owari da.",
+      "meaning_pt": "Acabou.",
+      "time_seconds": [
+        34,
+        36
+      ],
+      "delivery": "baixo e firme, atras do Sentinela"
+    },
+    {
+      "speaker": "Hizukiman",
+      "text": "千鳥！",
+      "romanization": "Chidori!",
+      "time_seconds": [
+        36,
+        40
+      ],
+      "delivery": "gritado na saida da investida"
+    }
+  ],
+  "ending": "Sentinela derrotado no chao; Hizukiman ferido, mascara danificada, Ultra Instinto cessa e ele perde a consciencia ao lado. Ambos imoveis.",
+  "new_generated_images": 1
+}

@@ -1,5 +1,7 @@
 # Envio — Sentinela V02, 45 segundos
 
+**Histórico V02. Atual: V03 com nova arte pós-Mom no slot 3. Usar PROMPT_45S_V03.txt e CONFIGURACAO_45S_V03.md.**
+
 1. Abrir Kling/Higgsfield no modo **Reference**. Carregar tudo como referência, nessa ordem:
    - **image1.png:** Hizukiman, ficha original com capa.
    - **image2.png:** Sentinela aprovado.

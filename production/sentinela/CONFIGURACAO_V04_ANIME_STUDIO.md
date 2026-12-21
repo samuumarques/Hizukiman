@@ -1,5 +1,7 @@
 # Envio V04 — Anime Studio
 
+**Histórico de seleção V04. Para enviar com as novas fichas anime90, seguir CONFIGURACAO_V05_ANIME_STUDIO.md. A história do prompt não mudou.**
+
 1. Usar **Video → Anime Studio**.
 2. **Style / Genre / Color:** **1990s Retro Cel, Fight, Fear**, como na captura. **Tempo / Frame rate:** **Fast, 24fps**. **Language:** **Japanese**.
 3. Selecionar **16:9 · 480p · 45s**. Na captura fornecida, o botão Generate indica **45 créditos**. Conferir o custo/saldo real; o agente não fez envio.

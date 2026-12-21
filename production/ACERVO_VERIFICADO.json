@@ -121,6 +121,16 @@
       "status": "aprovado"
     },
     {
+      "arquivo": "assets/HIZUKIMAN_ficha_anime90_v1.png",
+      "dimensoes": [
+        1536,
+        1024
+      ],
+      "bytes": 2248068,
+      "sha256": "37aa2057ac0a4987bdb624b8c6e205e8d674311c391d4f7998dc1783eec0bd41",
+      "status": "proposta"
+    },
+    {
       "arquivo": "assets/HIZUKIMAN_mascara_dano_anime90_v1.png",
       "dimensoes": [
         1448,
@@ -179,6 +189,16 @@
       "bytes": 3055937,
       "sha256": "99a4328c7226bbdddf3e422d23ad84174588414b70e7f17c9b8cd8fcf93c6c74",
       "status": "aprovado"
+    },
+    {
+      "arquivo": "assets/SENTINELA_ficha_anime90_v1.png",
+      "dimensoes": [
+        1536,
+        1024
+      ],
+      "bytes": 2327163,
+      "sha256": "6a5bed58c0c8a6da3d79d0097dde90908cc110cbdb19ff12488bb2eb77a2f825",
+      "status": "proposta"
     },
     {
       "arquivo": "assets/historico/MOM_proposta_anterior_olho_ambar.png",

@@ -1,5 +1,7 @@
 # Sentinela V04 — retorno ao Anime Studio
 
+**Referências atuais V05:** usar `PROMPT_45S_V05_ANIME_STUDIO.txt` (texto idêntico a esta V04), `CONFIGURACAO_V05_ANIME_STUDIO.md` e `REFERENCIAS_V05_ANIME90.md`. As fichas 1/2 foram adaptadas ao mesmo traço da abertura; a direção narrativa abaixo permanece igual. Designs de origem aprovados, novas fichas ainda propostas.
+
 ## Pedido em vigor
 
 Samuel mudou a preferência visual e voltou ao **Anime Studio**. Forneceu o prompt de Mom que funcionou bem e a captura com **1990s Retro Cel, Fight, Fear / Fast, 24fps / Japanese / 16:9 / 480p / 45s**. O novo envio segue essa direção, substituindo a mistura Realistic Seinen/Berserk como acabamento principal. A identidade e a armadura do Sentinela continuam aprovadas; sua luta permanece inspirada nos movimentos de Bane.

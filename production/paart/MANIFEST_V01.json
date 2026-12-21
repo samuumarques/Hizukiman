@@ -1,7 +1,7 @@
 {
   "personagem": "Paart",
   "versao": "V01",
-  "estado": "proposta",
+  "estado": "aprovado",
   "arte": {
     "arquivo": "production/assets/PAART_ficha_anime90_v1.png",
     "bytes": 2104004,
@@ -31,5 +31,6 @@
   ],
   "inspecao": "PNG verificado e inspecionado visualmente; frente, costas, rosto e arma; 2 braços, 2 pernas; sobretudo/faixa; não é máscara removível.",
   "video_gerado": false,
-  "notas": "Design novo e original. Não implica aprovação individual. Pacote Sentinela V05 permanece intacto."
+  "notas": "Design V01 aprovado expressamente por Samuel. Bytes da arte inalterados. Pacote Sentinela V05 permanece intacto.",
+  "aprovacao_usuario": "perfeito, aprovado"
 }

@@ -1,6 +1,6 @@
 # O Falso Santuário
 
-**Etapa atual: [design de Paart V01](production/paart/DESIGN_V01.md).** Filho de Mom, espadachim e mestre de pesadelos; nova ficha de horror corporal no mesmo anime90. Arte proposta, original preservado e inventariado. Enredo de 45 s registrado em `production/paart/ENREDO_45S.md`; nenhum vídeo enviado. A luta do Sentinela e seu pacote abaixo permanecem preservados.
+**Etapa atual: [design de Paart V01](production/paart/DESIGN_V01.md).** Filho de Mom, espadachim e mestre de pesadelos; nova ficha de horror corporal no mesmo anime90. Design V01 aprovado expressamente por Samuel (“perfeito, aprovado”); original preservado e inventariado. Enredo de 45 s registrado em `production/paart/ENREDO_45S.md`; nenhum vídeo enviado. A luta do Sentinela e seu pacote abaixo permanecem preservados.
 
 **Entrega atual: [Sentinela V05 — referências com estilo unificado](production/sentinela/REFERENCIAS_V05_ANIME90.md).** Novas fichas de Hizukiman e do Sentinela no mesmo anime90 da abertura, preservando os designs aprovados. São propostas para avaliação; originais intactos. Quatro referências mantidas, trocando apenas 1/2. `PROMPT_45S_V05_ANIME_STUDIO.txt` é idêntico à V04: mesma luta e falas. Instruções em `CONFIGURACAO_V05_ANIME_STUDIO.md`, dentro de `production/sentinela/`. Reconstruir `Sentinela_AnimeStudio_45s.zip` com `python tools/build_sentinel_fight45.py`. Nenhuma geração de vídeo enviada pelo agente.
 

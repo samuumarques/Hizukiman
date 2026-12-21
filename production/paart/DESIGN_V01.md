@@ -1,6 +1,6 @@
 # Paart — ficha visual V01
 
-Estado: proposta de design criada a pedido de Samuel; aguardando avaliação individual da arte. O enredo é solicitado pelo usuário; detalhes visuais abaixo são propostas de execução. Nenhum vídeo foi gerado ou enviado à plataforma.
+Estado: design V01 aprovado expressamente por Samuel: “perfeito, aprovado”. A arte original permanece inalterada. O enredo é solicitado pelo usuário; coreografia, tempos e falas finais de vídeo ainda não estão fechados. Nenhum vídeo foi gerado ou enviado à plataforma.
 
 ## Pedido e direção
 

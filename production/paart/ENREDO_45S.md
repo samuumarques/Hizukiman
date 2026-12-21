@@ -1,6 +1,6 @@
 # Paart — continuação após o Sentinela
 
-Requisitos narrativos fornecidos por Samuel. Esta etapa entrega o design; a distribuição temporal, falas japonesas finais e prompt para colar ainda não estão fechados. Não interpretar este documento como autorização de geração de vídeo ou gasto.
+Requisitos narrativos fornecidos por Samuel. Design V01 aprovado. Samuel autorizou montar o prompt; a proposta temporal está em `PROMPT_45S_V01_ANIME_STUDIO.txt`, com configuração e falas documentadas separadamente. Não interpretar este documento como autorização de geração de vídeo ou gasto.
 
 ## História solicitada
 
@@ -27,4 +27,4 @@ Requisitos narrativos fornecidos por Samuel. Esta etapa entrega o design; a dist
 
 ## Próxima etapa
 
-A ficha `DESIGN_V01.md` e seu PNG são propostas para avaliação. Preparar o prompt temporal de Paart a partir desta continuidade e do design escolhido; não reaproveitar automaticamente a ordem das quatro imagens do Sentinela.
+A ficha `DESIGN_V01.md` e seu PNG foram aprovados expressamente. Prompt proposto de 45 s preparado a pedido de Samuel; ordem própria de quatro referências em `CONFIGURACAO_45S_V01.md`, traduções em `FALAS_V01.md`. Não houve geração de vídeo.

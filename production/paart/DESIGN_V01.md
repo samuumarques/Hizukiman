@@ -1,6 +1,6 @@
 # Paart — ficha visual V01
 
-Estado: design V01 aprovado expressamente por Samuel: “perfeito, aprovado”. A arte original permanece inalterada. O enredo é solicitado pelo usuário; coreografia, tempos e falas finais de vídeo ainda não estão fechados. Nenhum vídeo foi gerado ou enviado à plataforma.
+Estado: design V01 aprovado expressamente por Samuel: “perfeito, aprovado”. A arte original permanece inalterada. O enredo é solicitado pelo usuário; coreografia, tempos e falas estão propostos no pacote V01 de 45 s, preparado depois da aprovação do design. Nenhum vídeo foi gerado ou enviado à plataforma.
 
 ## Pedido e direção
 
@@ -24,4 +24,4 @@ Original gerado: `/workspace/generated_images/exec-91434b92-efa3-48ef-bf4c-19ef2
 
 Entradas da geração, nessa ordem: `../assets/HIZUKIMAN_ficha_anime90_v1.png` para o tratamento gráfico; `../assets/MOM_duas_formas_aprovadas.png` para parentesco ritualístico. Nenhuma das duas foi modificada. Paart tem design próprio; Noroi é referência de atmosfera, não uma cópia de criatura específica.
 
-Não substituir referências do pacote da luta contra o Sentinela por esta imagem. A futura luta de Paart terá seleção e prompt próprios. O final real renderizado da luta com o Sentinela ainda não foi recebido nesta etapa; não afirmar ter analisado esse vídeo.
+Não substituir referências do pacote da luta contra o Sentinela por esta imagem. A luta de Paart tem seleção e prompt próprios em `CONFIGURACAO_45S_V01.md`. O final real renderizado da luta com o Sentinela ainda não foi recebido nesta etapa; não afirmar ter analisado esse vídeo.

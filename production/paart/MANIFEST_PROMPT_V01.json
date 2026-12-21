@@ -1,0 +1,116 @@
+{
+  "scene": "Paart, aftermath of Sentinel / nightmare reveal",
+  "version": "V01",
+  "status": "prompt_proposto_design_paart_aprovado",
+  "duration_seconds": 45,
+  "tempo": "Fast",
+  "fps": 24,
+  "language": "Japanese",
+  "resolution": "480p",
+  "aspect_ratio": "16:9",
+  "style": [
+    "1990s Retro Cel",
+    "Fight",
+    "Fear"
+  ],
+  "upload_mode": "As Reference",
+  "start_frame": null,
+  "end_frame": null,
+  "prompt_file": "PROMPT_45S_V01_ANIME_STUDIO.txt",
+  "characters": 4415,
+  "utf8_bytes": 4547,
+  "prompt_sha256": "422c050d2a282b33eb407818913427857e6a37357a19324b81a3673948cba6d9",
+  "timing_blocks": [
+    [
+      0,
+      4
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      13,
+      18
+    ],
+    [
+      18,
+      21
+    ],
+    [
+      21,
+      25
+    ],
+    [
+      25,
+      32
+    ],
+    [
+      32,
+      35
+    ],
+    [
+      35,
+      37
+    ],
+    [
+      37,
+      45
+    ]
+  ],
+  "spoken_cues_japanese": [
+    "千鳥！",
+    "このまま殺しても、つまらん。",
+    "第七・驚門、開！",
+    "殺す価値もない。生き延びたら来い。面白いものを用意して待っている。"
+  ],
+  "images": [
+    {
+      "slot": "@image1",
+      "file": "image1.png",
+      "source": "assets/HIZUKIMAN_ficha_anime90_v1.png",
+      "sha256": "37aa2057ac0a4987bdb624b8c6e205e8d674311c391d4f7998dc1783eec0bd41",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source_status": "proposta"
+    },
+    {
+      "slot": "@image2",
+      "file": "image2.png",
+      "source": "assets/PAART_ficha_anime90_v1.png",
+      "sha256": "03a5b2d5fe75acd8332da118bed7d5363f435f1ab8355a13b28bc5b7be6b293e",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source_status": "aprovado"
+    },
+    {
+      "slot": "@image3",
+      "file": "image3.png",
+      "source": "assets/HIZUKIMAN_mascara_dano_anime90_v1.png",
+      "sha256": "b8a4ffc17253eab2d86b9896333f3bfa1fdfb623c10db6f7c2b70afa248f1180",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "source_status": "proposta"
+    },
+    {
+      "slot": "@image4",
+      "file": "image4.png",
+      "source": "assets/POS_MOM_anime90_v2.png",
+      "sha256": "6d796253e12e77040a35510566d8fed1b0163ba32b6c9aa9ddce330c4728961f",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source_status": "proposta"
+    }
+  ],
+  "new_images_generated_this_revision": 0,
+  "video_submitted": false,
+  "continuity_note": "No new Sentinel render received. Nightmare mutilations are not physical injuries. Prior mask damage persists."
+}

@@ -1,5 +1,7 @@
 # O Falso Santuário
 
+**Etapa atual: [design de Paart V01](production/paart/DESIGN_V01.md).** Filho de Mom, espadachim e mestre de pesadelos; nova ficha de horror corporal no mesmo anime90. Arte proposta, original preservado e inventariado. Enredo de 45 s registrado em `production/paart/ENREDO_45S.md`; nenhum vídeo enviado. A luta do Sentinela e seu pacote abaixo permanecem preservados.
+
 **Entrega atual: [Sentinela V05 — referências com estilo unificado](production/sentinela/REFERENCIAS_V05_ANIME90.md).** Novas fichas de Hizukiman e do Sentinela no mesmo anime90 da abertura, preservando os designs aprovados. São propostas para avaliação; originais intactos. Quatro referências mantidas, trocando apenas 1/2. `PROMPT_45S_V05_ANIME_STUDIO.txt` é idêntico à V04: mesma luta e falas. Instruções em `CONFIGURACAO_V05_ANIME_STUDIO.md`, dentro de `production/sentinela/`. Reconstruir `Sentinela_AnimeStudio_45s.zip` com `python tools/build_sentinel_fight45.py`. Nenhuma geração de vídeo enviada pelo agente.
 
 **Direção do capítulo dos guardiões: `production/CORRECAO_V05.md`.** O pacote V04 é histórico e precisa de revisão antes de nova tentativa. A direção atual exige os sete guardiões mortos antes da subida a Mom, com espada e Raikiri, além dos anúncios “Katon: Goukakyuu no Jutsu!” e “Raikiri!”. **As dez imagens permanecem as mesmas.** O prompt V05 mantém o desenho 2D com estética de anime dos anos 90, traço e acabamento modernos, melhorando atuação, movimento e câmera.

@@ -161,6 +161,16 @@
       "status": "aprovado"
     },
     {
+      "arquivo": "assets/PAART_ficha_anime90_v1.png",
+      "dimensoes": [
+        1536,
+        1024
+      ],
+      "bytes": 2104004,
+      "sha256": "03a5b2d5fe75acd8332da118bed7d5363f435f1ab8355a13b28bc5b7be6b293e",
+      "status": "proposta"
+    },
+    {
       "arquivo": "assets/POS_MOM_anime90_v2.png",
       "dimensoes": [
         1672,

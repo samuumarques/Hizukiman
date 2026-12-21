@@ -1,0 +1,35 @@
+{
+  "personagem": "Paart",
+  "versao": "V01",
+  "estado": "proposta",
+  "arte": {
+    "arquivo": "production/assets/PAART_ficha_anime90_v1.png",
+    "bytes": 2104004,
+    "sha256": "03a5b2d5fe75acd8332da118bed7d5363f435f1ab8355a13b28bc5b7be6b293e"
+  },
+  "dimensoes": [
+    1536,
+    1024
+  ],
+  "original_gerado": "/workspace/generated_images/exec-91434b92-efa3-48ef-bf4c-19ef214aa7c6.png",
+  "prompt": {
+    "arquivo": "production/generation_sources/PAART_FICHA_ANIME90_V01_PROMPT.txt",
+    "bytes": 4192,
+    "sha256": "1c060057a268fa3c67fc73bbeb4867ba9314a2b74ab756e00a1ab4472bc36ece"
+  },
+  "entradas": [
+    {
+      "arquivo": "production/assets/HIZUKIMAN_ficha_anime90_v1.png",
+      "bytes": 2248068,
+      "sha256": "37aa2057ac0a4987bdb624b8c6e205e8d674311c391d4f7998dc1783eec0bd41"
+    },
+    {
+      "arquivo": "production/assets/MOM_duas_formas_aprovadas.png",
+      "bytes": 2337614,
+      "sha256": "4ab97d957750be013d88e34ee4fe9698d01235fac412437bb4cc629ed59ec497"
+    }
+  ],
+  "inspecao": "PNG verificado e inspecionado visualmente; frente, costas, rosto e arma; 2 braços, 2 pernas; sobretudo/faixa; não é máscara removível.",
+  "video_gerado": false,
+  "notas": "Design novo e original. Não implica aprovação individual. Pacote Sentinela V05 permanece intacto."
+}

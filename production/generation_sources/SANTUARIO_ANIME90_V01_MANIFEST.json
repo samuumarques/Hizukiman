@@ -1,0 +1,38 @@
+{
+  "arte": {
+    "arquivo": "production/assets/SANTUARIO_anime90_v1.png",
+    "bytes": 2642345,
+    "sha256": "ea93d856c1c6114310056c57611831e5d26369b55cc3a71f1913e5606cddcfbe"
+  },
+  "dimensoes": [
+    1672,
+    941
+  ],
+  "status": "proposta",
+  "original_gerado": "/workspace/generated_images/exec-11f5557a-3cf9-4d84-8e63-7aafd2b8c335.png",
+  "prompt": {
+    "arquivo": "production/generation_sources/SANTUARIO_ANIME90_V01_PROMPT.txt",
+    "bytes": 3814,
+    "sha256": "d95099e68322d26da960241947961f46b7fcd750ee0282a6d6826b0753a40067"
+  },
+  "entradas": [
+    {
+      "arquivo": "production/assets/ENV_02_altar_proposta.png",
+      "bytes": 2785092,
+      "sha256": "c2b517ca7d35c4a36ed1835bc5341f2b355dcdcceeec46f5e587579a3781c593"
+    },
+    {
+      "arquivo": "production/assets/POS_MOM_anime90_v2.png",
+      "bytes": 2559367,
+      "sha256": "6d796253e12e77040a35510566d8fed1b0163ba32b6c9aa9ddce330c4728961f"
+    },
+    {
+      "arquivo": "production/assets/PAART_ficha_anime90_v1.png",
+      "bytes": 2104004,
+      "sha256": "03a5b2d5fe75acd8332da118bed7d5363f435f1ab8355a13b28bc5b7be6b293e"
+    }
+  ],
+  "inspecao": "PNG íntegro; vazio, sem personagens; pavilhão/altar/cedro/escada; desenho anime90 e patamar livre; inspecionado visualmente.",
+  "pedido_usuario": "o santuario, é melhor criarmos com o novo estilo que temos agora",
+  "uso": "Paart V02, image4; não altera os outros slots."
+}

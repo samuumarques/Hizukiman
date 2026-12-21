@@ -11,12 +11,12 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 PROD = ROOT / 'production'
 SCENE = PROD / 'paart'
-PROMPT = SCENE / 'PROMPT_45S_V01_ANIME_STUDIO.txt'
+PROMPT = SCENE / 'PROMPT_45S_V02_ANIME_STUDIO.txt'
 SOURCES = [
     'HIZUKIMAN_ficha_anime90_v1.png',
     'PAART_ficha_anime90_v1.png',
     'HIZUKIMAN_mascara_dano_anime90_v1.png',
-    'POS_MOM_anime90_v2.png',
+    'SANTUARIO_anime90_v1.png',
 ]
 LINES = [
     '千鳥！',
@@ -28,6 +28,10 @@ LINES = [
 
 def main():
     text = PROMPT.read_text()
+    previous = (SCENE / 'PROMPT_45S_V01_ANIME_STUDIO.txt').read_text()
+    assert text == previous.replace(
+        '@image4 shrine/palette/rain ONLY, not standing pose or intact mask.',
+        '@image4 EMPTY real shrine: landing, pavilion, rain and cel finish.')
     assert len(text) < 4500 and len(text.encode()) < 4800
     assert set(re.findall(r'@image\d+', text)) == {'@image1', '@image2', '@image3', '@image4'}
     blocks = [tuple(map(int, x)) for x in re.findall(r'(?m)^(\d+)-(\d+)s:', text)]
@@ -50,7 +54,7 @@ def main():
                        'dimensions': entry['dimensoes'], 'source_status': entry['status']})
     assert images[1]['source_status'] == 'aprovado'
     manifest = {
-        'scene': 'Paart, aftermath of Sentinel / nightmare reveal', 'version': 'V01',
+        'scene': 'Paart, aftermath of Sentinel / nightmare reveal', 'version': 'V02',
         'status': 'prompt_proposto_design_paart_aprovado',
         'duration_seconds': 45, 'tempo': 'Fast', 'fps': 24, 'language': 'Japanese',
         'resolution': '480p', 'aspect_ratio': '16:9',
@@ -59,13 +63,16 @@ def main():
         'prompt_file': PROMPT.name, 'characters': len(text), 'utf8_bytes': len(text.encode()),
         'prompt_sha256': hashlib.sha256(PROMPT.read_bytes()).hexdigest(),
         'timing_blocks': blocks, 'spoken_cues_japanese': LINES, 'images': images,
-        'new_images_generated_this_revision': 0, 'video_submitted': False,
+        'new_images_generated_this_revision': 1, 'video_submitted': False,
+        'change_from_v01': 'Only image4 and its reference description changed; story, timing and Japanese dialogue are identical.',
+        'image4_generation': json.loads((PROD / 'generation_sources' / 'SANTUARIO_ANIME90_V01_MANIFEST.json').read_text()),
         'continuity_note': 'No new Sentinel render received. Nightmare mutilations are not physical injuries. Prior mask damage persists.',
     }
-    manifest_path = SCENE / 'MANIFEST_PROMPT_V01.json'
+    manifest_path = SCENE / 'MANIFEST_PROMPT_V02.json'
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
     files = {e['file']: PROD / e['source'] for e in images}
-    for p in [PROMPT, SCENE / 'CONFIGURACAO_45S_V01.md', SCENE / 'FALAS_V01.md', manifest_path]:
+    for p in [PROMPT, SCENE / 'CONFIGURACAO_45S_V02.md', SCENE / 'FALAS_V01.md',
+              SCENE / 'SANTUARIO_ANIME90_V01.md', manifest_path]:
         files[p.name] = p
     out = ROOT / 'Paart_AnimeStudio_45s.zip'
     prefix = 'paart_animestudio_45s/'

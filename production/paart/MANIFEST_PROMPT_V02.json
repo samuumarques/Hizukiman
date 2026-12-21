@@ -1,0 +1,155 @@
+{
+  "scene": "Paart, aftermath of Sentinel / nightmare reveal",
+  "version": "V02",
+  "status": "prompt_proposto_design_paart_aprovado",
+  "duration_seconds": 45,
+  "tempo": "Fast",
+  "fps": 24,
+  "language": "Japanese",
+  "resolution": "480p",
+  "aspect_ratio": "16:9",
+  "style": [
+    "1990s Retro Cel",
+    "Fight",
+    "Fear"
+  ],
+  "upload_mode": "As Reference",
+  "start_frame": null,
+  "end_frame": null,
+  "prompt_file": "PROMPT_45S_V02_ANIME_STUDIO.txt",
+  "characters": 4414,
+  "utf8_bytes": 4546,
+  "prompt_sha256": "bc30b318a1836449f9a671e08f775e1a5c08d28fca8f9e9fb7b3327840134d2a",
+  "timing_blocks": [
+    [
+      0,
+      4
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      13,
+      18
+    ],
+    [
+      18,
+      21
+    ],
+    [
+      21,
+      25
+    ],
+    [
+      25,
+      32
+    ],
+    [
+      32,
+      35
+    ],
+    [
+      35,
+      37
+    ],
+    [
+      37,
+      45
+    ]
+  ],
+  "spoken_cues_japanese": [
+    "千鳥！",
+    "このまま殺しても、つまらん。",
+    "第七・驚門、開！",
+    "殺す価値もない。生き延びたら来い。面白いものを用意して待っている。"
+  ],
+  "images": [
+    {
+      "slot": "@image1",
+      "file": "image1.png",
+      "source": "assets/HIZUKIMAN_ficha_anime90_v1.png",
+      "sha256": "37aa2057ac0a4987bdb624b8c6e205e8d674311c391d4f7998dc1783eec0bd41",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source_status": "proposta"
+    },
+    {
+      "slot": "@image2",
+      "file": "image2.png",
+      "source": "assets/PAART_ficha_anime90_v1.png",
+      "sha256": "03a5b2d5fe75acd8332da118bed7d5363f435f1ab8355a13b28bc5b7be6b293e",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source_status": "aprovado"
+    },
+    {
+      "slot": "@image3",
+      "file": "image3.png",
+      "source": "assets/HIZUKIMAN_mascara_dano_anime90_v1.png",
+      "sha256": "b8a4ffc17253eab2d86b9896333f3bfa1fdfb623c10db6f7c2b70afa248f1180",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "source_status": "proposta"
+    },
+    {
+      "slot": "@image4",
+      "file": "image4.png",
+      "source": "assets/SANTUARIO_anime90_v1.png",
+      "sha256": "ea93d856c1c6114310056c57611831e5d26369b55cc3a71f1913e5606cddcfbe",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source_status": "proposta"
+    }
+  ],
+  "new_images_generated_this_revision": 1,
+  "video_submitted": false,
+  "change_from_v01": "Only image4 and its reference description changed; story, timing and Japanese dialogue are identical.",
+  "image4_generation": {
+    "arte": {
+      "arquivo": "production/assets/SANTUARIO_anime90_v1.png",
+      "bytes": 2642345,
+      "sha256": "ea93d856c1c6114310056c57611831e5d26369b55cc3a71f1913e5606cddcfbe"
+    },
+    "dimensoes": [
+      1672,
+      941
+    ],
+    "status": "proposta",
+    "original_gerado": "/workspace/generated_images/exec-11f5557a-3cf9-4d84-8e63-7aafd2b8c335.png",
+    "prompt": {
+      "arquivo": "production/generation_sources/SANTUARIO_ANIME90_V01_PROMPT.txt",
+      "bytes": 3814,
+      "sha256": "d95099e68322d26da960241947961f46b7fcd750ee0282a6d6826b0753a40067"
+    },
+    "entradas": [
+      {
+        "arquivo": "production/assets/ENV_02_altar_proposta.png",
+        "bytes": 2785092,
+        "sha256": "c2b517ca7d35c4a36ed1835bc5341f2b355dcdcceeec46f5e587579a3781c593"
+      },
+      {
+        "arquivo": "production/assets/POS_MOM_anime90_v2.png",
+        "bytes": 2559367,
+        "sha256": "6d796253e12e77040a35510566d8fed1b0163ba32b6c9aa9ddce330c4728961f"
+      },
+      {
+        "arquivo": "production/assets/PAART_ficha_anime90_v1.png",
+        "bytes": 2104004,
+        "sha256": "03a5b2d5fe75acd8332da118bed7d5363f435f1ab8355a13b28bc5b7be6b293e"
+      }
+    ],
+    "inspecao": "PNG íntegro; vazio, sem personagens; pavilhão/altar/cedro/escada; desenho anime90 e patamar livre; inspecionado visualmente.",
+    "pedido_usuario": "o santuario, é melhor criarmos com o novo estilo que temos agora",
+    "uso": "Paart V02, image4; não altera os outros slots."
+  },
+  "continuity_note": "No new Sentinel render received. Nightmare mutilations are not physical injuries. Prior mask damage persists."
+}

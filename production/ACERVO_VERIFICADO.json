@@ -191,6 +191,16 @@
       "status": "proposta"
     },
     {
+      "arquivo": "assets/SANTUARIO_anime90_v1.png",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "bytes": 2642345,
+      "sha256": "ea93d856c1c6114310056c57611831e5d26369b55cc3a71f1913e5606cddcfbe",
+      "status": "proposta"
+    },
+    {
       "arquivo": "assets/SENTINELA_design_v1.png",
       "dimensoes": [
         1536,

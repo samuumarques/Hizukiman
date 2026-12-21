@@ -24,4 +24,4 @@ Original gerado: `/workspace/generated_images/exec-91434b92-efa3-48ef-bf4c-19ef2
 
 Entradas da geração, nessa ordem: `../assets/HIZUKIMAN_ficha_anime90_v1.png` para o tratamento gráfico; `../assets/MOM_duas_formas_aprovadas.png` para parentesco ritualístico. Nenhuma das duas foi modificada. Paart tem design próprio; Noroi é referência de atmosfera, não uma cópia de criatura específica.
 
-Não substituir referências do pacote da luta contra o Sentinela por esta imagem. A luta de Paart tem seleção e prompt próprios em `CONFIGURACAO_45S_V01.md`. O final real renderizado da luta com o Sentinela ainda não foi recebido nesta etapa; não afirmar ter analisado esse vídeo.
+Não substituir referências do pacote da luta contra o Sentinela por esta imagem. A luta de Paart tem seleção e prompt próprios em `CONFIGURACAO_45S_V02.md`. O final real renderizado da luta com o Sentinela ainda não foi recebido nesta etapa; não afirmar ter analisado esse vídeo.

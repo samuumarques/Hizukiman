@@ -1,6 +1,6 @@
-# Continuação de Mom — dez segundos em plano-sequência
+# Continuação de Mom — dez segundos, montagem Fast
 
-**Atual: V06_COMBATE.** Samuel relatou que a tentativa não deu certo e pediu uma nova imagem, com luta antes de abrir a guarda de Mom, carregar raio na espada e decapitar. Usar `MOM_FINAL_10S_PROMPT_V06_COMBATE.txt` e `MOM_FINAL_CONFIGURACAO.md`. Imagem proposta `assets/MOM_FINAL_06_confronto_inicio_v1.png`: ambos vivos, espada presa nos fios, cenário e identidades preservados. Início mais próximo que o plano geral anterior; não afirmar emenda exata. Os registros V05 abaixo são histórico. Nenhuma nova geração de vídeo foi executada.
+**Atual: V07_FAST_REFERENCES.** Samuel rejeitou o teste por ficar em um plano e escolheu três referências. O plano-sequência foi substituído por montagem: Fast e sete planos com cortes, mantendo a cronologia e as identidades. Usar `MOM_FINAL_10S_PROMPT_V07_FAST_REFERENCES.txt` e `MOM_FINAL_CONFIGURACAO.md`. Entradas: batalha, guerreiro com capa, Mom revelada, todas As Reference; Start/End Frame vazios. Manter luta antes da abertura, Ki, raio na espada, duas falas, corte perto do fim e breve desintegração. Recebido arquivado em `renders/mom_final_tentativa_01/`, não aprovado. O restante deste documento registra as etapas anteriores; a orientação V07 prevalece.
 
 ## Decisões do usuário
 

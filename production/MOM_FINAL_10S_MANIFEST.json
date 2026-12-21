@@ -6,7 +6,7 @@
     "timestamp_seconds": 43.416666666666664,
     "file": "renders/mom_01/ultimo_frame.png"
   },
-  "generated_start_frame": {
+  "generated_scene_reference": {
     "file": "assets/MOM_FINAL_06_confronto_inicio_v1.png",
     "status": "proposta",
     "original": "/workspace/generated_images/exec-f47fea1d-0f20-41fb-9fae-b78ec6458407.png",
@@ -17,56 +17,89 @@
       "slot": 1,
       "file": "image1.png",
       "source": "assets/MOM_FINAL_06_confronto_inicio_v1.png",
-      "role": "START FRAME proposto: confronto fisico ja em curso, ambos vivos",
+      "role": "REFERENCIA 1: cena, luz, geografia e defesa inicial; recompor por plano",
       "sha256": "97ceb35d75b6b3a459c60ade9d41dfb0059f0fffa8c3c0a138dba5449d748515"
+    },
+    {
+      "slot": 2,
+      "file": "image2.png",
+      "source": "assets/CHAR_02_capa_aprovada.png",
+      "role": "REFERENCIA 2: identidade e equipamento do guerreiro",
+      "sha256": "abf1a0c5ead3fa5b69e4f0f8219bb30ea6a5c5ff946e6d25ffea417f5152b0f8"
+    },
+    {
+      "slot": 3,
+      "file": "image3.png",
+      "source": "assets/MOM_duas_formas_aprovadas.png",
+      "role": "REFERENCIA 3: apenas Mom revelada a direita, seis bracos",
+      "sha256": "4ab97d957750be013d88e34ee4fe9698d01235fac412437bb4cc629ed59ec497"
     }
   ],
   "upload_roles": [
     {
       "file": "image1.png",
-      "ui_option": "As Start Frame"
+      "ui_option": "As Reference"
+    },
+    {
+      "file": "image2.png",
+      "ui_option": "As Reference"
+    },
+    {
+      "file": "image3.png",
+      "ui_option": "As Reference"
     }
   ],
-  "additional_references": "Nao usar: incompativeis com Start Frame na interface mostrada.",
-  "input_choice": "Nova imagem solicitada apos usuario relatar que a tentativa anterior nao deu certo.",
+  "reference_tokens": {
+    "@image1": "image1.png",
+    "@image2": "image2.png",
+    "@image3": "image3.png"
+  },
+  "start_frame": "Vazio; imagem de batalha e referencia de cena sem fixar camera.",
+  "reference_token_check": "Conferir rotulos da interface e ajustar o prompt se necessario.",
+  "latest_received_attempt": "renders/mom_final_tentativa_01/original.mp4",
+  "input_choice": "Usuario escolheu tres referencias e rejeitou plano unico; Fast com montagem de sete planos.",
   "end_frame": "Deixar vazio: nao ha arte de estado final prescrita.",
   "prompt": {
-    "file": "MOM_FINAL_10S_PROMPT_V06_COMBATE.txt",
-    "characters": 4488,
-    "utf8_bytes": 4532,
-    "sha256": "5848e9ae34d3a0c8f5acd975386c6115d0d2ac11644cd7b7785b4f828904808c"
+    "file": "MOM_FINAL_10S_PROMPT_V07_FAST_REFERENCES.txt",
+    "characters": 4451,
+    "utf8_bytes": 4495,
+    "sha256": "fa5a2bbb3c6602273b844965f070dce0ca61f111a0e076037c50a768f6a4894e"
   },
   "proposed_settings": {
     "duration_seconds": 10,
     "resolution": "480p",
-    "tempo": "One take",
+    "tempo": "Fast",
     "frame_rate": 24,
     "language": "Japanese",
     "aspect_ratio": "16:9",
     "unlimited": "Off (captura)",
     "style_visible_label": "1980s Retro Sci... (truncado na captura)"
   },
-  "budget": "10 creditos informados pelo usuario; custo atual precisa ser conferido antes de enviar",
-  "continuity": "Novo enquadramento mais proximo com confronto iniciado; plano-sequencia nos dez segundos novos. Nao e o ultimo quadro exato do filme anterior.",
+  "budget": "Captura anterior: 10 creditos; saldo atual apos tentativa e custo novo nao conferidos.",
+  "continuity": "Sete planos com cortes; continuidade de acao entre planos, sem exigencia de plano-sequencia ou emenda exata.",
   "blocks": [
     {
       "start": 0,
-      "end": 2.2
+      "end": 1.7
     },
     {
-      "start": 2.2,
+      "start": 1.7,
+      "end": 3.5
+    },
+    {
+      "start": 3.5,
       "end": 4.5
     },
     {
       "start": 4.5,
-      "end": 5.2
+      "end": 5.1
     },
     {
-      "start": 5.2,
-      "end": 7.8
+      "start": 5.1,
+      "end": 7.6
     },
     {
-      "start": 7.8,
+      "start": 7.6,
       "end": 9
     },
     {
@@ -79,7 +112,7 @@
       "speaker": "Mom",
       "text": "なにっ!?",
       "time_seconds": [
-        4.7,
+        4.5,
         5.1
       ]
     },
@@ -87,10 +120,10 @@
       "speaker": "protagonista",
       "text": "幻術はもう効かない。見つけた。",
       "time_seconds": [
-        5.2,
-        7.8
+        5.1,
+        7.6
       ]
     }
   ],
-  "new_generated_art": 1
+  "new_generated_art": 0
 }

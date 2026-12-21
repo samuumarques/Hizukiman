@@ -46,6 +46,8 @@ Direção atual em `production/LUTA_MOM.md`. Seleção de seis imagens existente
 
 ## Continuação de Mom — dez segundos
 
-Direção atual V06: nova imagem proposta `production/assets/MOM_FINAL_06_confronto_inicio_v1.png`, com os dois já em confronto. Prompt `production/MOM_FINAL_10S_PROMPT_V06_COMBATE.txt`: luta difícil, abertura na defesa, raio concentrado na espada e decapitação apenas perto do fim. Ler `production/MOM_FINAL_CONFIGURACAO.md`; One take, 24fps, Japanese, 480p, 10s, custo mostrado dez créditos. A imagem aproxima a cena e não é o último quadro exato do filme anterior. Nenhum vídeo foi submetido pelo agente.
+Direção atual **V07_FAST_REFERENCES**: Samuel rejeitou a tentativa por ficar em um plano e escolheu três referências. Usar `production/MOM_FINAL_10S_PROMPT_V07_FAST_REFERENCES.txt` com a batalha, o guerreiro com capa e Mom revelada, todas em As Reference, Start/End Frame vazios. **Fast**, 24fps quando disponível, Japanese, 480p e 10s; sete planos propostos com cortes e continuidade física. Ler `production/MOM_FINAL_CONFIGURACAO.md`. A exigência anterior de plano-sequência está superada.
 
-Original aceito em `production/renders/mom_01/original.mp4`, último quadro preservado e versões anteriores intactas. Reconstruir o ZIP de entrega com `python tools/build_mom_final10.py`; o pacote atual contém a nova imagem como Start Frame, prompt atual e instruções. Imagem nova aguarda avaliação de Samuel.
+O vídeo recebido está em `production/renders/mom_final_tentativa_01/`, com original, metadados, SHA-256, amostras e análise. Recebido: 9,75 s, 848×480, 24fps. Não aprovado pelo usuário. As versões anteriores e todas as artes continuam preservadas. Nenhuma nova geração foi submetida pelo agente; saldo atual não conferido.
+
+Reconstruir `Mom_Final_10s.zip` com `python tools/build_mom_final10.py`. O pacote atual contém as três imagens originais verificadas, prompt V07 e instruções.

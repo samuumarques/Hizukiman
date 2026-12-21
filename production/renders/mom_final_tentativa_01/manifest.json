@@ -1,0 +1,10 @@
+{
+  "source_upload": "sediment://file_00000000b534820e970ee950b1b5182e",
+  "original_name": "hf_20261221_142654_a_d0890ad7-90fd-41bd-b514-7b70aed5e061.mp4",
+  "file": "original.mp4",
+  "bytes": 6307380,
+  "sha256": "3de859da6a667ff85e501160371756bb03d27040c924c5add68d9758e67a5369",
+  "user_feedback": "Ficou em apenas um plano; nao e o que queremos. Usar as tres referencias.",
+  "status": "em_revisao_nao_aprovado",
+  "analysis_scope": "Feedback do usuario; amostras visuais; sem validacao auditiva nesta etapa."
+}

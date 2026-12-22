@@ -1,5 +1,7 @@
 # O Falso Santuário
 
+**Etapa atual: [Despertar de Hizukiman — 10 s](production/paart/despertar_10s/PROMPT_10S_V01.txt).** Samuel relatou 10 créditos e pediu continuação: cabeça e ambos os braços presentes desde o primeiro quadro, máscara ainda danificada, promessa de vingança em japonês, tentativa frustrada de levantar e voz familiar oferecendo ajuda; somente silhueta, identidade em aberto. Pacote `Hizukiman_Despertar_10s.zip`, três referências próprias (Hizukiman, dano, santuário), todas As Reference. Configuração e falas em `production/paart/despertar_10s/CONFIGURACAO_V01.md`; build `python tools/build_hizukiman_wakeup10.py`. Nenhuma nova arte, submissão ou edição do filme anterior.
+
 Resultado de Paart recebido: [análise visual](production/renders/resultado_20261222_000003/ANALISE.md). Original preservado, em revisão; não presumir aprovação ou falas validadas.
 
 **Etapa atual: [Paart — prompt V02 de 45 s](production/paart/PROMPT_45S_V02_ANIME_STUDIO.txt).** Design de Paart V01 aprovado. Santuário vazio recriado no anime90 atual, substituindo apenas a quarta referência. Nova arte é proposta; história, tempos, falas e slots1–3 iguais à V01. Instruções em [CONFIGURACAO_45S_V02.md](production/paart/CONFIGURACAO_45S_V02.md). Reconstruir `Paart_AnimeStudio_45s.zip` com `python tools/build_paart_fight45.py`. Arte e versões anteriores preservadas; nenhum vídeo enviado ou crédito gasto pelo agente.

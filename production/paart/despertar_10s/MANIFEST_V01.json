@@ -1,0 +1,87 @@
+{
+  "scene": "Hizukiman wakes from genjutsu; familiar voice cliffhanger",
+  "version": "V01",
+  "status": "proposta_preparada_a_pedido_usuario",
+  "duration_seconds": 10,
+  "style": [
+    "1990s Retro Cel",
+    "Fight",
+    "Fear"
+  ],
+  "tempo": "Fast",
+  "fps": 24,
+  "language": "Japanese",
+  "resolution": "480p",
+  "aspect_ratio": "16:9",
+  "variations": 1,
+  "upload_mode": "As Reference",
+  "start_frame": null,
+  "end_frame": null,
+  "prompt_file": "PROMPT_10S_V01.txt",
+  "characters": 3123,
+  "utf8_bytes": 3189,
+  "prompt_sha256": "7b49eeb39ede95c0b871edd820c3e3d96a374c2cdb456e629927a85a06cb52d8",
+  "spoken_cues_japanese": [
+    "全部幻術か……くそ、絶対に殺してやる。",
+    "手を貸そうか、兄弟？"
+  ],
+  "timing_blocks": [
+    [
+      0,
+      2
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      6,
+      7.5
+    ],
+    [
+      7.5,
+      10
+    ]
+  ],
+  "images": [
+    {
+      "slot": "@image1",
+      "file": "image1.png",
+      "source": "assets/HIZUKIMAN_ficha_anime90_v1.png",
+      "sha256": "37aa2057ac0a4987bdb624b8c6e205e8d674311c391d4f7998dc1783eec0bd41",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "source_status": "proposta"
+    },
+    {
+      "slot": "@image2",
+      "file": "image2.png",
+      "source": "assets/HIZUKIMAN_mascara_dano_anime90_v1.png",
+      "sha256": "b8a4ffc17253eab2d86b9896333f3bfa1fdfb623c10db6f7c2b70afa248f1180",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "source_status": "proposta"
+    },
+    {
+      "slot": "@image3",
+      "file": "image3.png",
+      "source": "assets/SANTUARIO_anime90_v1.png",
+      "sha256": "ea93d856c1c6114310056c57611831e5d26369b55cc3a71f1913e5606cddcfbe",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source_status": "proposta"
+    }
+  ],
+  "credits_reported_by_user": 10,
+  "balance_or_price_verified": false,
+  "new_images_generated_this_revision": 0,
+  "video_submitted": false,
+  "existing_film_edited": false,
+  "continuity": "Head and both arms attached from first shot; prior injuries and mask damage persist. No regeneration. Helper identity unknown."
+}

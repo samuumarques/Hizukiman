@@ -1,5 +1,7 @@
 # O Falso Santuário
 
+Resultado de Paart recebido: [análise visual](production/renders/resultado_20261222_000003/ANALISE.md). Original preservado, em revisão; não presumir aprovação ou falas validadas.
+
 **Etapa atual: [Paart — prompt V02 de 45 s](production/paart/PROMPT_45S_V02_ANIME_STUDIO.txt).** Design de Paart V01 aprovado. Santuário vazio recriado no anime90 atual, substituindo apenas a quarta referência. Nova arte é proposta; história, tempos, falas e slots1–3 iguais à V01. Instruções em [CONFIGURACAO_45S_V02.md](production/paart/CONFIGURACAO_45S_V02.md). Reconstruir `Paart_AnimeStudio_45s.zip` com `python tools/build_paart_fight45.py`. Arte e versões anteriores preservadas; nenhum vídeo enviado ou crédito gasto pelo agente.
 
 **Entrega atual: [Sentinela V05 — referências com estilo unificado](production/sentinela/REFERENCIAS_V05_ANIME90.md).** Novas fichas de Hizukiman e do Sentinela no mesmo anime90 da abertura, preservando os designs aprovados. São propostas para avaliação; originais intactos. Quatro referências mantidas, trocando apenas 1/2. `PROMPT_45S_V05_ANIME_STUDIO.txt` é idêntico à V04: mesma luta e falas. Instruções em `CONFIGURACAO_V05_ANIME_STUDIO.md`, dentro de `production/sentinela/`. Reconstruir `Sentinela_AnimeStudio_45s.zip` com `python tools/build_sentinel_fight45.py`. Nenhuma geração de vídeo enviada pelo agente.

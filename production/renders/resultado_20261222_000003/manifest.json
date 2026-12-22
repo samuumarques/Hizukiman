@@ -1,0 +1,19 @@
+{
+  "origem": "sediment://file_00000000d790820ea276b3840c71cebe",
+  "nome_original": "hf_20261222_000003_a_ce09dd05-5e40-415a-bea7-40410225a025.mp4",
+  "arquivo": "original.mp4",
+  "bytes": 24983068,
+  "sha256": "7de0e0350df24d5525e22a2992cee25d46690b448becb56a7d126e075831093a",
+  "status": "recebido_em_analise_nao_aprovado",
+  "decodificacao_integral": "sem_erros",
+  "audio": "stream_preservado; audicao/transcricao_nao_realizada",
+  "analise_visual": "ANALISE.md",
+  "amostras": "analise/",
+  "duracao_segundos": 44.875,
+  "ultimo_frame": {
+    "arquivo": "ultimo_frame.png",
+    "indice": 1076,
+    "tempo_segundos": 44.833333333333336,
+    "sha256": "1074361a2b69793dc57c44c8a0ff4da3d06283e0f6a70268ca557b58ea9d3065"
+  }
+}
